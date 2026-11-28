@@ -20,9 +20,8 @@ updated: 2026-11-28
 published: 2026-11-28
 status: live
 publish: true
-draft: true
 spoilers: minor
-qa: pending
+qa: passed
 tags: [money, glitch, stash-bags, ps5, xbox]
 ---
 
