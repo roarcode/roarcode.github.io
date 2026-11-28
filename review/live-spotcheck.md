@@ -134,3 +134,12 @@ I checked the homepage and the same 7 recently changed pages as at 09:20 (money 
 - 93 unique internal links checked, 0 broken.
 - No draft or unpublished page is in the sitemap (89 URLs) or linked from any sitemap page, and the draft URLs return 404.
 No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
+
+## Spot-check by SEARCH 28 Nov 2026 21:18 CET
+I checked the homepage and 8 recently changed pages with headless Playwright at 1280px and 390px: stash bag duplication glitch (new, went live with a850ceb at about 21:18 CET), money glitch, fences and stash bags, how to make money fast, ammo refill glitch, launch hub, controls and advanced tracker glitch. The only new commits since 7772fca are the stash-bag page commits (6175ab3, 62655de, a850ceb).
+- All 9 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 9.
+- No story character names in the title, meta description, OG or Twitter text. The stash-bag page's fence name stays inside its closed spoiler box.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken.
+- No draft or unpublished page is in the sitemap (90 URLs) or linked from the checked pages. The "$[Amount] per Hour" template card from the SHOW_DRAFTS preview does not appear on the live stash-bag page.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
