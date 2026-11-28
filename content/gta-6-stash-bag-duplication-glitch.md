@@ -85,7 +85,7 @@ One player says a full bag can fill a nearly empty bag in one go. This is **unco
 2. Start a second bag with just **one item** in it.
 3. Drop both bags. Pick up the **full bag first**, then the small one.
 4. The small bag copies the full bag's value ([u/inCORRECTruth](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19tai3xsn8eg5/)).
-5. Store the full bag in your van, grab one more item into a new bag, and repeat.
+5. Put the full bag in your car, grab one more item into a new bag, and repeat.
 
 [u/inCORRECTruth](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19tai3xsn8eg5/) says this is "way faster" than doing every bag from scratch. Player tip. We have not timed it.
 
@@ -119,7 +119,7 @@ The sources disagree on how the value grows, and on the top amount. [u/cloeieex]
 **Status: working** in outlet and player reports on 27 and 28 Nov, after the 23 Nov update. No newer patch as of 28 Nov. Not tested by us.
 
 - [Insider Gaming](https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/) and [Game Rant](https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/) wrote it up on 27 Nov. [VICE](https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/) tested it on 28 Nov.
-- [Rockstar Support's Launch Updates](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) were last updated on 23 Nov. Those notes do not mention stash bags, and every report of this glitch came after that update. We found no newer patch or Rockstar statement as of 28 Nov.
+- [Rockstar Support's Launch Updates](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) were last updated on 23 Nov. Those notes have one bag fix: partners not handing over bags so players could sell them to fences. They say nothing about bags copying or growing in value, and every report of this glitch came after that update. We found no newer patch or Rockstar statement as of 28 Nov.
 - Insider Gaming expects Rockstar to patch it soon. Bank your money as you go.
 
 ## What players are saying
@@ -137,7 +137,7 @@ Crouch, drop a stash bag from the Items wheel, and pick it up again while moving
 Insider Gaming says about 8 to 12 times, then the value stops going up. Game Rant says about 12 times. Sell it and start a new bag.
 
 ### Is the stash bag glitch patched?
-Not in reports up to 28 Nov. Rockstar's last patch notes are from 23 Nov, and all reports of this glitch came after that. Not tested by us.
+Not in reports up to 28 Nov. Rockstar's last patch notes are from 23 Nov. They have one bag fix (partners not handing over bags to sell to fences) but say nothing about bags copying or growing in value, and all reports of this glitch came after that. Not tested by us.
 
 ### Do I need both characters?
 No. Game Rant says you do not need both characters, a loot respawn or any vans moved.
