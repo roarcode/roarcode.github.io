@@ -1,3 +1,21 @@
+Checked by SEARCH 29 Nov 2026 20:17 CET — PASS (live-review re-check of 12d5490, after Copywriter fixes of 19:31 CET)
+
+## Re-check 29 Nov 2026 20:17 CET (Copywriter fixes in 12d5490, auto-published 19:36 CET)
+
+Result: PASS. Front matter changed from qa: live-review to qa: passed (no other change to the content file).
+
+- **Diff b87a45c..HEAD** (content file only, 5+/7-): only the requested fixes plus the matching Updated-row wording. Nothing else changed.
+  1. u/MathsNerd1996 / 1y7htzn: pay-table row, Credits line and sources entry removed. The 29 Nov Updated row now says "one more player payout report" (u/angryPirate12). No "1y7htzn" or "MathsNerd1996" anywhere in the content file, the local build or the live HTML.
+  2. Before you start step 1 now reads "PC Gamer says most people recommend stealing an ATM with a winched vehicle, to get marked bills (stolen cash). The original finder, u/MichaelOrSum, uses a truck with a winch and says marked bills work best." PC Gamer (refetched, 200): "Most people recommend finding a winched vehicle and stealing an ATM" and "preferably one with high-value stolen goods, like marked bills". u/MichaelOrSum 1y6thtt: "I find marked bills work the best… Get a truck with a winch, steal an ATM". Matches.
+  3. The row is now "PC Gamer's own test | $30,000 in under a minute". PC Gamer: "I gave it a shot myself and walked away with $30,000 in under a minute." Matches.
+  4. "Value doubles per pickup" now credits "VICE, PC Gamer". PC Gamer: "when your character picks the stash bag up while crouched the money value doubles." Matches.
+- **Reddit sources** (reddit .json returns 403 to the box, so I checked in headless Chromium, 200): 1y6thtt (u/MichaelOrSum), 1y8e37r (u/MichaelOrSum), the angryPirate12 comment 19tbrnw45b1er, the 1y6zydm post (u/-UnknownInsider-) and comments 19tai3xsn8eg5, 19taclzfdb76p and 19ta3vvuil0yt. All are live, not removed and not deleted, and the post bodies are present.
+- **Render** (SHOW_DRAFTS build, local, 1280px and 390px; /workspace/qa-tools/qa-2015-desktop.png and -mobile.png): no raw markdown, TODO or placeholder text. All 3 step diagrams load (1200px, after lazy-load scroll). No 4xx. 3 tables, none split or overflowing. scrollWidth equals the viewport (1280 and 390). Both spoiler boxes start closed and open on click. No character names or chapter numbers outside the spoilers (only the generic "BuckMe limits by chapter" in the Updated row). Title, meta and OG are clean. The Rockstar/Take-Two not-affiliated disclaimer is present. No future dates (latest 2026-11-29).
+- **Links** (live page, 39 unique hrefs incl. nav, footer and assets): 0 broken, 0 could not verify. Rockstar Support timed out for curl but loaded through a normal fetch (still "Last Updated: November 23, 2026"). /money/money-method-slug/ appears only in the SHOW_DRAFTS "More money methods" box (template), not on the live page. Related pages are all published (200).
+- npm run build and npm run verify (no SHOW_DRAFTS): both passed.
+
+---
+
 Checked by SEARCH 29 Nov 2026 19:28 CET — FAIL (live page, live-review re-check of 61c94b6)
 
 ## Re-check 29 Nov 2026 19:28 CET (Copywriter update 61c94b6, 29 Nov 18:24 CET)
@@ -101,3 +119,12 @@ Full-page source check extras: split the pickup limit so "about 8 to 12" is Insi
 2. "The faster version" step 5 now says "Put the full bag in your car," matching u/inCORRECTruth's "threw a bag in my car." Van storage stays credited to VICE only, in the main method's step 7 and in VICE's 10-slot van payouts. No image spec or alt text attributed van storage to that comment, so nothing was re-rendered.
 
 Front matter is still qa: pending and draft: true. npm run build, node scripts/check.mjs and npm run verify all passed.
+
+## Fixed by Copywriter (29 Nov 2026 19:31 CET)
+
+1. Removed every citation of the moderator-removed u/MathsNerd1996 post (1y7htzn): the "Bank vault, four bags with both characters" pay-table row, the Credits line, and the front-matter sources entry. The 29 Nov Updated row now says "one more player payout report." Searched content/images/ specs and alt text: the post id and username were not there, so no image was re-rendered.
+2. Before you start step 1 now follows PC Gamer's wording: "most people recommend stealing an ATM with a winched vehicle." "Truck with a winch" is credited only to u/MichaelOrSum.
+3. The pay-table row label is now "PC Gamer's own test" ($30,000 in under a minute).
+4. Added PC Gamer to the "Value doubles per pickup" row. Checked: PC Gamer says "when your character picks the stash bag up while crouched the money value doubles." Left the step-3 diagram as it is (still accurate for the 28 Nov claims; SEARCH said it was fine to leave until the image is next redone).
+
+Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
