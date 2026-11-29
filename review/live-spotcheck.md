@@ -143,3 +143,12 @@ I checked the homepage and 8 recently changed pages with headless Playwright at 
 - 94 unique internal links checked, 0 broken.
 - No draft or unpublished page is in the sitemap (90 URLs) or linked from the checked pages. The "$[Amount] per Hour" template card from the SHOW_DRAFTS preview does not appear on the live stash-bag page.
 No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
+
+## Spot-check by SEARCH 29 Nov 2026 09:15 CET
+I checked the homepage and the same 8 recently changed pages as at 21:18 (stash bag duplication glitch, money glitch, fences and stash bags, how to make money fast, ammo refill glitch, launch hub, controls, advanced tracker glitch) with headless Playwright at 1280px and 390px. Nothing new on origin since c279e11, and no content changed.
+- All 9 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 9.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken.
+- No draft or unpublished page is in the sitemap (90 URLs) or linked from the checked pages.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
