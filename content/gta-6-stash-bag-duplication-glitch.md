@@ -21,7 +21,6 @@ sources:
   - "r/GTA6unmoderated, u/MichaelOrSum | https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/found_actual_money_glitch/"
   - "r/GTA6unmoderated, u/MichaelOrSum, improved method | https://www.reddit.com/r/GTA6unmoderated/comments/1y8e37r/improved_actual_money_glitch/"
   - "r/GTA6unmoderated, u/angryPirate12 | https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/comment/19tbrnw45b1er/"
-  - "r/gtaglitches, u/MathsNerd1996 | https://www.reddit.com/r/gtaglitches/comments/1y7htzn/the_bank_vaults_pay_out_257_million_using_the_new/"
 updated: 2026-11-29
 published: 2026-11-28
 status: live
@@ -58,7 +57,7 @@ tags: [money, glitch, stash-bags, ps5, xbox]
 
 ## Before you start
 
-1. **Fill a stash bag first.** Insider Gaming says a full bag makes the glitch worth more. Game Rant says the higher the starting value, the more you make each cycle. Rob a store or heist (Game Rant), raid an illegal operation, or use the respawning drugs from our [GTA 6 money glitch](/money/gta-6-money-glitch/) page (VICE). PC Gamer says most players steal an ATM with a truck that has a winch, to get **marked bills** (stolen cash). The original finder, u/MichaelOrSum, says marked bills work best.
+1. **Fill a stash bag first.** Insider Gaming says a full bag makes the glitch worth more. Game Rant says the higher the starting value, the more you make each cycle. Rob a store or heist (Game Rant), raid an illegal operation, or use the respawning drugs from our [GTA 6 money glitch](/money/gta-6-money-glitch/) page (VICE). PC Gamer says most people recommend stealing an ATM with a winched vehicle, to get **marked bills** (stolen cash). The original finder, u/MichaelOrSum, uses a truck with a winch and says marked bills work best.
 2. **Get away from trouble.** Police or enemies can interrupt you (Insider Gaming).
 3. **Check your BuckMe limit.** Money over your limit shows as "pending" (VICE). See the tips below.
 
@@ -116,16 +115,15 @@ u/angryPirate12 says five vans of ten $207,000 bags came to **over $10 million i
 | Claim | Amount | Source |
 |---|---|---|
 | Value added per pickup | The bag's starting value (for example $10,000 becomes $20,000, then $30,000) | Insider Gaming, Game Rant |
-| Value doubles per pickup | The contents of the bag are doubled | VICE |
+| Value doubles per pickup | The contents of the bag are doubled | VICE, PC Gamer |
 | Pickups before it stops | About 8 to 12 | Insider Gaming |
 | Pickups before it stops | About 12 | Game Rant |
 | Best single bag | $277,200 | VICE |
 | Full 10-slot van at $100,000 a bag | $1 million | VICE |
 | Full 10-slot van at $277,200 a bag | about $2.72 million | VICE |
 | Marked bills, one bag | about $320,000 | PC Gamer, u/MichaelOrSum |
-| First try in a test | $30,000 in under a minute | PC Gamer |
+| PC Gamer's own test | $30,000 in under a minute | PC Gamer |
 | Five vans filled at a Pay 'n' Spray | over $10 million in under 30 minutes | [u/angryPirate12](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/comment/19tbrnw45b1er/) (unconfirmed player report) |
-| Bank vault, four bags with both characters | over $2.57 million | [u/MathsNerd1996](https://www.reddit.com/r/gtaglitches/comments/1y7htzn/the_bank_vaults_pay_out_257_million_using_the_new/) (unconfirmed player report) |
 | Two full bags | $260,000 with drugs, $700,000 with jewelry | [u/cloeieex](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19ta3vvuil0yt/) (unconfirmed player report) |
 
 The sources disagree on how the value grows, and on the top amount. [u/cloeieex](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19ta3vvuil0yt/) says the cap depends on what is in the bag. That player report does not match VICE's test of $277,200 in a single bag, which is already higher than the $260,000 two-bag drugs figure. Check the value in the Items wheel before you sell.
@@ -179,7 +177,7 @@ No. It uses normal buttons in story mode on PS5 or Xbox.
 
 ## Credits
 
-Method write-up and two-bag order: Grant Taylor-Hill at [Insider Gaming](https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/). Button steps and about-12-pickup limit: Tom Bowen at [Game Rant](https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/). Test, doubling description, best bag and BuckMe limit: Brent Koepp at [VICE](https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/). Early player post: u/-UnknownInsider- on r/gtaglitches ([post](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/)). Faster copy variant: [u/inCORRECTruth](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19tai3xsn8eg5/). Two-bag payout report: [u/cloeieex](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19ta3vvuil0yt/). Test, marked-bills cap and pickup fix: Tyler Colp at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/). BuckMe limits: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/). Marked-bills find and loot-box check: u/MichaelOrSum ([original post](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/found_actual_money_glitch/), [improved post](https://www.reddit.com/r/GTA6unmoderated/comments/1y8e37r/improved_actual_money_glitch/)). Van fill at the Pay 'n' Spray: [u/angryPirate12](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/comment/19tbrnw45b1er/). Bank vault payout report: [u/MathsNerd1996](https://www.reddit.com/r/gtaglitches/comments/1y7htzn/the_bank_vaults_pay_out_257_million_using_the_new/).
+Method write-up and two-bag order: Grant Taylor-Hill at [Insider Gaming](https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/). Button steps and about-12-pickup limit: Tom Bowen at [Game Rant](https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/). Test, doubling description, best bag and BuckMe limit: Brent Koepp at [VICE](https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/). Early player post: u/-UnknownInsider- on r/gtaglitches ([post](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/)). Faster copy variant: [u/inCORRECTruth](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19tai3xsn8eg5/). Two-bag payout report: [u/cloeieex](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19ta3vvuil0yt/). Test, marked-bills cap and pickup fix: Tyler Colp at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/). BuckMe limits: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/). Marked-bills find and loot-box check: u/MichaelOrSum ([original post](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/found_actual_money_glitch/), [improved post](https://www.reddit.com/r/GTA6unmoderated/comments/1y8e37r/improved_actual_money_glitch/)). Van fill at the Pay 'n' Spray: [u/angryPirate12](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/comment/19tbrnw45b1er/).
 
 Related: [GTA 6 money glitch](/money/gta-6-money-glitch/) · [GTA 6 fences and stash bags](/money/gta-6-fences-stash-bags/) · [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/)
 
@@ -187,7 +185,7 @@ Related: [GTA 6 money glitch](/money/gta-6-money-glitch/) · [GTA 6 fences and s
 
 | Date | What changed |
 |---|---|
-| 2026-11-29 | Added PC Gamer's test and the marked-bills top value, the fix for a bag that will not pick up, the van-fill player tip, BuckMe limits by chapter and two more player payout reports. Status checked again: still working, no new patch. Not tested by us. |
+| 2026-11-29 | Added PC Gamer's test and the marked-bills top value, the fix for a bag that will not pick up, the van-fill player tip, BuckMe limits by chapter and one more player payout report. Status checked again: still working, no new patch. Not tested by us. |
 | 2026-11-28 | Page created from Insider Gaming, Game Rant, VICE and r/gtaglitches posts and comments. Sources disagree on how the value grows. Not tested by us. |
 
 ---
