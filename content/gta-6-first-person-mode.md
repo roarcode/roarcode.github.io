@@ -17,6 +17,8 @@ sources:
   - "GamesRadar+, first-person glitch | https://www.gamesradar.com/games/grand-theft-auto/gta-6-first-person-mode-explained/"
   - "r/gtaglitches, u/Bestassio, garage method | https://www.reddit.com/r/gtaglitches/comments/1y97c9z/gta_vi_found_a_new_easier_first_person_glitch/"
   - "r/gtaglitches, u/No-Particular-8073 | https://www.reddit.com/r/gtaglitches/comments/1y97c9z/comment/19tf6rrvhhb6p/"
+  - "r/gtaglitches, u/iamtheliqor | https://www.reddit.com/r/gtaglitches/comments/1y97c9z/gta_vi_found_a_new_easier_first_person_glitch/19tfbklko9yow/"
+  - "r/gtaglitches, u/Bestassio, may be gone soon | https://www.reddit.com/r/gtaglitches/comments/1y97c9z/gta_vi_found_a_new_easier_first_person_glitch/19tf4sjmwxkv6/"
 updated: 2026-11-30
 status: live
 publish: true
@@ -28,8 +30,7 @@ qa: live-review
 
 > - **Quick answer:** **No full first-person mode.** GTA 6 does not have the GTA 5 mode where you play the whole game through your character's eyes (VGC, PowerPyx, Insider Gaming).
 > - **What works:** a first-person look while **standing still**, while **aiming** some weapons, and while **driving with your phone out** (PowerPyx; VGC says some vehicles switch to first-person).
-> - **Watch out:** as soon as you walk, the standing first-person view switches off (VGC, PowerPyx).
-> - **The phone glitch is patched.** The old trick that kept you stuck in first person after using the phone was fixed in the **30 Nov update (01.003.000)** (GameSpot, Polygon, GamesRadar+). A new garage method was posted after the update. It is **unconfirmed**. See [the first-person glitch](#the-first-person-glitch-after-the-30-nov-update) below.
+> - **Watch out:** as soon as you walk, the standing first-person view switches off (VGC, PowerPyx). The old phone glitch is patched in the **30 Nov update (01.003.000)** (GameSpot, Polygon, GamesRadar+). A new garage method was posted after the update. It is **unconfirmed**. See [the first-person glitch](#the-first-person-glitch-after-the-30-nov-update) below.
 
 **Words used on this page.** *First-person* means you see through your character's eyes. *Third-person* means the camera is behind your character, so you see them. *L2 / LT* is the left trigger. *R3* means pressing the right stick down like a button (on Xbox you press the right stick too). *L3* means pressing the left stick down. *Focus* is a meter in GTA 6 that a special mode uses up.
 
@@ -94,9 +95,9 @@ Insider Gaming adds that the phone view itself can be changed in the **settings 
 
 ## The first-person glitch after the 30 Nov update
 
-**Old phone glitch — Status: patched — checked 2026-11-30.** Players found that putting the phone away while driving and quickly pressing the camera button could keep the view stuck in first person. The 30 Nov update (Title Update 930.087.001, 01.003.000 on PS5) lists a fix for "being stuck in a first-person view after using the in-game phone". [GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/) and [Polygon](https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/) say this ended the glitch, and [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-first-person-mode-explained/) says it no longer works. Way 3 above (first person only while the phone is out) is a normal game feature, not this glitch.
+**Old phone glitch — Status: patched — checked 2026-11-30.** Players found that putting the phone away while driving and quickly pressing the camera button could keep the view stuck in first person. The 30 Nov update (01.003.000) lists a fix for "being stuck in a first-person view after using the in-game phone". [GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/) and [Polygon](https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/) say this ended the glitch, and [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-first-person-mode-explained/) says it no longer works. Way 3 above (first person only while the phone is out) is a normal game feature, not this glitch.
 
-**New garage method — Status: unconfirmed — checked 2026-11-30.** On 30 Nov, [u/Bestassio on r/gtaglitches](https://www.reddit.com/r/gtaglitches/comments/1y97c9z/gta_vi_found_a_new_easier_first_person_glitch/) posted a new way to get stuck in first person, using a garage. They and some commenters say it works after the update. Others say it did not work for them. No outlet has tested it. Not tested by us.
+**New garage method — Status: unconfirmed — checked 2026-11-30.** On 30 Nov, [u/Bestassio on r/gtaglitches](https://www.reddit.com/r/gtaglitches/comments/1y97c9z/gta_vi_found_a_new_easier_first_person_glitch/) posted a new way to get stuck in first person, using a garage. They and some commenters say it works after the update. One player, [u/iamtheliqor](https://www.reddit.com/r/gtaglitches/comments/1y97c9z/gta_vi_found_a_new_easier_first_person_glitch/19tfbklko9yow/), had trouble at first, then got it working with a bike (unconfirmed player report). [u/Bestassio](https://www.reddit.com/r/gtaglitches/comments/1y97c9z/gta_vi_found_a_new_easier_first_person_glitch/19tf4sjmwxkv6/) says this method may be gone soon too. No outlet has tested it. Not tested by us.
 
 You need a garage and two personal vehicles (registered vehicles you own). One of them can be a bike.
 
@@ -107,7 +108,7 @@ You need a garage and two personal vehicles (registered vehicles you own). One o
 
 **How to get out of it.** u/Bestassio says buying something at a **clothing store** puts the camera back to normal.
 
-**If it does not work.** A commenter says the first vehicle does not always disappear with an animation, and the glitch only works when it does. Try again. Rockstar fixed the phone glitch quickly, so this one may be patched soon too.
+**If it does not work.** [u/iamtheliqor](https://www.reddit.com/r/gtaglitches/comments/1y97c9z/gta_vi_found_a_new_easier_first_person_glitch/19tfbklko9yow/) (unconfirmed player report) said it was not working with cars: the animation never triggered. A bike worked straightaway.
 
 ## Will Rockstar add a full first-person mode?
 
@@ -128,7 +129,7 @@ Stand still, hold LT, then press the right stick (PowerPyx).
 Only with your phone out, says PowerPyx. Press up on the D-pad to take it out.
 
 ### Is the GTA 6 first-person glitch patched?
-The old phone glitch is. The 30 Nov update (01.003.000) fixed being stuck in first person after using the phone (GameSpot, Polygon). A new garage method was posted after the update. Some players say it works, others say it does not. Unconfirmed.
+The old phone glitch is. The 30 Nov update (01.003.000) fixed being stuck in first person after using the phone (GameSpot, Polygon). A new garage method was posted after the update. Some players say it works. One player had trouble at first, then got it working with a bike (u/iamtheliqor, unconfirmed player report). Unconfirmed.
 
 ### Will GTA 6 get a full first-person mode later?
 Not announced.

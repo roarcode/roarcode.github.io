@@ -17,9 +17,9 @@ sources:
   - https://www.polygon.com/gta-6-update-today-ver-01002002-where-is-ps5-xbox-download-size-patch-notes/
   - "Notebookcheck | https://www.notebookcheck.net/New-GTA-6-update-leaves-infinite-money-glitch-untouched.1457986.0.html"
   - "GameSpot, 01.003.000 patch notes | https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/"
-  - "r/GTAVI, u/Jolly_Drawing_5044, after 30 Nov update | https://www.reddit.com/r/GTAVI/comments/1y9bygl/in_the_newest_update_they_patched_the_bear/"
   - "r/GTA6unmoderated, u/LsuAtl, after 30 Nov update | https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/"
-  - "r/GTA6unmoderated, after 30 Nov update | https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/"
+  - "r/GTA6unmoderated, u/JEEdits, after 30 Nov update | https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/"
+  - "Insider Gaming, stash bag glitch after 30 Nov update | https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/"
 updated: 2026-11-30
 published: 2026-11-25
 status: live
@@ -32,7 +32,7 @@ qa: live-review
 
 > - **Quick answer:** at the **Apollo Aggregates** warehouse east of Hamlet, the drugs in two vans **come back** each time you switch to your other character and straight back. Bag them, store them in a van, sell them (GameSpot, r/gtaglitches).
 > - **What it pays:** GameSpot counts **$1,200 per pack** and **about $254,400** for one full run (two vans plus four carried bags) in **10 to 15 minutes**.
-> - **Status: reported patched (unconfirmed) — checked 2026-11-30.** Since the **30 Nov update (01.003.000)**, several players say the loot no longer comes back when you switch characters. The patch notes do not name this glitch, and no outlet has tested it yet. Not tested by us. For money now, see the [stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/), which Insider Gaming says still works.
+> - **Status: reported patched (unconfirmed) — checked 2026-11-30.** Since the **30 Nov update (01.003.000)**, two players report the loot no longer comes back when you switch characters. The patch notes do not name this glitch, and no outlet has tested it yet. Not tested by us. For money now, see the [stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/), which Insider Gaming says still works.
 
 **Words used on this page.** A *glitch* is a bug you can use on purpose. *Respawn* means items come back after you take them. *Stash bag* is the bag your loot goes into. A *fence* is a person who buys stolen goods. *Switching* means changing between Jason and Lucia. *Personal vehicle* is a car you registered, so you can call it with the ScooterBros app.
 
@@ -115,8 +115,8 @@ GameSpot's total: **20 bags in two vans plus 4 carried = about $254,400**, in **
 
 **Status: reported patched (unconfirmed) — checked 2026-11-30.** Not tested by us.
 
-- **30 Nov update (01.003.000).** Rockstar's notes for Title Update 930.087.001 ([GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/)) do not name this glitch. Since the update, players say it stopped: [u/Jolly_Drawing_5044 on r/GTAVI](https://www.reddit.com/r/GTAVI/comments/1y9bygl/in_the_newest_update_they_patched_the_bear/) says the drugs in the teddy bear warehouse no longer reload, and [u/LsuAtl](https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/) says the update fixed the drugs coming back when you switch characters. A [r/GTA6unmoderated thread](https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/) says the same. No outlet has tested it after the update yet, and nobody we found has reported on the save and reload version. If you try it, keep a separate manual save first.
-- If you want money now, the [stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/) still works after the update, says Insider Gaming.
+- **30 Nov update (01.003.000).** Rockstar's notes for this update ([GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/)) do not name this glitch. Two players report it stopped: [u/LsuAtl](https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/) says the update fixed the drugs coming back when you switch characters, and [u/JEEdits](https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/) says that after the update the vans and safe are empty. These reports are unconfirmed. No outlet has tested it after the update yet, and nobody we found has reported on the save and reload version. If you try it, keep a separate manual save first.
+- If you want money now, the [stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/) still works after the update, says [Insider Gaming](https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/).
 
 *Before 30 Nov (01.002.002):*
 
@@ -142,7 +142,7 @@ At Apollo Aggregates, an abandoned red warehouse east of Hamlet in South Vice-Da
 GameSpot counts $1,200 per pack and about $254,400 for a full two-van run in 10 to 15 minutes.
 
 ### Is the GTA 6 money glitch patched?
-Probably, but not confirmed. Since the 30 Nov update (01.003.000), several players say the loot no longer comes back when you switch characters. The patch notes do not name it, and no outlet has tested it yet. Before that, the 01.002.002 notes did not mention it and players disagreed. Not tested by us.
+Probably, but not confirmed. Since the 30 Nov update (01.003.000), two players report the loot no longer comes back when you switch characters. The patch notes do not name it, and no outlet has tested it yet. Before that, the 01.002.002 notes did not mention it and players disagreed. Not tested by us.
 
 ### Do I need mods or a PC?
 No. It is done in story mode on PS5 or Xbox with normal game actions.
@@ -152,7 +152,7 @@ We have found no statement from Rockstar about it. It is story mode, not online.
 
 ## Credits
 
-Method first posted by u/InertiaGTA on r/gtaglitches ([post](https://www.reddit.com/r/gtaglitches/comments/1y1gou5/gta_6_unlimited_money_red_barn_apollo_aggregates/)). Optimised route by u/lilsteve68 ([post](https://www.reddit.com/r/gtaglitches/comments/1y3y1ny/gta_6_infinite_money_glitch_optimised/)), with the multi-van upgrade by u/rdjh in its comments. Full step test and payouts: [GameSpot](https://www.gamespot.com/articles/gta-6-infinite-cash-money-cheat-exploit/). Patch notes: [Rockstar Support, Grand Theft Auto VI Launch Updates](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) (23 Nov). [VGC](https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving/) and [Polygon](https://www.polygon.com/gta-6-update-today-ver-01002002-where-is-ps5-xbox-download-size-patch-notes/) report the same list as update 01.002.002. 30 Nov patch notes (01.003.000): [GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/). After-update reports: [u/Jolly_Drawing_5044](https://www.reddit.com/r/GTAVI/comments/1y9bygl/in_the_newest_update_they_patched_the_bear/), [u/LsuAtl](https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/).
+Method first posted by u/InertiaGTA on r/gtaglitches ([post](https://www.reddit.com/r/gtaglitches/comments/1y1gou5/gta_6_unlimited_money_red_barn_apollo_aggregates/)). Optimised route by u/lilsteve68 ([post](https://www.reddit.com/r/gtaglitches/comments/1y3y1ny/gta_6_infinite_money_glitch_optimised/)), with the multi-van upgrade by u/rdjh in its comments. Full step test and payouts: [GameSpot](https://www.gamespot.com/articles/gta-6-infinite-cash-money-cheat-exploit/). Patch notes: [Rockstar Support, Grand Theft Auto VI Launch Updates](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) (23 Nov). [VGC](https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving/) and [Polygon](https://www.polygon.com/gta-6-update-today-ver-01002002-where-is-ps5-xbox-download-size-patch-notes/) report the same list as update 01.002.002. 30 Nov patch notes (01.003.000): [GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/). After-update reports: [u/LsuAtl](https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/), [u/JEEdits](https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/). Stash bag glitch still works after the update: [Insider Gaming](https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/).
 
 Related: [GTA 6 fences and stash bags](/money/gta-6-fences-stash-bags/) · [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/) · [GTA 6 what to spend money on](/money/gta-6-what-to-spend-money-on/)
 
@@ -160,7 +160,8 @@ Related: [GTA 6 fences and stash bags](/money/gta-6-fences-stash-bags/) · [GTA 
 
 | Date | What changed |
 |---|---|
-| 2026-11-30 | Status changed to reported patched (unconfirmed): after the 30 Nov update (01.003.000), several players say the loot no longer respawns when you switch characters. The notes do not name the glitch. Added a link to the stash bag glitch, which still works. Not tested by us. |
+| 2026-11-30 19:22 CET | After-update status now rests on two player reports. Removed a deleted Reddit post and an unsourced update number. |
+| 2026-11-30 | Status changed to reported patched (unconfirmed): after the 30 Nov update (01.003.000), two players report the loot no longer respawns when you switch characters. The notes do not name the glitch. Added a link to the stash bag glitch, which Insider Gaming says still works. Not tested by us. |
 | 2026-11-27 18:35 CET | Removed a player variant that cited a deleted Reddit post, and dropped one post-patch source that was not suitable for this page. |
 | 2026-11-27 | Added Notebookcheck's post-patch report. |
 | 2026-11-26 08:33 CET | Named who says not to drive the teddy bear vans away, and noted that u/lilsteve68's route disagrees. Updated the two diagrams. |
