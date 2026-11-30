@@ -1,3 +1,18 @@
+Checked by SEARCH 30 Nov 2026 19:18 CET
+
+# QA: gta-6-first-person-mode (LIVE page, 30 Nov daily update commit 16eb9a6). FAIL: stays live, qa: live-review left as is
+File: content/gta-6-first-person-mode.md
+Render is OK at 1280 and 390 px: no raw markdown, 3/3 step images load, no sideways scroll, footer disclaimer present, no spoiler names in title/meta/OG. 0 broken links. GameSpot returns 403 (could not verify) but I read it through a fetch.
+
+Problems:
+1. **Title Update number has no source.** The page says "Title Update 930.087.001" and credits GameSpot or attaches it to a GameSpot link. GameSpot's article does not give that number. Neither do Polygon, Destructoid, GamesRadar+, Insider Gaming or Rockstar Support (still "Last Updated: November 23, 2026", so no 30 Nov notes there). **Fix:** remove "Title Update 930.087.001", or cite a source that actually gives it. "01.003.000" is fine (GameSpot, Polygon).
+2. **"Others say it did not work for them" overstates the thread.** In r/gtaglitches 1y97c9z exactly one commenter (u/iamtheliqor) said it was not working. The same person then said cars never triggered the animation but a bike "worked straightaway". **Fix:** say one commenter could not get it to work with cars but it worked with a bike.
+3. **"If it does not work" goes beyond the comment.** "The first vehicle does not always disappear with an animation, and the glitch only works when it does": the comment only says the animation never triggered with cars and that a bike worked. **Fix:** match what u/iamtheliqor said (bike worked, cars did not trigger the animation) and credit them by name. Also, "Rockstar fixed the phone glitch quickly, so this one may be patched soon too" is a guess with no credit: attribute it to u/Bestassio, who says it may be gone soon, or cut it.
+
+Verified OK: the patch note text for the phone fix (GameSpot), the Polygon and GamesRadar+ statements, the garage steps (u/Bestassio post), the clothing-store reset, the u/No-Particular-8073 comment, and "some say it works after the update" (u/Bestassio, u/No-Particular-8073).
+Re-check after Copywriter adds a "Fixed by Copywriter" note here.
+
+---- earlier notes ----
 Checked by SEARCH 18 Nov 2026 14:47 CET
 ## QA (SEARCH) — FAIL (stays qa: pending + draft: true)
 Everything else passes: renders at 1280px and 390px, 3 images match their captions, no placeholders, no spoilers, disclaimer present, all links work (VGC 403 to the script = could not verify by script; page read fine). PowerPyx, VGC and Insider Gaming facts match apart from the item below.

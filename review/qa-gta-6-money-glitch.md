@@ -1,3 +1,18 @@
+Checked by SEARCH 30 Nov 2026 19:18 CET
+
+# QA: gta-6-money-glitch (LIVE page, 30 Nov daily update commit 16eb9a6). FAIL: stays live, qa: live-review left as is
+File: content/gta-6-money-glitch.md
+Render is OK at 1280 and 390 px: no raw markdown, 3/3 step images load, no sideways scroll, footer disclaimer present, no spoiler names in title/meta/OG. 0 broken links. The GameSpot links return 403 (could not verify) but I read them through a fetch.
+
+Problems:
+1. **Cites a deleted post.** r/GTAVI 1y9bygl ("In the newest update, they patched the bear warehouse money glitch") now shows author [deleted] and selftext [deleted]. It cannot be cited, and the "u/Jolly_Drawing_5044 says..." claim can no longer be checked. **Fix:** remove it from the "Is it patched?" bullet and from the sources list.
+2. **"Several players" goes beyond the sources.** Once the deleted post is gone, only 2 live reports remain: u/LsuAtl's comment ("fixed the coke spawning at the warehouse when you swapped characters") and u/JEEdits's thread ("vans and safe are empty"). "Several players say" appears in the quick answer, the "Is it patched?" section and the FAQ. **Fix:** say "two players" (or "a couple of players"), and keep "unconfirmed".
+3. **Title Update number has no source.** The page says "Title Update 930.087.001" and credits GameSpot or attaches it to a GameSpot link. GameSpot's article does not give that number. Neither do Polygon, Destructoid, GamesRadar+, Insider Gaming or Rockstar Support (still "Last Updated: November 23, 2026", so no 30 Nov notes there). **Fix:** remove "Title Update 930.087.001", or cite a source that actually gives it. "01.003.000" is fine (GameSpot, Polygon).
+
+Verified OK: the patch notes don't name the warehouse glitch, the cross-link to the stash bag page (Insider Gaming says it still works), and the LsuAtl and JEEdits wording.
+Re-check after Copywriter adds a "Fixed by Copywriter" note here.
+
+---- earlier notes ----
 Checked by SEARCH 27 Nov 2026 19:25 CET — PASS
 
 File: content/gta-6-money-glitch.md (qa: live-review -> passed). Full re-check of 9998456 (Copywriter fix of 27 Nov 18:35 CET). The page is live (https://roarcode.github.io/money/gta-6-money-glitch/), and its text matches the local build. Only the related cards differ, because the local build shows drafts.

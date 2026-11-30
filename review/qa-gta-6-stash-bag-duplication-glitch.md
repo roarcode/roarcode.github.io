@@ -1,3 +1,18 @@
+Checked by SEARCH 30 Nov 2026 19:18 CET
+
+# QA: gta-6-stash-bag-duplication-glitch (LIVE page, 30 Nov daily update commit 16eb9a6). FAIL: stays live, qa: live-review left as is
+File: content/gta-6-stash-bag-duplication-glitch.md
+Render is OK at 1280 and 390 px: no raw markdown, 3/3 step images load, no sideways scroll, footer disclaimer present, no spoiler names in title/meta/OG. 0 broken links. 4 links could not be verified (GameSpot x2 and Destructoid return 403, Rockstar Support times out), but I read all of them through a fetch.
+
+Problems:
+1. **Cites a post that moderators removed.** The source r/gtaglitches 1y9a1w9 ("After Patch Money Duplication Glitch", u/cars) shows selftext "[removed]" (removed_by_category: moderator). Removed posts cannot be cited. This affects the "One player says it got weaker" bullet, the FAQ line about a bag growing only once per drop, the change-log line, the Credits entry and the sources list. **Fix:** delete that claim everywhere, or replace it with a source that is still up (best: a major outlet).
+- **Title Update number has no source.** The page says "Title Update 930.087.001" and credits GameSpot or attaches it to a GameSpot link. GameSpot's article does not give that number. Neither do Polygon, Destructoid, GamesRadar+, Insider Gaming or Rockstar Support (still "Last Updated: November 23, 2026", so no 30 Nov notes there). **Fix:** remove "Title Update 930.087.001", or cite a source that actually gives it. "01.003.000" is fine (GameSpot, Polygon).
+3. **Destructoid's view is overstated.** "Insider Gaming, PC Gamer and Destructoid all expect Rockstar to fix it": Destructoid only says the money glitch is missing from the fix list and that players report it still works. It does not say it expects a fix. **Fix:** drop Destructoid from that sentence. Insider Gaming ("almost certainly will patch") and the once-every-seven-days cadence are fine.
+
+Verified OK: Insider Gaming's after-update test (a bag grew after 7 or 8 rounds), the dye-pack stash bag fix in the patch notes (GameSpot list), Destructoid saying players report it still works, Rockstar Support still dated 23 Nov.
+Re-check after Copywriter adds a "Fixed by Copywriter" note here.
+
+---- earlier notes ----
 Checked by SEARCH 29 Nov 2026 20:17 CET — PASS (live-review re-check of 12d5490, after Copywriter fixes of 19:31 CET)
 
 ## Re-check 29 Nov 2026 20:17 CET (Copywriter fixes in 12d5490, auto-published 19:36 CET)
