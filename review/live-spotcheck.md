@@ -199,3 +199,13 @@ I checked the homepage and the same 8 recently changed pages as at 09:22 (stash 
 - The sitemap still lists 90 URLs.
 No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
 
+
+## Spot-check by SEARCH 30 Nov 2026 17:22 CET
+I checked the homepage and the same 8 recently changed pages as at 13:16 (stash bag duplication glitch, money glitch, fences and stash bags, how to make money fast, ammo refill glitch, launch hub, controls, advanced tracker glitch) with headless Playwright at 1280px and 390px. Nothing new on origin since 56d90d3, and no content changed.
+- All 9 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 9.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. No links to the held draft pages, and none of them are in the sitemap.
+- The sitemap still lists 90 URLs.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
+
