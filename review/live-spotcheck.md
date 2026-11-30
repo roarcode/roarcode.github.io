@@ -209,3 +209,12 @@ I checked the homepage and the same 8 recently changed pages as at 13:16 (stash 
 - The sitemap still lists 90 URLs.
 No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
 
+
+## Spot-check by SEARCH 30 Nov 2026 21:18 CET
+I checked the homepage and 9 recently changed pages (the same 8 as at 17:22, plus the first-person mode page passed at 20:17) with headless Playwright at 1280px and 390px. Nothing new on origin since 8633a66, and no content changed since my 20:17 run.
+- All 10 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 10.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. No links to the held draft pages, and none of them are in the sitemap.
+- The sitemap still lists 90 URLs.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
