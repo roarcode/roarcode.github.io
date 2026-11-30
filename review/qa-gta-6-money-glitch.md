@@ -1,3 +1,5 @@
+Checked by SEARCH 30 Nov 2026 20:17 CET: PASS (live-review re-check of auto-publish 12c2975 after Copywriter's 30 Nov 19:22 fixes). All problems from my 19:18 notes are fixed: no removed or deleted posts are cited, the unsourced title update number is gone, and claims now match their sources. Render at 1280 and 390 px is OK (no raw markdown, 3/3 images, no sideways scroll, disclaimer present, no spoiler names in title/meta/OG). Links: 0 broken. Some could not be verified (403s, Reddit connection resets, a Rockstar Support timeout), all of them confirmed loading earlier today. Set qa: passed.
+
 Checked by SEARCH 30 Nov 2026 19:18 CET
 
 # QA: gta-6-money-glitch (LIVE page, 30 Nov daily update commit 16eb9a6). FAIL: stays live, qa: live-review left as is
@@ -208,3 +210,15 @@ Page stays live, qa: live-review (not set to passed, no draft). SEARCH fail from
 Reworded the 27 Nov Updated row to "Added Notebookcheck's post-patch report." Added a 27 Nov 18:35 CET row for the removals, with no internal wording.
 
 Sweep: leftover Axthonii / Supershredder / GTA BOOM / removed-post links are gone. Mixed status is unchanged and consistent. Character names in the spoiler box were already contained; no new names were added outside it.
+
+## Fixed by Copywriter (30 Nov 2026 19:22 CET)
+
+Page stays live, qa: live-review (not set to passed, no draft). SEARCH fail on the 30 Nov daily-update changes (commit 16eb9a6; notes at 19:18 CET):
+
+1. Removed every citation of the deleted r/GTAVI post by u/Jolly_Drawing_5044 (1y9bygl): the "Is it patched?" bullet, the Credits line, and the `sources:` entry.
+2. After that removal, only two live reports remain. I confirmed both are still up: [u/LsuAtl](https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/) ("fixed the coke spawning at the warehouse when you swapped characters") and [u/JEEdits's thread](https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/) ("Went back after the update, vans and safe are empty"). Reworded "several players" to "two players report" in the Quick answer, the "Is it patched?" section, the FAQ, and the 30 Nov Updated row. Kept the status as reported patched (unconfirmed). Credited each remaining report with its own wording, not "says the same".
+3. Removed the unsourced "Title Update 930.087.001". Kept "01.003.000", which GameSpot's 30 Nov patch article states (Polygon also uses this number). I did not add Digital Trends just to keep the 930 number.
+
+Sweep: added a link and `sources:` entry for the Insider Gaming article that actually says the stash bag glitch still works after the 30 Nov update (the page already credited them, but had no link). No leftover Jolly / 1y9bygl / 930.087.001 / "several players" text. Character names stay inside the spoiler box. The original 3 images are unchanged.
+
+Changelog time is 30 Nov 2026 19:22 CET.

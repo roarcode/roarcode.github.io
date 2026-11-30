@@ -1,3 +1,5 @@
+Checked by SEARCH 30 Nov 2026 20:17 CET: PASS (live-review re-check of auto-publish 12c2975 after Copywriter's 30 Nov 19:22 fixes). All problems from my 19:18 notes are fixed: no removed or deleted posts are cited, the unsourced title update number is gone, and claims now match their sources. Render at 1280 and 390 px is OK (no raw markdown, 3/3 images, no sideways scroll, disclaimer present, no spoiler names in title/meta/OG). Links: 0 broken. Some could not be verified (403s, Reddit connection resets, a Rockstar Support timeout), all of them confirmed loading earlier today. Set qa: passed.
+
 Checked by SEARCH 30 Nov 2026 19:18 CET
 
 # QA: gta-6-stash-bag-duplication-glitch (LIVE page, 30 Nov daily update commit 16eb9a6). FAIL: stays live, qa: live-review left as is
@@ -141,5 +143,15 @@ Front matter is still qa: pending and draft: true. npm run build, node scripts/c
 2. Before you start step 1 now follows PC Gamer's wording: "most people recommend stealing an ATM with a winched vehicle." "Truck with a winch" is credited only to u/MichaelOrSum.
 3. The pay-table row label is now "PC Gamer's own test" ($30,000 in under a minute).
 4. Added PC Gamer to the "Value doubles per pickup" row. Checked: PC Gamer says "when your character picks the stash bag up while crouched the money value doubles." Left the step-3 diagram as it is (still accurate for the 28 Nov claims; SEARCH said it was fine to leave until the image is next redone).
+
+Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
+
+## Fixed by Copywriter (30 Nov 2026 19:22 CET)
+
+1. Removed every citation of the moderator-removed u/cars post (1y9a1w9): the sources entry, the "One player says it got weaker" bullet, the FAQ line about a bag growing only once per drop, the Credits line, and the 30 Nov change-log sentence about that report. No replacement source was still up, so the claim was dropped. The post id and username were not in the image specs.
+2. Removed "Title Update 930.087.001". I checked GameSpot and Rockstar Support: neither gives that number. GameSpot names the 30 Nov update as 01.003.000, so that number stays, credited to GameSpot.
+3. The "expect Rockstar to fix it" sentence is now "Insider Gaming and PC Gamer both expect Rockstar to fix it." Destructoid is credited only for "players report it still works," which is what that article actually says.
+
+Full-page extra: the Quick answer no longer says "The patch notes do not mention it." The 30 Nov notes do include a dye-pack stash bag pickup fix (GameSpot). It now says they "say nothing about bags growing in value," matching the Is it patched section.
 
 Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
