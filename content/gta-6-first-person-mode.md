@@ -23,7 +23,7 @@ updated: 2026-11-30
 status: live
 publish: true
 spoilers: none
-qa: live-review
+qa: passed
 ---
 
 # Does GTA 6 Have First-Person Mode? Not Fully: 3 Ways
