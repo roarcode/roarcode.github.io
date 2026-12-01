@@ -61,8 +61,8 @@ tags: [money, glitch, stash-bags, ps5, xbox]
 | Top value with marked bills | About $320,000 a bag | PC Gamer, u/MichaelOrSum |
 | Both characters needed? | No | Game Rant |
 
-![Our step diagram: crouch, drop the bag, turn only the camera, pick it up, repeat, and check the value after each pickup because it can drop. Not a game screenshot.](TODO: image:gta-6-stash-bag-duplication-glitch-step-1 — step card, our own art: the four steps of the drop and pick up loop)
-*Caption: Diagram. The loop: crouch, drop, look, pick up.*
+![Our step diagram: crouch, drop the bag, turn only the camera, pick it up and repeat. Value grows, but it can drop. Check it after each pickup. Not a game screenshot.](TODO: image:gta-6-stash-bag-duplication-glitch-step-1 — step card, our own art: the four steps of the drop and pick up loop)
+*Caption: Diagram. The loop: crouch, drop, look, pick up. The value can drop.*
 
 ## Before you start
 

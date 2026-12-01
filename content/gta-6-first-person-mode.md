@@ -11,7 +11,6 @@ sources:
   - https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/
   - https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/
   - https://insider-gaming.com/how-to-switch-to-first-person-gta-6/
-  - https://www.reddit.com/r/GTA6/comments/1xzdvfr/no_first_person_confirmed_except_when_your_on/
   - "GameSpot, 01.003.000 patch | https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/"
   - "Polygon, 01.003.000 patch | https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/"
   - "GamesRadar+, first-person glitch | https://www.gamesradar.com/games/grand-theft-auto/gta-6-first-person-mode-explained/"
@@ -92,7 +91,7 @@ PowerPyx says you can add optics to your gun at any **gun store** by talking to 
 2. Press **up on the D-pad** to take out your phone.
 3. Keep driving with the phone out. PowerPyx says the camera is first-person **only while the phone is out**.
 
-A player on Reddit reported the same thing: "No first person confirmed except when your on your phone while driving" ([r/GTA6](https://www.reddit.com/r/GTA6/comments/1xzdvfr/no_first_person_confirmed_except_when_your_on/)). Do not text and drive in real life.
+Do not text and drive in real life.
 
 Insider Gaming adds that the phone view itself can be changed in the **settings menu**, under **Camera**. It also says you can switch between three phone camera modes by holding **down on the D-pad**. We have not tested this.
 

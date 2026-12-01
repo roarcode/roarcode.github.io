@@ -2124,8 +2124,8 @@
     "file": "gta-6-stash-bag-duplication-glitch-step-1.webp",
     "width": 1200,
     "height": 675,
-    "bytes": 29426,
-    "alt": "Our step diagram: crouch, drop the bag, turn only the camera, pick it up, repeat, and check the value after each pickup because it can drop. Not a game screenshot.",
+    "bytes": 30724,
+    "alt": "Our step diagram: crouch, drop the bag, turn only the camera, pick it up and repeat. Value grows, but it can drop. Check it after each pickup. Not a game screenshot.",
     "type": "step-card"
   },
   "gta-6-stash-bag-duplication-glitch-step-2": {

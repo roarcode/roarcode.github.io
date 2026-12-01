@@ -1,6 +1,6 @@
 {
   "type": "step-card",
-  "alt": "Our step diagram: crouch, drop the bag, turn only the camera, pick it up, repeat, and check the value after each pickup because it can drop. Not a game screenshot.",
+  "alt": "Our step diagram: crouch, drop the bag, turn only the camera, pick it up and repeat. Value grows, but it can drop. Check it after each pickup. Not a game screenshot.",
   "data": {
     "category": "money",
     "title": "The drop and pick-up loop",
@@ -19,9 +19,9 @@
       },
       {
         "title": "Pick it up",
-        "body": "Value grows. Check it after each pickup."
+        "body": "Value grows, but it can drop. Check it after each pickup. Repeat."
       }
     ],
-    "tip": "GamesRadar+ says the value can drop if you keep going. Our drawing, not a game screenshot."
+    "card_height": 280
   }
 }
