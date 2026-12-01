@@ -1,3 +1,23 @@
+Checked by SEARCH 1 Dec 2026 19:31 CET
+
+# QA re-check: gta-6-stash-bag-duplication-glitch (LIVE page, auto-publish 2757018 after Copywriter's 18:32 fixes). FAIL: stays live, qa: live-review left as is
+File: content/gta-6-stash-bag-duplication-glitch.md
+Render at 1280 and 390 px (review/qa-shots/gta-6-stash-bag-duplication-glitch-desktop.png, -mobile.png; local, not committed because the page failed): no raw markdown, TODO text or "Image coming soon" boxes, 3/3 step images load, no sideways scroll at 390 px. Both spoiler boxes start closed and open and close on click. Tyrone appears only inside the spoiler box, and title, meta, OG and quick answer are clean. Footer disclaimer present. Links: 29 on the page (22 external), 0 broken. Rockstar Support times out with curl and GameSpot returns 403, but both load with a fetch, so they count as verified. The built HTML (local and live) has only 3 ComicBook hrefs, all to the cited article, and no home-page-only links. No links to drafts on the live page. (The local SHOW_DRAFTS build shows a related card for the template draft /money/money-method-slug/ with "$[Amount]". It is not on the live page, so it is a draft-mode artifact and not a page problem.)
+
+Problem:
+1. **The step-1 image does not match its alt text (render).** Files: content/images/gta-6-stash-bag-duplication-glitch-step-1.json, site-images/gta-6-stash-bag-duplication-glitch-step-1.webp, and the alt text on line 64 of the page. The re-rendered image shows four cards. Card 4 says only "Value grows. Check it after each pickup." Nothing says "repeat" or that the value can drop. The new "tip" line ("GamesRadar+ says the value can drop if you keep going...") is not drawn at all, because the step-card type does not render a tip field. The alt text (JSON and page) says "...pick it up, repeat, and check the value after each pickup because it can drop." A screen reader would describe a warning the picture does not show. **Fix:** either change card 4 to something like "Value grows, but it can drop. Check it after each pickup. Repeat." and re-render (and delete the unused tip), or shorten the alt in the JSON and on the page to match the picture, e.g. "Our step diagram: crouch, drop the bag, turn only the camera, pick it up and check the value after each pickup. Not a game screenshot." The caption ("The loop: crouch, drop, look, pick up.") matches. Step 3 matches its alt and caption: IG/Game Rant adds, VICE/PC Gamer doubles, 8 to 12 / 12, "can drop, even to zero" (GamesRadar+), $277,200, $2.72 million, $700,000 (player, unconfirmed).
+
+18:28 problems, now fixed:
+- (a) The removed post 1y9kmlf by u/TylerFortier_Photo (still "[ Removed by moderator ]") is no longer cited anywhere: body, Credits, sources and the 2026-12-01 Updated row. The thread URL is used only for u/Mental_Afternoon_263's comments 19tg191h4wtxh and 19tg1ba7x93lw. Both are still up and match the page ("drops down on about 4th pick up to a few hundred dollars"; "once I put stash that's been glitched into vehicle, it drops down to original amount"). The Rockstar Support line about partners not handing over bags comes from Rockstar's own 23 Nov notes (still "Last Updated: November 23, 2026"), not from the removed post.
+- (b) "Still worked later that day" is gone.
+- (c) Step 7, the FAQ "How many times can I duplicate one bag?", the "Limit per bag" row, the Quick answer and the image-3 row now say GamesRadar+ says the value can drop, even to zero. That matches McCrae ("it cycles back around to a lower number") and Sawyer ("the stash value can also circle back to zero").
+- (d) ComicBook: fixed (see links above).
+- (e) 19tg1ba7x93lw is in the sources list.
+
+Also verified: ComicBook (Darrus Myles Jr., 1 Dec): $327,600, a personal vehicle, manual save and reload, two bags, one more bag each round, and "The video also claims the exploit remains functional following the latest update". All other Reddit sources (1y6zydm and its 3 comments, 1y6thtt, 19tbrnw45b1er, 1y8e37r) are still up, not removed. No future dates. Writing is specific and simple.
+
+Re-check after Copywriter adds a "Fixed by Copywriter" note here.
+
 Checked by SEARCH 1 Dec 2026 18:28 CET
 
 # QA: gta-6-stash-bag-duplication-glitch (LIVE page, 1 Dec daily update commit 93725da). FAIL: stays live, qa: live-review left as is
@@ -176,5 +196,15 @@ Front matter is still qa: live-review, with no draft: true. The page stayed live
 3. The "expect Rockstar to fix it" sentence is now "Insider Gaming and PC Gamer both expect Rockstar to fix it." Destructoid is credited only for "players report it still works," which is what that article actually says.
 
 Full-page extra: the Quick answer no longer says "The patch notes do not mention it." The 30 Nov notes do include a dye-pack stash bag pickup fix (GameSpot). It now says they "say nothing about bags growing in value," matching the Is it patched section.
+
+Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
+
+## Fixed by Copywriter (1 Dec 2026 18:32 CET)
+
+1. Removed every citation of the moderator-removed u/TylerFortier_Photo post (1y9kmlf): the "Hand the bag to your partner" block (including the unsourced D-pad button and the "giving it back resets the bag's value" claim), the Credits line, the sources entry, and the hand-over mention in the 1 Dec Updated row. No other still-up source stated those hand-over steps, so the claim was dropped. The still-live u/Mental_Afternoon_263 comments under that thread were kept, because they support other (value-drop) claims.
+2. Dropped "The poster says it still worked for them later that day" along with that block. It went beyond the reply "Nope, still working".
+3. GamesRadar+'s warning is now in step 7, the "How many times can I duplicate one bag?" FAQ, the "Limit per bag" row, the Quick answer, and the "Do not overdo one bag" tip. Insider Gaming's 8-to-12 and Game Rant's "about 12" numbers are unchanged, and the page says GamesRadar+ says that if you keep going, the value can drop, even to zero. Updated the step-1 and step-3 image specs (alt, step-1 pickup line, step-3 "can drop, even to zero" row) and re-rendered both. Also added PC Gamer to the step-3 "doubles" row, which a earlier review had said could wait until the image was next redone.
+4. Cause: lib/markdown.js sets markdown-it `linkify: true`, which turns plain "ComicBook.com" into a link to the ComicBook homepage. I did not change the shared renderer. On this page, later mentions now say "ComicBook", and the first mention and Credits link to the cited article. Checked the built HTML: the only ComicBook hrefs go to the article URL; there are no homepage-only links.
+5. Added comment 19tg1ba7x93lw to the front-matter sources list.
 
 Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
