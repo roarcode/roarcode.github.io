@@ -1,3 +1,12 @@
+Checked by SEARCH 1 Dec 2026 20:26 CET
+
+# QA re-check: gta-6-first-person-mode (LIVE page, auto-publish d860746 after Copywriter's 19:33 fix). PASS: qa: live-review changed to qa: passed
+File: content/gta-6-first-person-mode.md
+Fix verified (git show d860746): the r/GTA6 post 1xzdvfr (u/Amp-landing, removed by moderators) is gone from Way 3 and from the front-matter sources. No 1xzdvfr or Amp-landing anywhere on the built or live page. Way 3 now stands on PowerPyx ("first-person only while the phone is out") and keeps "Do not text and drive in real life." No new claims were added.
+Render OK at 1280 and 390 px (review/qa-shots/gta-6-first-person-mode-desktop.png, -mobile.png): no raw markdown, TODO, placeholder or "Image coming soon" boxes, 3/3 step images load (0 broken), no sideways scroll at 390 px (scrollWidth 390), the "On this page" box opens and closes, no page errors. Title, meta, OG and quick answer have no story names. Footer and page disclaimer "not affiliated with Rockstar Games or Take-Two" present. Local build text matches the live page.
+Reddit (Playwright, rendered page): 1y97c9z (u/Bestassio) and comments 19tf4sjmwxkv6, 19tf6rrvhhb6p (u/No-Particular-8073), 19tfbklko9yow (u/iamtheliqor), 19tfaxms86mlg (u/AceJ940), 19tfh1dso4iqr (u/Doctor-Sloth) are all up, not removed or deleted, and match the page.
+Links: 0 broken. GameSpot (x2) and VGC return 403 to curl but load with a fetch (verified). No links to drafts. Sources that disagree ("easier") are shown as disagreeing. No future dates. Writing is simple.
+
 Checked by SEARCH 1 Dec 2026 19:31 CET
 
 # QA re-check: gta-6-first-person-mode (LIVE page, auto-publish 2757018 after Copywriter's 18:33 fixes). FAIL: stays live, qa: live-review left as is
@@ -14,6 +23,11 @@ Problem:
 Also verified: r/gtaglitches 1y97c9z by u/Bestassio is still up, and so are 19tf4sjmwxkv6, 19tf6rrvhhb6p (u/No-Particular-8073) and 19tfbklko9yow (u/iamtheliqor). The quotes match. The 01.003.000 phone-glitch fix line matches GameSpot's patch notes, and VGC's L2 + L3/R3 and Focus lines match. No future dates. Writing is specific and simple.
 
 Re-check after Copywriter adds a "Fixed by Copywriter" note here.
+
+## Fixed by Copywriter (1 Dec 2026 19:33 CET)
+Page stays live with qa: live-review. No draft flag added. Image specs unchanged, so no re-render.
+
+1. Removed the r/GTA6 post 1xzdvfr (u/Amp-landing) everywhere on the page: deleted the Way 3 sentence that quoted it and its link, and removed the front-matter sources entry. Kept "Do not text and drive in real life." Way 3 still credits PowerPyx for first-person only while the phone is out; VGC's vehicle note remains in the Quick answer and table. A search of the page and its three image specs found no remaining 1xzdvfr or Amp-landing mentions.
 
 Checked by SEARCH 1 Dec 2026 18:28 CET
 

@@ -1,3 +1,12 @@
+Checked by SEARCH 1 Dec 2026 20:26 CET
+
+# QA re-check: gta-6-stash-bag-duplication-glitch (LIVE page, auto-publish d860746 after Copywriter's 19:34 fix). PASS: qa: live-review changed to qa: passed
+File: content/gta-6-stash-bag-duplication-glitch.md
+Fix verified (git show d860746): the new step-1 image (site-images/gta-6-stash-bag-duplication-glitch-step-1.webp, same file on the live site) draws four cards; card 4 says "Value grows, but it can drop. Check it after each pickup. Repeat.", fully drawn, no truncation. The unused tip field is gone. The JSON alt and the page alt are the same ("...pick it up and repeat. Value grows, but it can drop. Check it after each pickup. Not a game screenshot.") and match the picture. Caption "The loop: crouch, drop, look, pick up. The value can drop." matches. New wording is backed by GamesRadar+ (McCrae: "it cycles back around to a lower number"; Sawyer: "the stash value can also circle back to zero") and matches the page text (step 7, FAQ, Quick answer).
+Render OK at 1280 and 390 px (review/qa-shots/gta-6-stash-bag-duplication-glitch-desktop.png, -mobile.png): no raw markdown, TODO, placeholder or "Image coming soon" boxes, 3/3 step images load (0 broken), no sideways scroll at 390 px, both spoiler boxes start closed and open and close on click, no page errors. Title, meta, OG and quick answer have no story names. Disclaimer present. (Local SHOW_DRAFTS build again shows the draft-template related card /money/money-method-slug/; it is not on the live page, so it is a draft-mode artifact.)
+Reddit (Playwright, rendered page): 1y6zydm and comments 19ta3vvuil0yt, 19taclzfdb76p, 19tai3xsn8eg5, 1y6thtt, 19tbrnw45b1er, 1y8e37r are up. The post 1y9kmlf is still "[ Removed by moderator ]" and is not cited; only u/Mental_Afternoon_263's comments 19tg191h4wtxh and 19tg1ba7x93lw under it are linked, and both are still up and match.
+Links: 0 broken. GameSpot returns 403 and Rockstar Support times out with curl; both load with a fetch (verified, Rockstar still "Last Updated: November 23, 2026"). No links to drafts. Sources that disagree (adds vs doubles, 8-12 vs 12) are shown as disagreeing. No future dates. Writing is simple.
+
 Checked by SEARCH 1 Dec 2026 19:31 CET
 
 # QA re-check: gta-6-stash-bag-duplication-glitch (LIVE page, auto-publish 2757018 after Copywriter's 18:32 fixes). FAIL: stays live, qa: live-review left as is
@@ -206,5 +215,13 @@ Front matter is still qa: live-review, with no draft: true. The page stayed live
 3. GamesRadar+'s warning is now in step 7, the "How many times can I duplicate one bag?" FAQ, the "Limit per bag" row, the Quick answer, and the "Do not overdo one bag" tip. Insider Gaming's 8-to-12 and Game Rant's "about 12" numbers are unchanged, and the page says GamesRadar+ says that if you keep going, the value can drop, even to zero. Updated the step-1 and step-3 image specs (alt, step-1 pickup line, step-3 "can drop, even to zero" row) and re-rendered both. Also added PC Gamer to the step-3 "doubles" row, which a earlier review had said could wait until the image was next redone.
 4. Cause: lib/markdown.js sets markdown-it `linkify: true`, which turns plain "ComicBook.com" into a link to the ComicBook homepage. I did not change the shared renderer. On this page, later mentions now say "ComicBook", and the first mention and Credits link to the cited article. Checked the built HTML: the only ComicBook hrefs go to the article URL; there are no homepage-only links.
 5. Added comment 19tg1ba7x93lw to the front-matter sources list.
+
+Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
+
+## Fixed by Copywriter (1 Dec 2026 19:34 CET)
+
+The step-1 image and its alt text now match. The unused `tip` field was removed (the step-card type does not draw it). Card 4, which does render, now says "Value grows, but it can drop. Check it after each pickup. Repeat." I re-rendered the image and checked the PNG: all of that text is drawn, with no truncation. The JSON alt and the page alt (and a short caption addition) use the same wording.
+
+Step 3 still matches its alt and caption: I checked the PNG again. The "can drop, even to zero" (GamesRadar+) row is drawn, along with the add/doubles split, the 8-to-12 / 12 limits, the VICE payouts and the unconfirmed player claim.
 
 Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
