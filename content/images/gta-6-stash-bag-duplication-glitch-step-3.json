@@ -1,6 +1,6 @@
 {
   "type": "compare-table",
-  "alt": "Table of what the GTA 6 stash bag glitch pays: Insider Gaming and Game Rant say each pickup adds the starting value, VICE says each pickup doubles the contents, Insider Gaming says about 8 to 12 pickups and Game Rant says about 12, VICE got $277,200 in one bag and says a full van is about $2.72 million, one unconfirmed player claim says $700,000 for two jewelry bags. Sources disagree. Not a game screenshot.",
+  "alt": "Table of what the GTA 6 stash bag glitch pays: Insider Gaming and Game Rant say each pickup adds the starting value, VICE and PC Gamer say each pickup doubles the contents, Insider Gaming says about 8 to 12 pickups and Game Rant says about 12, GamesRadar+ says if you keep going the value can drop even to zero, VICE got $277,200 in one bag and says a full van is about $2.72 million, one unconfirmed player claim says $700,000 for two jewelry bags. Sources disagree. Not a game screenshot.",
   "data": {
     "category": "money",
     "title": "What the glitch pays",
@@ -19,12 +19,17 @@
       [
         "Each pickup doubles",
         "what is in the bag",
-        "VICE"
+        "VICE, PC Gamer"
       ],
       [
         "Pickups per bag",
         "about 8 to 12 / about 12",
         "IG / Game Rant"
+      ],
+      [
+        "If you keep going",
+        "can drop, even to zero",
+        "GamesRadar+"
       ],
       [
         "Best single bag",
@@ -42,7 +47,7 @@
         "Player, unconfirmed"
       ]
     ],
-    "note": "From Insider Gaming, Game Rant, VICE and r/gtaglitches. Sources disagree. Our drawing, not a game screenshot.",
+    "note": "From Insider Gaming, Game Rant, VICE, PC Gamer, GamesRadar+ and r/gtaglitches. Sources disagree. Our drawing, not a game screenshot.",
     "banner": "Our diagram, not a game screenshot"
   }
 }
