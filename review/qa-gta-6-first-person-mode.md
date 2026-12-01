@@ -1,3 +1,24 @@
+Checked by SEARCH 1 Dec 2026 18:28 CET
+
+# QA: gta-6-first-person-mode (LIVE page, 1 Dec daily update commit 93725da). FAIL: stays live, qa: live-review left as is
+File: content/gta-6-first-person-mode.md
+Render OK at 1280 and 390 px (review/qa-shots/gta-6-first-person-mode-desktop.png, -mobile.png; local, not committed because the page failed): no raw markdown, TODO text or "Image coming soon" boxes, 3/3 images load and are named gta-6-first-person-mode-step-1..3, tables whole, no headings inside lists, no empty sections, no sideways scroll at 390 px. Footer "not affiliated with Rockstar Games or Take-Two" present. No spoilers (title, meta, OG and quick answer are clean). Links: 0 broken. GameSpot (x2) and VGC return 403 to curl, but I read all three with a fetch, so all are verified. No links to drafts, no unsafe domains.
+
+Problems:
+1. **Sources disagree on "easier", and the page gives only one side.** The page says "GameSpot calls it easier than the old phone glitch." IGN agrees ("even less fussy"), but Kotaku says the new glitch is "perhaps slightly less convenient to trigger". In the Reddit thread, u/AceJ940 says "Definitely not easier" and u/Doctor-Sloth says "Far from easier since it's extremely inconvenient". **Fix:** say the sources disagree, e.g. "GameSpot and IGN call it easier than the old phone glitch. Kotaku says it is a little less handy, because you need two personal vehicles and a garage." Or cut the "easier" line.
+2. **"Why it works" drops GameSpot's hedge and states a guess as fact.** GameSpot writes "I'm no coding expert, but it looks like the transition and quicksave ... results in a hard-lock of first-person mode". IGN says "Because the game does a quick load ... it sticks you in first-person after the load". The page says, as plain fact, "the game does a quick save and load", and the next sentence ("Having the phone out during that load leaves the camera stuck") has no credit. **Fix:** attribute it as the outlets' explanation, e.g. "IGN and GameSpot think the quick save and load the game does when you swap cars is what leaves the camera stuck in first person." Credit Kotaku too if you want, since it says the same thing.
+
+Verified OK:
+- GameSpot, IGN and Kotaku (all 1 Dec 2026) each say the garage method works after the 30 Nov update. Status "working (outlet reports)" is fair: none of them says it tested the method, and the page does not claim a test.
+- GameSpot: "one of them has to be in a garage", "Your first vehicle will be safely stored in the garage", "good chance that Rockstar will patch this exploit out next week". GameSpot also says to press up on the D-pad for the phone.
+- Kotaku: "Once you get out of the car, you'll be seeing directly through Jason or Lucia's eyes" (step 5).
+- @gtasix_ X post 2127550772292509762 (GTA 6 Updates, a fan account, not official) exists and gives the same three steps with a clip. It is linked. Posted 30 Nov 23:50 UTC, which is 1 Dec 00:50 CET. IGN and Kotaku both show it as 30 November, so "On 30 Nov" is OK, but it is just past midnight CET.
+- r/gtaglitches 1y97c9z by u/Bestassio is up, not removed. The steps, the clothing-store reset, u/Bestassio "might be gone soon too" (19tf4sjmwxkv6), u/No-Particular-8073 (19tf6rrvhhb6p: wall, bike, phone as the engine starts) and u/iamtheliqor (19tfbklko9yow: cars never triggered the animation, bike worked straightaway) all match. None of these is deleted.
+- Patch note line and GameSpot/Polygon/GamesRadar+ statements on the old phone glitch still match. FAQ and status line match the sources, except for the hedge in item 2. No dates or times in the future.
+- Writing is specific and simple.
+
+Re-check after Copywriter adds a "Fixed by Copywriter" note here.
+
 Checked by SEARCH 30 Nov 2026 20:17 CET: PASS (live-review re-check of auto-publish 12c2975 after Copywriter's 30 Nov 19:22 fixes). All problems from my 19:18 notes are fixed: no removed or deleted posts are cited, the unsourced title update number is gone, and claims now match their sources. Render at 1280 and 390 px is OK (no raw markdown, 3/3 images, no sideways scroll, disclaimer present, no spoiler names in title/meta/OG). Links: 0 broken. Some could not be verified (403s, Reddit connection resets, a Rockstar Support timeout), all of them confirmed loading earlier today. Set qa: passed.
 
 Checked by SEARCH 30 Nov 2026 19:18 CET
