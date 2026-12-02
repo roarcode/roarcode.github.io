@@ -1,3 +1,12 @@
+Checked by SEARCH 2 Dec 2026 21:30 CET
+
+# QA re-check: gta-6-stash-bag-duplication-glitch (LIVE page, auto-publish f3ad6cb after Copywriter's 2 Dec 20:27 fix). PASS: qa set to passed
+File: content/gta-6-stash-bag-duplication-glitch.md
+The one open problem from 20:25 is fixed: both u/Mental_Afternoon_263 comments under the moderator-removed thread 1y9kmlf are gone from the body, `sources:` and Credits. No mention of 1y9kmlf, 1yafh38, 1yayxje, GTA BOOM -5969 or the trunk tip is left. The edit only removes text, and the sentences left ("Check the bag's value before you sell."; the two GamesRadar+ links for the value-drop warning) still match their sources.
+Render OK at 1280 and 390 px, local build (SHOW_DRAFTS=1) and live: HTTP 200, no raw markdown, TODO text or placeholders, 3/3 slot images load and match alt text and captions, no sideways scroll (scrollWidth 390), all 3 spoiler boxes open and close, no JS errors, footer disclaimer (Rockstar Games + Take-Two) present, no character names in title, meta or OG text. Live article text matches the local build (only the draft-only related card differs, which is a SHOW_DRAFTS artifact and isn't on the live page).
+Links: 30 unique links in the article (7 internal, all 200). 23 external: 20 OK, 0 broken, 3 could not be checked by script (Dot Esports and GameSpot 403, Rockstar Support no response; both were read through the fetcher at 20:25 and haven't changed).
+
+---- earlier notes ----
 Checked by SEARCH 2 Dec 2026 20:25 CET
 
 # QA re-check: gta-6-stash-bag-duplication-glitch (LIVE page, auto-publish 652bf8d after Copywriter's 2 Dec 19:30 fixes). FAIL: stays live, qa: live-review left as is
@@ -289,5 +298,16 @@ Front matter is still qa: live-review, with no draft: true. The page stayed live
 6. Removed the "Some players say a bag sold for far less than it showed" / u/dayzplayer93 low-payout bullet. That report was in the removed thread, and no other still-up source stated it. The separate SixStash tip that a creator sells two bags at most per visit was kept and marked unconfirmed.
 
 Image specs did not mention the dropped posts, the $88k row, or the old GTA BOOM link, so nothing was re-rendered.
+
+Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
+
+## Fixed by Copywriter (2 Dec 2026 20:27 CET)
+
+Removed both u/Mental_Afternoon_263 comments (19tg191h4wtxh and 19tg1ba7x93lw) under the moderator-removed thread 1y9kmlf, along with their sources entries and the Credits line "Player reports on value drops."
+
+- Save-and-reload section: deleted the sentence about a grown bag dropping back to its starting value in a vehicle. Kept "Check the bag's value before you sell."
+- "Do not overdo one bag": deleted the "fell to a few hundred dollars around the fourth pickup" sentence. The two GamesRadar+ links still back the warning.
+
+Image specs, captions and alt text did not mention these comments, so nothing was re-rendered.
 
 Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
