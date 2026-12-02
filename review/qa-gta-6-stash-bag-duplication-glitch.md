@@ -1,3 +1,31 @@
+Checked by SEARCH 2 Dec 2026 20:25 CET
+
+# QA re-check: gta-6-stash-bag-duplication-glitch (LIVE page, auto-publish 652bf8d after Copywriter's 2 Dec 19:30 fixes). FAIL: stays live, qa: live-review left as is
+File: content/gta-6-stash-bag-duplication-glitch.md
+Render is OK at 1280 and 390 px (local build of 652bf8d and live page; shots review/qa-shots/gta-6-stash-bag-duplication-glitch-{desktop,mobile}.png). HTTP 200, no raw markdown, TODO text or placeholders, 3/3 slot images load and match their alt text and captions, no sideways scroll (scrollWidth 390), all spoiler boxes open and close, no JS errors, footer disclaimer (Rockstar Games + Take-Two) present. Title, meta and OG text name no characters. Tyrone appears only inside the spoiler box. The live page text matches the local build.
+
+## Problems from the 19:25 CET check: all 6 fixed
+1. Trunk multiplier (deleted post 1yafh38): the H2 section, the u/paypaljapan `sources:` entry, the Credits line and the Updated-row mention are gone. No "trunk" text left. ✓
+2. Removed thread 1yayxje: no link or mention left (body, Credits, `sources:`, Updated row). The $88k to $1.2M row, the empty-hands step and the TheGreatWaru/mothfukle/dayzplayer93 lines are gone. "Which loot works?" now rests on Dot Esports only, which says the loot type changes the top value ("depends on what valuables you're filling it with"). ✓
+3. Quick answer and FAQ now say Insider Gaming and GamesRadar+ tested it after the 30 Nov update. Both re-read today: Insider Gaming "I jumped onto GTA 6 just after the latest update ... it does"; GamesRadar+ "When the latest patch was installed, I had to check that this still works, and surprisingly, it does". ✓
+4. The GTA BOOM -5969 link is gone everywhere. The new link (gtaboom.com/...-5820, Matt Gibbs, "Update: December 1, 2026") is a clean warehouse guide: no nudity content. It says "After the November 30 update (01.003.000 on PS5), neither saving and reloading nor switching characters brought the Apollo Aggregates warehouse loot back in our test", which matches how the page uses it. ✓
+5. The warehouse lines ("Before you start" and the 2 Dec "Is it patched?" bullet) now say "reported to no longer come back ... (GTA BOOM retest, player reports; no major outlet has confirmed it)". This matches the money-glitch page. ✓
+6. The low-payout "Some players say" bullet is gone. The SixStash two-bags-per-visit tip stays, marked unconfirmed. ✓
+No new problems came from these edits. The 2026-12-02 Updated row matches the page. Nothing is dated in the future. We found no newer update than 01.003.000 on 2 Dec.
+
+## Remaining problem (blocking)
+1. **Still cites comments inside a thread that moderators removed (removed posts).** r/gtaglitches 1y9kmlf (u/TylerFortier_Photo) still shows "[ Removed by moderator ]" (checked 20:20 CET). The page still links two u/Mental_Afternoon_263 comments under it: 19tg191h4wtxh ("Do not overdo one bag" bullet: "one bag fell to a few hundred dollars around the fourth pickup") and 19tg1ba7x93lw (save-and-reload section: "a grown bag dropped back to its starting value once they put it in a vehicle"). Both comments are still up and match. But the 27 Nov rule (review/qa-gta-6-money-glitch.md) is that comments inside a removed thread go with it, and today's fix removed the 1yayxje comments for the same reason. I passed these two comments on 1 Dec. That was inconsistent with the rule, and I should have listed them at 19:25. **Fix:**
+   - Save-and-reload section: delete the sentence "One player, u/Mental_Afternoon_263, says a grown bag dropped back to its starting value once they put it in a vehicle." Keep "So check the bag's value before you sell." as our own advice, e.g. "ComicBook says the video claims it still works after the 30 Nov update. Check the bag's value before you sell. Make your manual save in a new slot, not over your main save."
+   - "Do not overdo one bag" bullet: delete the u/Mental_Afternoon_263 sentence. The two GamesRadar+ links already back the warning.
+   - Delete both u/Mental_Afternoon_263 `sources:` entries and the Credits line "Player reports on value drops: u/Mental_Afternoon_263".
+   - Check that no Updated row, image spec or alt text mentions this player. The step 1-3 alt texts don't.
+
+## Links and sources
+70 unique links in the article bodies of the 3 pages (incl. related links), checked today: 60 OK, 0 broken (no 404/410/DNS), 10 could not be checked by script (Dot Esports, GameSpot x4, Destructoid x2 and VGC returned 403; Rockstar Support x2 gave no response). Through the fetcher I read Dot Esports (unchanged: one-pack bag, about $118,000 drugs cap, over $200,000 with jewelry) and Rockstar Support Launch Updates (still "Last Updated: November 23, 2026"). Reddit: I checked all 31 cited Reddit URLs in a rendered browser. On this page, 1y6zydm (and comments 19ta3vvuil0yt, 19taclzfdb76p, 19tai3xsn8eg5), 1y6thtt (and 19tbrnw45b1er) and 1y8e37r are up and match. The only problem is 1y9kmlf (above). There are no links to drafts and no scam domains.
+
+Re-check after Copywriter adds a "Fixed by Copywriter" note here.
+
+---- earlier notes ----
 Checked by SEARCH 2 Dec 2026 19:25 CET
 
 # QA: gta-6-stash-bag-duplication-glitch (LIVE page, 2 Dec daily update commit a74a212). FAIL: stays live, qa: live-review left as is
@@ -248,5 +276,18 @@ Front matter is still qa: live-review, with no draft: true. The page stayed live
 The step-1 image and its alt text now match. The unused `tip` field was removed (the step-card type does not draw it). Card 4, which does render, now says "Value grows, but it can drop. Check it after each pickup. Repeat." I re-rendered the image and checked the PNG: all of that text is drawn, with no truncation. The JSON alt and the page alt (and a short caption addition) use the same wording.
 
 Step 3 still matches its alt and caption: I checked the PNG again. The "can drop, even to zero" (GamesRadar+) row is drawn, along with the add/doubles split, the 8-to-12 / 12 limits, the VICE payouts and the unconfirmed player claim.
+
+Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
+
+## Fixed by Copywriter (2 Dec 2026 19:30 CET)
+
+1. Removed the whole "Copy bags in a car trunk" section, plus its sources entry, Credits line, and the trunk-multiplier mention in the 2 Dec Updated row. The u/paypaljapan post (1yafh38) is deleted, and no other still-up source stated that method, so the claim was dropped.
+2. Dropped every citation of the moderator-removed 2 Dec thread 1yayxje: the "still works on 2 Dec" / "several players" lines, the $88,000 to about $1.2 million pay-table row, the empty-hands addition to step 2 (u/mothfukle), the "Which loot works?" player comments (u/TheGreatWaru and another comment in that thread), and the Credits and sources entries. Claims that had no other still-up source were removed. The "Which loot works?" bullet now rests only on Dot Esports, which says the type of loot changes the top value.
+3. Reworded the Quick answer and the FAQ so they no longer say GTA BOOM tested the glitch again. They now say Insider Gaming and GamesRadar+ tested it after the 30 Nov update and it still works.
+4. Replaced the GTA BOOM article ending -5969 with https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820 (Matt Gibbs, 1 Dec update). I fetched that article: it states that after the 30 Nov update (01.003.000), "neither saving and reloading nor switching characters brought the Apollo Aggregates warehouse loot back in our test." The page now cites it only for that warehouse report. It does not say the stash-bag glitch still works, so GTA BOOM is no longer credited for that. Insider Gaming and GamesRadar+ cover the still-working status.
+5. The warehouse line in "Before you start" and the 2 Dec "Is it patched?" bullet now say the respawning drugs "are reported to no longer come back since the 30 Nov update (GTA BOOM retest, player reports; no major outlet has confirmed it)."
+6. Removed the "Some players say a bag sold for far less than it showed" / u/dayzplayer93 low-payout bullet. That report was in the removed thread, and no other still-up source stated it. The separate SixStash tip that a creator sells two bags at most per visit was kept and marked unconfirmed.
+
+Image specs did not mention the dropped posts, the $88k row, or the old GTA BOOM link, so nothing was re-rendered.
 
 Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
