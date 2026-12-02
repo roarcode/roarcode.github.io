@@ -1,12 +1,12 @@
 ---
-title: "GTA 6 Money Glitch: Warehouse Respawn, $254K a Run"
+title: "GTA 6 Money Glitch: Reported Patched Since 30 Nov"
 title_alts:
   - "GTA 6 Infinite Money Glitch: Is It Patched? (Updated)"
-  - "GTA 6 Unlimited Money Glitch: Step by Step for PS5 and Xbox"
-  - "GTA 6 Teddy Bear Van Money Glitch: Fastest Way to Do It"
+  - "GTA 6 Warehouse Money Glitch After the 30 Nov Update"
+  - "GTA 6 Teddy Bear Van Glitch: Reported Patched"
 slug: gta-6-money-glitch
 category: money
-description: "GTA 6 money glitch: loot respawns at a warehouse east of Hamlet when you switch characters. Steps, payouts from GameSpot and players, and patch status."
+description: "GTA 6 money glitch (reported patched since 30 Nov): loot used to come back at a warehouse east of Hamlet when you switched characters. Steps, payouts and status."
 sources:
   - https://www.gamespot.com/articles/gta-6-infinite-cash-money-cheat-exploit/
   - https://www.reddit.com/r/gtaglitches/comments/1y1gou5/gta_6_unlimited_money_red_barn_apollo_aggregates/
@@ -20,8 +20,7 @@ sources:
   - "r/GTA6unmoderated, u/LsuAtl, after 30 Nov update | https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/"
   - "r/GTA6unmoderated, u/JEEdits, after 30 Nov update | https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/"
   - "Insider Gaming, stash bag glitch after 30 Nov update | https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/"
-  - "GTA BOOM, retest after 30 Nov update | https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969"
-  - "r/gtaglitches, u/BIGKIDx420, 2 Dec | https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tio7fw4q2pt/"
+  - "GTA BOOM, warehouse retest after 30 Nov update | https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820"
 updated: 2026-12-02
 published: 2026-11-25
 status: live
@@ -30,11 +29,11 @@ spoilers: minor
 qa: live-review
 ---
 
-# GTA 6 Money Glitch: Warehouse Respawn, $254K a Run
+# GTA 6 Money Glitch: Reported Patched Since 30 Nov
 
-> - **Quick answer:** at the **Apollo Aggregates** warehouse east of Hamlet, the drugs in two vans **come back** each time you switch to your other character and straight back. Bag them, store them in a van, sell them (GameSpot, r/gtaglitches).
+> - **Quick answer:** at the **Apollo Aggregates** warehouse east of Hamlet, the drugs in two vans **came back** each time you switched to your other character and straight back (reported patched since 30 Nov). You bagged them, stored them in a van, and sold them (GameSpot, r/gtaglitches).
 > - **What it pays:** GameSpot counts **$1,200 per pack** and **about $254,400** for one full run (two vans plus four carried bags) in **10 to 15 minutes**.
-> - **Status: patched — checked 2026-12-02.** GTA BOOM retested it after the **30 Nov update (01.003.000)**: the vans and quick reloads no longer bring the loot back. Players report the same. The patch notes do not name this glitch. Not tested by us. For money now, see the [stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/), which Insider Gaming says still works.
+> - **Status: reported patched, not confirmed by a major outlet — checked 2026-12-02.** A [GTA BOOM](https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820) retest and two player reports say the loot no longer comes back after the **30 Nov update (01.003.000)**. The patch notes do not name this glitch, and no major outlet or Rockstar has confirmed it. Not tested by us. For money now, see the [stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/), which Insider Gaming says still works.
 
 **Words used on this page.** A *glitch* is a bug you can use on purpose. *Respawn* means items come back after you take them. *Stash bag* is the bag your loot goes into. A *fence* is a person who buys stolen goods. *Switching* means changing between Jason and Lucia. *Personal vehicle* is a car you registered, so you can call it with the ScooterBros app.
 
@@ -49,7 +48,7 @@ qa: live-review
 | Pay per pack | $1,200 | GameSpot |
 | One full lap (6 packs) | $7,200 | GameSpot |
 | Best run | about $254,400 in 10 to 15 minutes | GameSpot |
-| Works on | PS5 and Xbox Series X\|S, solo | r/gtaglitches working glitches thread |
+| Worked on | PS5 and Xbox Series X\|S, solo (reported patched since 30 Nov) | r/gtaglitches working glitches thread |
 
 ![Our diagram of one run: loot both vans, switch characters, loot again, store the bags, sell. Not a game screenshot.](TODO: image:gta-6-money-glitch-step-1 — diagram, our own art: the respawn loop in four steps)
 *Caption: Diagram. The loop: loot, switch, loot again, store, sell.*
@@ -115,11 +114,11 @@ GameSpot's total: **20 bags in two vans plus 4 carried = about $254,400**, in **
 
 ## Is it patched?
 
-**Status: patched — checked 2026-12-02.** Not tested by us.
+**Status: reported patched, not confirmed by a major outlet — checked 2026-12-02.** Not tested by us.
 
-- **Outlet retest, 1 Dec.** [GTA BOOM](https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969) tested the warehouse again after the 30 Nov update. It says the vans and quick reloads that made the loop pay no longer work. On 2 Dec, [u/BIGKIDx420](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tio7fw4q2pt/) wrote that the update fixed the warehouse, not the bag glitch. We found no newer update than 01.003.000 on 2 Dec.
+- **Outlet retest, 1 Dec.** [GTA BOOM](https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820) tested the warehouse again after the 30 Nov update (01.003.000). It says neither saving and reloading nor switching characters brought the loot back in its test. We found no newer update than 01.003.000 on 2 Dec. No major outlet or Rockstar has confirmed this.
 - **30 Nov update (01.003.000).** Rockstar's notes for this update ([GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/)) do not name this glitch. Two players report it stopped: [u/LsuAtl](https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/) says the update fixed the drugs coming back when you switch characters, and [u/JEEdits](https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/) says that after the update the vans and safe are empty. GTA BOOM's retest above backs them up, and it covers the save and reload version too. If you still want to try it, keep a separate manual save first.
-- If you want money now, the [stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/) still works after the update, say [Insider Gaming](https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/) and [GTA BOOM](https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969).
+- If you want money now, the [stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/) still works after the update, says [Insider Gaming](https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/).
 
 *Before 30 Nov (01.002.002):*
 
@@ -145,7 +144,7 @@ At Apollo Aggregates, an abandoned red warehouse east of Hamlet in South Vice-Da
 GameSpot counts $1,200 per pack and about $254,400 for a full two-van run in 10 to 15 minutes.
 
 ### Is the GTA 6 money glitch patched?
-Yes, as of 2 Dec. GTA BOOM retested it after the 30 Nov update (01.003.000) and the loot no longer comes back. Players report the same. The patch notes do not name it. Before that, the 01.002.002 notes did not mention it and players disagreed. Not tested by us.
+Very likely, but not confirmed by a major outlet. A [GTA BOOM](https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820) retest and two player reports say the loot no longer comes back after the 30 Nov update (01.003.000). The patch notes do not name it, and no major outlet or Rockstar has confirmed it. Before that, the 01.002.002 notes did not mention it and players disagreed. Not tested by us.
 
 ### Do I need mods or a PC?
 No. It is done in story mode on PS5 or Xbox with normal game actions.
@@ -155,7 +154,7 @@ We have found no statement from Rockstar about it. It is story mode, not online.
 
 ## Credits
 
-Method first posted by u/InertiaGTA on r/gtaglitches ([post](https://www.reddit.com/r/gtaglitches/comments/1y1gou5/gta_6_unlimited_money_red_barn_apollo_aggregates/)). Optimised route by u/lilsteve68 ([post](https://www.reddit.com/r/gtaglitches/comments/1y3y1ny/gta_6_infinite_money_glitch_optimised/)), with the multi-van upgrade by u/rdjh in its comments. Full step test and payouts: [GameSpot](https://www.gamespot.com/articles/gta-6-infinite-cash-money-cheat-exploit/). Patch notes: [Rockstar Support, Grand Theft Auto VI Launch Updates](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) (23 Nov). [VGC](https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving/) and [Polygon](https://www.polygon.com/gta-6-update-today-ver-01002002-where-is-ps5-xbox-download-size-patch-notes/) report the same list as update 01.002.002. 30 Nov patch notes (01.003.000): [GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/). After-update reports: [u/LsuAtl](https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/), [u/JEEdits](https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/). Stash bag glitch still works after the update: [Insider Gaming](https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/). Retest after the update: Ray Ampoloquio at [GTA BOOM](https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969). 2 Dec report: [u/BIGKIDx420](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tio7fw4q2pt/).
+Method first posted by u/InertiaGTA on r/gtaglitches ([post](https://www.reddit.com/r/gtaglitches/comments/1y1gou5/gta_6_unlimited_money_red_barn_apollo_aggregates/)). Optimised route by u/lilsteve68 ([post](https://www.reddit.com/r/gtaglitches/comments/1y3y1ny/gta_6_infinite_money_glitch_optimised/)), with the multi-van upgrade by u/rdjh in its comments. Full step test and payouts: [GameSpot](https://www.gamespot.com/articles/gta-6-infinite-cash-money-cheat-exploit/). Patch notes: [Rockstar Support, Grand Theft Auto VI Launch Updates](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) (23 Nov). [VGC](https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving/) and [Polygon](https://www.polygon.com/gta-6-update-today-ver-01002002-where-is-ps5-xbox-download-size-patch-notes/) report the same list as update 01.002.002. 30 Nov patch notes (01.003.000): [GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/). After-update reports: [u/LsuAtl](https://www.reddit.com/r/GTA6unmoderated/comments/1y954c1/comment/19tezkf11tobk/), [u/JEEdits](https://www.reddit.com/r/GTA6unmoderated/comments/1y95g0q/pretty_sure_the_teddy_warehouse_glitch_has_gone/). Stash bag glitch still works after the update: [Insider Gaming](https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/). Retest after the update: Matt Gibbs at [GTA BOOM](https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820).
 
 Related: [GTA 6 fences and stash bags](/money/gta-6-fences-stash-bags/) · [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/) · [GTA 6 what to spend money on](/money/gta-6-what-to-spend-money-on/)
 
@@ -163,7 +162,8 @@ Related: [GTA 6 fences and stash bags](/money/gta-6-fences-stash-bags/) · [GTA 
 
 | Date | What changed |
 |---|---|
-| 2026-12-02 | Status changed to patched: GTA BOOM retested it after the 30 Nov update (01.003.000), including the save and reload version, and the loot no longer comes back. One more player report from 2 Dec. No newer update found. Not tested by us. |
+| 2026-12-02 19:29 CET | Status set to reported patched, not confirmed by a major outlet. Removed a comment from a deleted thread and switched the GTA BOOM link to its warehouse guide. |
+| 2026-12-02 | Added GTA BOOM's 1 Dec warehouse retest after the 30 Nov update (01.003.000), including the save and reload version. No newer update found. Not tested by us. |
 | 2026-11-30 19:22 CET | After-update status now rests on two player reports. Removed a deleted Reddit post and an unsourced update number. |
 | 2026-11-30 | Status changed to reported patched (unconfirmed): after the 30 Nov update (01.003.000), two players report the loot no longer respawns when you switch characters. The notes do not name the glitch. Added a link to the stash bag glitch, which Insider Gaming says still works. Not tested by us. |
 | 2026-11-27 18:35 CET | Removed a player variant that cited a deleted Reddit post, and dropped one post-patch source that was not suitable for this page. |
