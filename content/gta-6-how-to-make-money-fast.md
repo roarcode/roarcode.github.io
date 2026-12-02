@@ -22,11 +22,12 @@ sources:
   - "Polygon | https://www.polygon.com/gta-6-advanced-trackers-how-to-disable-deactivate/"
   - "Game Rant | https://gamerant.com/gta-6-ocelot-jugular-location-randy-grand-theft-auto-6/"
   - "VICE | https://www.vice.com/en/article/gta-6-advanced-tracker-removal-glitch/"
-updated: 2026-11-27
+  - "GTA BOOM, glitch status after 30 Nov update | https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969"
+updated: 2026-12-02
 status: live
 publish: true
 spoilers: minor
-qa: passed
+qa: live-review
 ---
 
 # GTA 6 How to Make Money Fast: 4 Best Ways (2026)
@@ -146,7 +147,7 @@ Yes. Destructoid and GamesRadar say you can carry $20,000 in cash. Put the rest 
 Yes, but later (Destructoid). GameSpot says big banks open about halfway through the story. PowerPyx says the big bank vault robberies only open at the end of Chapter 4. The sources disagree.
 
 ### Is there a money glitch in GTA 6?
-This page covers normal methods only. A story-mode warehouse respawn glitch has its own page: [GTA 6 money glitch](/money/gta-6-money-glitch/). Status is mixed: since the 23 Nov patch, players disagree on whether it still works. Not tested by us.
+This page covers normal methods only. Glitches have their own pages. The warehouse respawn glitch ([GTA 6 money glitch](/money/gta-6-money-glitch/)) is patched since the 30 Nov update, says a GTA BOOM retest (checked 2026-12-02). The [stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/) still works after that update, say Insider Gaming and GTA BOOM. Not tested by us.
 
 ## Updated
 
@@ -160,6 +161,7 @@ This page covers normal methods only. A story-mode warehouse respawn glitch has 
 | 2026-11-26 | Noted where sources disagree on car-job pay and when banks open, sourced the ATM step, and added the BuckMe balance limit. |
 | 2026-11-27 | The partner tip for advanced-tracker cars is now described by Insider Gaming, Polygon, Game Rant and VICE, with the steps. |
 | 2026-11-27 | Corrected the partner-tip date order, matched the money-glitch status in the FAQ, and noted that Polygon and GameSpot disagree about Pay 'N' Spray and advanced-tracker cars. |
+| 2026-12-02 | FAQ: the warehouse glitch is now patched (GTA BOOM retest after the 30 Nov update), and added a link to the stash bag duplication glitch page. |
 
 ---
 *Unofficial fan site, not affiliated with Rockstar Games or Take-Two.*

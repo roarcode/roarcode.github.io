@@ -30,12 +30,19 @@ sources:
   - "YouTube, Anubis_RD, save-and-reload bag copy video | https://www.youtube.com/watch?v=aaMnUydErb8"
   - "r/gtaglitches, u/Mental_Afternoon_263 | https://www.reddit.com/r/gtaglitches/comments/1y9kmlf/gta_vi_fix_stash_bag_glitch_wont_work/19tg191h4wtxh/"
   - "r/gtaglitches, u/Mental_Afternoon_263, vehicle drop | https://www.reddit.com/r/gtaglitches/comments/1y9kmlf/gta_vi_fix_stash_bag_glitch_wont_work/19tg1ba7x93lw/"
-updated: 2026-12-01
+  - "GTA BOOM, retest after 30 Nov update | https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969"
+  - "Dot Esports, one-pack bags and loot caps | https://dotesports.com/gta/guides/gta-6-money-glitch-cocaine-duplication"
+  - "SixStash, creator tests after 30 Nov update | https://sixstash.com/n/175"
+  - "r/gtaglitches, u/TheGreatWaru, 2 Dec | https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/"
+  - "r/gtaglitches, u/mothfukle | https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tip5yhauhxg/"
+  - "r/gtaglitches, u/dayzplayer93 | https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tio50ft79ds/"
+  - "r/gtaglitches, u/paypaljapan, trunk multiplier | https://www.reddit.com/r/gtaglitches/comments/1yafh38/gta_6_stash_bag_multiplier_glitch_videotext/"
+updated: 2026-12-02
 published: 2026-11-28
 status: live
 publish: true
 spoilers: minor
-qa: passed
+qa: live-review
 tags: [money, glitch, stash-bags, ps5, xbox]
 ---
 
@@ -43,7 +50,7 @@ tags: [money, glitch, stash-bags, ps5, xbox]
 
 > - **Quick answer:** **crouch**, drop a stash bag from the **Items** side of the weapon wheel, then pick it up again **without touching the left stick**. Insider Gaming and Game Rant say each pickup adds the bag's starting value again. VICE and PC Gamer say each pickup doubles what is in the bag. The sources disagree.
 > - **What it pays:** Insider Gaming says it stops growing after about **8 to 12 pickups**. Game Rant says about **12**. GamesRadar+ says if you keep going, the value can drop, even to zero. VICE's best bag was **$277,200**. A full 10-slot van of bags like that would be about **$2.72 million** (VICE).
-> - **Status: working — checked 2026-12-01.** Insider Gaming and GamesRadar+ both tested it again after the **30 Nov update (01.003.000)** and it still works. The patch notes say nothing about bags growing in value. Not tested by us.
+> - **Status: working — checked 2026-12-02.** Insider Gaming, GamesRadar+ and GTA BOOM all tested it again after the **30 Nov update (01.003.000)** and it still works. Players still report it working on 2 Dec. The patch notes say nothing about bags growing in value. Not tested by us.
 
 **Words used on this page.** A *glitch* is a bug you can use on purpose. A *stash bag* is the bag your loot goes into: drugs, jewelry or marked bills. *Duplicate* means copy. The *Items wheel* is the items side of the weapon wheel. A *fence* is a person who buys stolen goods. *BuckMe* is the game's bank app.
 
@@ -59,6 +66,7 @@ tags: [money, glitch, stash-bags, ps5, xbox]
 | Limit per bag | About 8 to 12 pickups (Insider Gaming). Game Rant says about 12. GamesRadar+ says if you keep going, the value can drop, even to zero. | Insider Gaming, Game Rant, GamesRadar+ |
 | Best bag in a test | $277,200 | VICE |
 | Top value with marked bills | About $320,000 a bag | PC Gamer, u/MichaelOrSum |
+| Top value depends on the loot | Drugs only: about $118,000 to $150,000. Jewelry: over $200,000. Mixed loot: up to about $800,000 (unconfirmed). | Dot Esports, SixStash |
 | Both characters needed? | No | Game Rant |
 
 ![Our step diagram: crouch, drop the bag, turn only the camera, pick it up and repeat. Value grows, but it can drop. Check it after each pickup. Not a game screenshot.](TODO: image:gta-6-stash-bag-duplication-glitch-step-1 — step card, our own art: the four steps of the drop and pick up loop)
@@ -66,7 +74,10 @@ tags: [money, glitch, stash-bags, ps5, xbox]
 
 ## Before you start
 
-1. **Fill a stash bag first.** Insider Gaming says a full bag makes the glitch worth more. Game Rant says the higher the starting value, the more you make each cycle. Rob a store or heist (Game Rant), raid an illegal operation, or use the respawning drugs from our [GTA 6 money glitch](/money/gta-6-money-glitch/) page (VICE). PC Gamer says most people recommend stealing an ATM with a winched vehicle, to get **marked bills** (stolen cash). The original finder, u/MichaelOrSum, uses a truck with a winch and says marked bills work best.
+1. **Fill a stash bag first.** Insider Gaming says a full bag makes the glitch worth more. Game Rant says the higher the starting value, the more you make each cycle. Rob a store or heist (Game Rant), or raid an illegal operation. The respawning drugs from our [GTA 6 money glitch](/money/gta-6-money-glitch/) page no longer come back since the 30 Nov update (GTA BOOM). PC Gamer says most people recommend stealing an ATM with a winched vehicle, to get **marked bills** (stolen cash). The original finder, u/MichaelOrSum, uses a truck with a winch and says marked bills work best.
+
+   **Or start small.** [Dot Esports](https://dotesports.com/gta/guides/gta-6-money-glitch-cocaine-duplication) says a bag with just **one pack** in it still reaches the same top value as a full bag. It only takes more pickups. So you can split one haul into three or four one-pack bags and grow each one. This does not match Insider Gaming's advice above, so check the value as you go.
+
 2. **Get away from trouble.** Police or enemies can interrupt you (Insider Gaming).
 3. **Check your BuckMe limit.** Money over your limit shows as "pending" (VICE). See the tips below.
 
@@ -77,7 +88,7 @@ Insider Gaming and VICE say **Tyrone** pays well for narcotics. VICE drives the 
 ## How to do the stash bag duplication glitch
 
 1. **Crouch.** Press **Circle** (VICE). VICE only gives the PlayStation button.
-2. **Stop touching the left stick** from now on (Insider Gaming, Game Rant).
+2. **Stop touching the left stick** from now on (Insider Gaming, Game Rant). Do not hold a weapon either: [u/mothfukle](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tip5yhauhxg/) says to keep your hands empty and turn the camera just enough to get the pick-up prompt (player tip).
 3. **Open the weapon wheel.** Hold **L1** (Xbox: **LB**). Press **R1** (Xbox: **RB**) to go to **Items** (Game Rant).
 4. **Drop the bag.** Highlight the stash bag and hold **Circle** (Xbox: **B**) (Game Rant, Insider Gaming).
 5. **Look at the bag with the right stick only** until the pick-up prompt shows (Game Rant).
@@ -131,6 +142,21 @@ On 1 Dec [ComicBook](https://comicbook.com/gaming/news/gta-6-players-find-anothe
 
 ComicBook says the video claims it still works after the 30 Nov update. One player, [u/Mental_Afternoon_263](https://www.reddit.com/r/gtaglitches/comments/1y9kmlf/gta_vi_fix_stash_bag_glitch_wont_work/19tg1ba7x93lw/), says a grown bag dropped back to its starting value once they put it in a vehicle. So check the bag's value before you sell. Make your manual save in a new slot, not over your main save.
 
+## Copy bags in a car trunk (player tip)
+
+On 1 Dec [u/paypaljapan](https://www.reddit.com/r/gtaglitches/comments/1yafh38/gta_6_stash_bag_multiplier_glitch_videotext/) posted a text and video tutorial for copying full bags through a car's trunk. It is **unconfirmed**: no outlet has tested it, and the poster only tried it on the older update 01.002.002, not the 30 Nov update. Not tested by us. Use a separate save.
+
+1. Put **3 full bags** in the trunk of a car or van. Grow them with the glitch first.
+2. Start with **no bag** on your character and **$0** of loot on you.
+3. Take the **third bag** out of the trunk and grow it with the glitch. Then drop it on the ground.
+4. Take **both other bags** out of the trunk. The poster says one is real and one is a "ghost" copy.
+5. Put **one** of them back in the trunk.
+6. Pick up the third bag from the ground. Now both bags you carry hold the same loot.
+7. Drop the third bag again. The ghost bag turns into a real bag you can store or sell.
+8. Put one bag back in the trunk, and the other in the same trunk or another vehicle.
+
+The poster says to **sell one bag at a time**, or the bags can act strangely. Between sales, they go back to their safehouse and sleep for the shortest time, so the sale shows up in BuckMe.
+
 ## What it pays
 
 | Claim | Amount | Source |
@@ -145,6 +171,9 @@ ComicBook says the video claims it still works after the 30 Nov update. One play
 | Marked bills, one bag | about $320,000 | PC Gamer, u/MichaelOrSum |
 | PC Gamer's own test | $30,000 in under a minute | PC Gamer |
 | Five vans filled at a Pay 'n' Spray | over $10 million in under 30 minutes | [u/angryPirate12](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/comment/19tbrnw45b1er/) (unconfirmed player report) |
+| Bag cap by loot | about $118,000 with drugs, over $200,000 with jewelry | Dot Esports |
+| Bag cap by loot, creator tests after 30 Nov | $120,000 to $150,000 with drugs only, up to about $800,000 with mixed loot | [SixStash](https://sixstash.com/n/175), from creator videos (unconfirmed) |
+| Two bags, 2 Dec | an $88,000 haul grown to about $1.2 million in under a minute | [u/TheGreatWaru](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/) (unconfirmed player report) |
 | Two full bags | $260,000 with drugs, $700,000 with jewelry | [u/cloeieex](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19ta3vvuil0yt/) (unconfirmed player report) |
 
 The sources disagree on how the value grows, and on the top amount. [u/cloeieex](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19ta3vvuil0yt/) says the cap depends on what is in the bag. That player report does not match VICE's test of $277,200 in a single bag, which is already higher than the $260,000 two-bag drugs figure. Check the value in the Items wheel before you sell.
@@ -160,6 +189,8 @@ The sources disagree on how the value grows, and on the top amount. [u/cloeieex]
 - **Sell bags one at a time.** [u/Choppergunner58](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19taclzfdb76p/) says not to park the vehicle near the buyer, and to sell each bag on its own. Unconfirmed player tip.
 - **No crouch?** The [original post by u/-UnknownInsider-](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/) drops two bags and picks them up very fast, without crouching. The outlets all crouch, so crouch if it does not work.
 - **Do not overdo one bag.** GamesRadar+ [warns](https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/) that if you repeat it too often on the same bag, the value cycles back down to a lower number. A [GamesRadar+ guide](https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/) says the value can even go back to zero. [u/Mental_Afternoon_263](https://www.reddit.com/r/gtaglitches/comments/1y9kmlf/gta_vi_fix_stash_bag_glitch_wont_work/19tg191h4wtxh/) says one bag fell to a few hundred dollars around the fourth pickup (unconfirmed player report). Check the value in the Items wheel after each pickup, and stop if it drops or stops growing.
+- **The sale paid much less than the bag.** Some players say a bag sold for far less than it showed. [u/dayzplayer93](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tio50ft79ds/) says a bag of about $112,000 paid out about $18,000 (unconfirmed player report). Check your BuckMe limit first, since money over the limit waits as pending. A creator quoted by [SixStash](https://sixstash.com/n/175) sells **two bags at most** per visit.
+- **Which loot works?** Players disagree. [u/TheGreatWaru](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tipj5kvchtw/) says only marked bills and drugs worked for them, not jewelry. Another player in the same thread says they only use jewelry. Dot Esports says the type of loot changes the top value.
 - For more money tips, see [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/).
 
 :::spoiler BuckMe limit by chapter (names story chapters)
@@ -168,7 +199,9 @@ VICE lists these checking limits: **$15,000** in Chapter 1, **$100,000** in Chap
 
 ## Is it patched?
 
-**Status: working — checked 2026-12-01**, after the 30 Nov update (01.003.000). Not tested by us.
+**Status: working — checked 2026-12-02**, after the 30 Nov update (01.003.000). Not tested by us.
+
+- **2 Dec.** We found no newer update than 01.003.000. [GTA BOOM](https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969) also says the glitch came through the update untouched, while the warehouse loot respawn stopped working. In a [2 Dec r/gtaglitches thread](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/), several players say it still works.
 
 - **30 Nov update.** Rockstar released update 01.003.000 on 30 Nov ([GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/)). Its only stash bag fix is for bags you could not pick up after a dye pack exploded. It says nothing about bags growing in value. Insider Gaming [tested the glitch after the update](https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/) and says it still works: a fresh bag grew after 7 or 8 rounds. [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/) checked it after installing the patch and says it still works too. [Destructoid](https://www.destructoid.com/massive-gta-6-patch-bugs-big-glitch-remains/) also says players report it still works. On 1 Dec we found no newer patch.
 - [Insider Gaming](https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/) and [Game Rant](https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/) wrote it up on 27 Nov. [VICE](https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/) and [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/) tested it on 28 Nov. On 29 Nov VICE wrote about bank limits "if you are using the new GTA 6 money glitch".
@@ -190,7 +223,7 @@ Crouch, drop a stash bag from the Items wheel, and pick it up again while moving
 Insider Gaming says about 8 to 12 times, then the value stops going up. Game Rant says about 12 times. GamesRadar+ says that if you keep going, the value can drop, even to zero. Check the value after each pickup. Sell it and start a new bag.
 
 ### Is the stash bag glitch patched?
-No, as of 1 Dec. Insider Gaming and GamesRadar+ tested it after the 30 Nov update (01.003.000) and it still works. The patch notes only fix bags you could not pick up after a dye pack exploded. Not tested by us.
+No, as of 2 Dec. Insider Gaming, GamesRadar+ and GTA BOOM tested it after the 30 Nov update (01.003.000) and it still works. The patch notes only fix bags you could not pick up after a dye pack exploded. Not tested by us.
 
 ### Do I need both characters?
 No. Game Rant says you do not need both characters, a loot respawn or any vans moved.
@@ -200,7 +233,7 @@ No. It uses normal buttons in story mode on PS5 or Xbox.
 
 ## Credits
 
-Method write-up and two-bag order: Grant Taylor-Hill at [Insider Gaming](https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/). Button steps and about-12-pickup limit: Tom Bowen at [Game Rant](https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/). Test, doubling description, best bag and BuckMe limit: Brent Koepp at [VICE](https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/). Early player post: u/-UnknownInsider- on r/gtaglitches ([post](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/)). Faster copy variant: [u/inCORRECTruth](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19tai3xsn8eg5/). Two-bag payout report: [u/cloeieex](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19ta3vvuil0yt/). Test, marked-bills cap and pickup fix: Tyler Colp at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/). BuckMe limits: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/). Marked-bills find and loot-box check: u/MichaelOrSum ([original post](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/found_actual_money_glitch/), [improved post](https://www.reddit.com/r/GTA6unmoderated/comments/1y8e37r/improved_actual_money_glitch/)). Van fill at the Pay 'n' Spray: [u/angryPirate12](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/comment/19tbrnw45b1er/). Test after the 30 Nov update: Grant Taylor-Hill at [Insider Gaming](https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/) and Scott McCrae at [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/). Value-drop warning: GamesRadar+ ([Scott McCrae](https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/), [Will Sawyer](https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/)). Save-and-reload copy: [Anubis_RD on YouTube](https://www.youtube.com/watch?v=aaMnUydErb8), via Darrus Myles Jr. at [ComicBook](https://comicbook.com/gaming/news/gta-6-players-find-another-infinite-money-glitch-and-its-the-best-one-so-far/). Player reports on value drops: [u/Mental_Afternoon_263](https://www.reddit.com/r/gtaglitches/comments/1y9kmlf/gta_vi_fix_stash_bag_glitch_wont_work/19tg191h4wtxh/).
+Method write-up and two-bag order: Grant Taylor-Hill at [Insider Gaming](https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/). Button steps and about-12-pickup limit: Tom Bowen at [Game Rant](https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/). Test, doubling description, best bag and BuckMe limit: Brent Koepp at [VICE](https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/). Early player post: u/-UnknownInsider- on r/gtaglitches ([post](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/)). Faster copy variant: [u/inCORRECTruth](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19tai3xsn8eg5/). Two-bag payout report: [u/cloeieex](https://www.reddit.com/r/gtaglitches/comments/1y6zydm/unlimited_easy_faster_money_glitch/19ta3vvuil0yt/). Test, marked-bills cap and pickup fix: Tyler Colp at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/). BuckMe limits: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/). Marked-bills find and loot-box check: u/MichaelOrSum ([original post](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/found_actual_money_glitch/), [improved post](https://www.reddit.com/r/GTA6unmoderated/comments/1y8e37r/improved_actual_money_glitch/)). Van fill at the Pay 'n' Spray: [u/angryPirate12](https://www.reddit.com/r/GTA6unmoderated/comments/1y6thtt/comment/19tbrnw45b1er/). Test after the 30 Nov update: Grant Taylor-Hill at [Insider Gaming](https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/) and Scott McCrae at [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/). Value-drop warning: GamesRadar+ ([Scott McCrae](https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/), [Will Sawyer](https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/)). Save-and-reload copy: [Anubis_RD on YouTube](https://www.youtube.com/watch?v=aaMnUydErb8), via Darrus Myles Jr. at [ComicBook](https://comicbook.com/gaming/news/gta-6-players-find-another-infinite-money-glitch-and-its-the-best-one-so-far/). Player reports on value drops: [u/Mental_Afternoon_263](https://www.reddit.com/r/gtaglitches/comments/1y9kmlf/gta_vi_fix_stash_bag_glitch_wont_work/19tg191h4wtxh/). Retest after the 30 Nov update: Ray Ampoloquio at [GTA BOOM](https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969). One-pack bags and loot caps: Elizbar Ramazashvili at [Dot Esports](https://dotesports.com/gta/guides/gta-6-money-glitch-cocaine-duplication). Creator tests by loot type: [SixStash](https://sixstash.com/n/175). Trunk multiplier: [u/paypaljapan](https://www.reddit.com/r/gtaglitches/comments/1yafh38/gta_6_stash_bag_multiplier_glitch_videotext/). 2 Dec payout and loot report: [u/TheGreatWaru](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/). Empty-hands tip: [u/mothfukle](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tip5yhauhxg/). Low-payout report: [u/dayzplayer93](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/19tio50ft79ds/).
 
 Related: [GTA 6 money glitch](/money/gta-6-money-glitch/) · [GTA 6 fences and stash bags](/money/gta-6-fences-stash-bags/) · [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/)
 
@@ -208,6 +241,7 @@ Related: [GTA 6 money glitch](/money/gta-6-money-glitch/) · [GTA 6 fences and s
 
 | Date | What changed |
 |---|---|
+| 2026-12-02 | Added the one-pack bag tip and loot caps (Dot Esports), creator tests by loot type (SixStash, unconfirmed), the trunk multiplier (u/paypaljapan, unconfirmed, older update only), the empty-hands tip, and a low-payout warning. Status checked again: still working (GTA BOOM, players on 2 Dec), no newer update. Not tested by us. |
 | 2026-12-01 | Added the save-and-reload bag copy (ComicBook, unconfirmed), and GamesRadar+'s test after the 30 Nov update and its warning that the value can drop if you overdo one bag. Status checked again: still working, no newer patch. Not tested by us. |
 | 2026-11-30 | Status checked after the 30 Nov update (01.003.000): still working (Insider Gaming test, Destructoid). Not tested by us. |
 | 2026-11-29 | Added PC Gamer's test and the marked-bills top value, the fix for a bag that will not pick up, the van-fill player tip, BuckMe limits by chapter and one more player payout report. Status checked again: still working, no new patch. Not tested by us. |
