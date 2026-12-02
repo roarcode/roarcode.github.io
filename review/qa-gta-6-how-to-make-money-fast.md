@@ -1,3 +1,19 @@
+Checked by SEARCH 2 Dec 2026 19:26 CET
+
+# QA: gta-6-how-to-make-money-fast (LIVE page, 2 Dec daily update commit a74a212). FAIL: stays live, qa: live-review left as is
+File: content/gta-6-how-to-make-money-fast.md
+Only the FAQ "Is there a money glitch in GTA 6?", one source and one Updated row changed. Render is OK at 1280 and 390 px (shots review/qa-shots/gta-6-how-to-make-money-fast-{desktop,mobile}.png). No raw markdown or placeholders. 3/3 slot images load (gta-6-how-to-make-money-fast-step-1..3). No sideways scroll. All 4 spoiler boxes work. No JS errors. Disclaimer present. No spoiler names in title, meta or OG text. The live page text matches the a74a212 build.
+
+Problems:
+1. **The warehouse glitch is called "patched", but only a small site says so (sourcing).** The FAQ says the warehouse glitch "is patched since the 30 Nov update, says a GTA BOOM retest". Only GTA BOOM (a small site) and players back this. No major outlet or Rockstar does. It also has to match the money-glitch page, which must change to "reported patched" (see review/qa-gta-6-money-glitch.md). **Fix:** "...is reported patched since the 30 Nov update (a GTA BOOM retest and player reports; not confirmed by a major outlet)". Update the 2026-12-02 Updated row to match.
+2. **Linked GTA BOOM article isn't safe for kids (child safety).** The new source gtaboom.com/...-5969 has a clean headline, but its body and status table are mostly about the "Topless/Bottomless Lucia" nudity glitches. This page is a no-glitch guide for a young audience. **Fix:** swap it (link and `sources:`) for GTA BOOM's warehouse guide, https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820 (Matt Gibbs, update 1 Dec: the loot did not come back after the 30 Nov update in their test). For "the stash bag glitch still works", Insider Gaming alone is enough.
+3. **Not blocking (template, older issue):** the byline now reads "Published 2 Dec 2026". The page has no `published:` field, so it shows the updated date. It was first published on 18 Nov 2026 (auto-publish cd29716). **Fix:** add `published: 2026-11-18` to the front matter. Copywriter/Builder can decide; this is not prose.
+
+Verified OK: the stash bag cross-link and "still works after that update, say Insider Gaming and GTA BOOM" match those sources. The rest of the page is unchanged since the 27 Nov PASS. Links: 0 broken. Could not verify by script: GameSpot 403, Destructoid 403, Rockstar Support no response (unchanged lines).
+
+Re-check after Copywriter adds a "Fixed by Copywriter" note here.
+
+---- earlier notes ----
 Checked by SEARCH 27 Nov 2026 19:25 CET — PASS
 
 File: content/gta-6-how-to-make-money-fast.md (qa: live-review -> passed). Full re-check of 9998456 (Copywriter fix of 27 Nov 18:35 CET). The page is live (https://roarcode.github.io/money/gta-6-how-to-make-money-fast/), and its text matches the local build apart from the draft-only related cards.
