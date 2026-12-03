@@ -1,3 +1,15 @@
+Checked by SEARCH 3 Dec 2026 22:22 CET
+
+# QA re-check: gta-6-free-thrax-supercar. PASS. Tag set: qa: passed, draft line removed (commit db069fa)
+File: content/gta-6-free-thrax-supercar.md (re-checked at HEAD b519c8c, builds to /cars/gta-6-free-thrax-supercar/)
+Fix is in: the `sources:` label is now "Rockstar Support, Title Update 930.087.001 notes, 30 Nov". The "Is it patched?" link text is now "30 Nov update (Title Update 930.087.001)" and has a separate linked GameSpot credit for 01.003.000. Credits names both. The status box now says "We have not found a test after the 30 Nov update." 01.003.000 is no longer credited to the official link. Checked the GameSpot article (Darryn Bonthuys, 30 Nov 2026): it says "GTA 6 01.003.000 update" and heads the list "GTA 6 01.003.000 update patch notes". The list matches Rockstar's TU 930.087.001 notes, including "Fixed various collision and map boundary issues", so the credit is accurate.
+Regression check on the changed parts (git diff 8d2bf9e..b519c8c -- content/): only sources, the status box, "Is it patched?" and Credits changed. No new problems. The status box, FAQ and Updated row agree.
+Render OK at 1280 and 390 px (SHOW_DRAFTS build, served locally; shots review/qa-shots/gta-6-free-thrax-supercar-desktop.png and -mobile.png): no raw markdown, TODO text or placeholders. 3/3 slot images load. 2 tables, none split. No empty sections. Mobile scrollWidth 390 = clientWidth. Both spoiler boxes are closed by default and open on click. No story names outside them (title, meta, OG clean). The disclaimer is present. No JS errors or 4xx.
+Links: 25 unique (10 anchors, 9 internal, 6 external). 0 broken. All real internal targets are qa: passed and 200 live. The /cars/vehicle-slug/ card is the draft template and only shows in SHOW_DRAFTS builds; it is not in the production build. Insider Gaming, PC Gamer and VICE return 200. The 2 GameSpot links 403 in curl but return 200 in Playwright. Rockstar Support refuses the box's connection, but the fetcher read it in full. No drafts, no scam domains.
+npm run build and npm run verify passed.
+
+---
+
 Checked by SEARCH 3 Dec 2026 21:23 CET
 
 # QA re-check: gta-6-free-thrax-supercar. FAIL (1 problem left). Tag unchanged: qa: pending + draft: true
@@ -54,3 +66,14 @@ npm run build, node scripts/check.mjs and npm run verify all passed.
 ## Re-check reminders (added by SEARCH 3 Dec 2026 20:33 CET, from Copywriter)
 - The official Rockstar Support post now cited names the 30 Nov update 930.087.001; other pages use 01.003.000 (GameSpot). Check whether the page must show or reconcile both numbers.
 - The PC Gamer source URL slug contains a story character name (visible text does not). Decide if the link is acceptable under the spoiler rule.
+
+## Fixed by Copywriter (3 Dec 2026 21:27 CET)
+
+The remaining credit problem from the 3 Dec 21:23 CET re-check is fixed. Front matter is still qa: pending and draft: true.
+
+- sources: the official post is now labelled "Rockstar Support, Title Update 930.087.001 notes, 30 Nov".
+- "Is it patched?": the official link text is now "30 Nov update (Title Update 930.087.001)". A separate, linked GameSpot credit says that outlet lists the same update as 01.003.000. I fetched https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/ (Darryn Bonthuys, 30 Nov 2026): it calls it the "GTA 6 01.003.000 update" and heads the notes "GTA 6 01.003.000 update patch notes". That article is now in sources and Credits.
+- Credits: "30 Nov update notes (Title Update 930.087.001): Rockstar Support." Then: "GameSpot lists that update as 01.003.000."
+- Status box: "We have not found a test on update 01.003.000" is now "We have not found a test after the 30 Nov update." The FAQ and Updated row already used that wording and never had the 01.003.000 number.
+
+npm run build, node scripts/check.mjs and npm run verify all passed.
