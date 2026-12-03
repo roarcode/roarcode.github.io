@@ -1,18 +1,18 @@
 ---
 title: "GTA 6 Free Thrax: Fastest Car, Glitch and Legit Way"
 title_alts:
-  - "GTA 6 Fastest Car for Free: Andrew Node's Thrax (Updated)"
+  - "GTA 6 Fastest Car for Free: the Blue Thrax (Updated)"
   - "GTA 6 Thrax Garage Glitch: Step by Step for PS5 and Xbox"
   - "How to Get the Truffade Thrax in GTA 6 (No Tracker)"
 slug: gta-6-free-thrax-supercar
 category: vehicles
-description: "Get Andrew Node's Truffade Thrax in GTA 6 for free: the garage glitch, the legit 20-minute route, the $70,000 register fee and patch status."
+description: "Get the blue Truffade Thrax in GTA 6 for free: the garage glitch, the legit 20-minute route, the $70,000 register fee and patch status."
 sources:
   - "GameSpot, Truffade Thrax locations | https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/"
   - "Insider Gaming, garage glitch | https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/"
   - "PC Gamer, No Flusher route | https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/"
   - "VICE, Thrax location and code | https://www.vice.com/en/article/gta-6-thrax-location/"
-  - "Rockstar Support, 30 Nov update notes (via Taish Gaming copy) | https://www.taishgaming.com/news/gta-6-update-1-003-000-patch-notes-size"
+  - "Rockstar Support, 30 Nov update notes (01.003.000) | https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
 updated: 2026-12-03
 published: 2026-12-03
 status: live
@@ -25,7 +25,7 @@ tags: [cars, supercar, glitch, thrax, ps5, xbox]
 
 # GTA 6 Free Thrax: Fastest Car, Glitch and Legit Way
 
-> - **Quick answer:** **Andrew Node's Truffade Thrax** sits in a mansion garage on **Starfish Island**. Clip into the garage with a **crouch and phone** glitch, or finish a short side quest that opens the door. It has **no tracker**, so you just drive away (GameSpot, VICE).
+> - **Quick answer:** **The blue Truffade Thrax** sits in a mansion garage on **Starfish Island**. Clip into the garage with a **crouch and phone** glitch, or finish a side quest (at least 20 minutes, VICE) that opens the door. It has **no tracker**, so you just drive away (GameSpot, VICE).
 > - **What it costs:** the car is free to take. Registering it as yours costs **$70,000** (GameSpot, PC Gamer, VICE). VICE says the legit route takes **at least 20 minutes**.
 > - **Status: legit route working; garage glitch unconfirmed after the 30 Nov update — checked 2026-12-03.** Insider Gaming said the glitch still worked after the first patch. We have not found a test on update 01.003.000. Not tested by us.
 
@@ -37,9 +37,9 @@ tags: [cars, supercar, glitch, thrax, ps5, xbox]
 
 | What | Answer | Source |
 |---|---|---|
-| The car | Andrew Node's Truffade Thrax, a blue supercar | GameSpot, VICE |
+| The car | A special blue Truffade Thrax (supercar) | GameSpot, VICE |
 | Why it is special | Insider Gaming calls it the fastest car variant in the game. VICE lists speed **9.3** and handling **7.5**. | Insider Gaming, VICE |
-| Where | A mansion garage on the south side of Starfish Island | GameSpot, PC Gamer |
+| Where | A mansion garage on Starfish Island. VICE says the east side; GameSpot and PC Gamer say the south side (PC Gamer: the backwards-L house with a jetty, toward the centre). | GameSpot, PC Gamer, VICE |
 | Tracker | None | GameSpot, VICE |
 | Register fee | $70,000 | GameSpot, PC Gamer, VICE |
 | Sell it instead | PC Gamer says the high-end car buyer pays **$20,000**, but it is a unique car | PC Gamer |
@@ -58,11 +58,11 @@ tags: [cars, supercar, glitch, thrax, ps5, xbox]
 
 Insider Gaming says you can do this at any point in the story, because the car has no tracker.
 
-1. Go to the mansion. GameSpot says it is the long house just below the word "Island" on the map, on the south side of the main oval road.
+1. Go to the mansion. VICE says it is on the east side of Starfish Island's gated community; GameSpot and PC Gamer say the south side. GameSpot describes it as the long house just below the word "Island" on the map, on the south side of the main oval road. PC Gamer calls it the backwards-L house with a jetty, toward the centre.
 2. Two guards watch the front garden. Insider Gaming says to take them out quietly first.
 3. Take a car (Insider Gaming uses the one in the driveway). **Reverse it up to the garage door**, back bumper first. Leave a **small gap** (GameSpot).
 4. Get out. Stand **in the gap** between the car and the garage door (GameSpot, Insider Gaming).
-5. Press **crouch** and **open the phone** at the same time. PS5: **Circle** and **D-pad up**. Xbox: **B** and **D-pad up** (default controls).
+5. Press **crouch** and **open the phone** at the same time (GameSpot, Insider Gaming).
 6. Keep doing it and **move a little** each time until you slip through the door (GameSpot, Insider Gaming).
 7. Inside, open the garage door, get in the Thrax and drive away (Insider Gaming).
 
@@ -83,7 +83,9 @@ The side quest opens the same garage door for you. VICE says it takes at least 2
 6. Go to the mansion. Jump the wooden fence, deal with the guard and open the garage door (VICE).
 7. Drive the Thrax out. VICE says the gate opens by itself on the way out.
 
-:::spoiler Who starts the quest, its name and the door code (names a character)
+:::spoiler Who starts the quest, its name, who owns the car and the door code (names a character)
+The game calls it Andrew Node's Thrax; the mansion is his.
+
 GameSpot says that in **Chapter 3** you get a text from **Cal** about his **"No Flusher"** group. VICE says Cal adds you to his **No Flusher Conspiracy** group chat after your first scan, and that when the group asks if you are a clone, the answer does not seem to matter.
 
 The code for the locked garage is **8554013** (GameSpot, PC Gamer, VICE). GameSpot places that garage in Ocean Beach.
@@ -128,21 +130,21 @@ VICE also says the first tag is on a sidewalk corner in South Ocean Beach.
 
 - [Insider Gaming](https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/) (23 Nov) said the glitch still worked after the first patch.
 - [GameSpot](https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/) (24 Nov) also describes it.
-- The 30 Nov update (01.003.000) lists "various collision and map boundary issues" as fixed, but does not name this garage. We have not found a test after that update, so the glitch could be gone.
+- The [30 Nov update (01.003.000)](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) lists "various collision and map boundary issues" and phone/crouch animation issues as fixed, but does not name this garage. We have not found a test after that update, so the glitch could be gone.
 - The legit route is a normal side quest, described by [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/) (26 Nov) and [VICE](https://www.vice.com/en/article/gta-6-thrax-location/) (25 Nov).
 
 <!-- What players are saying: add real embeds from content/inbox/ -->
 
 ## Credits
 
-Glitch steps and mansion location: Joey Carr at [GameSpot](https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/). Glitch walk-through, guards and patch note: Tom Henderson at [Insider Gaming](https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/). Tag order, code and resale price: Sean Martin at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/). Legit route, time, stats and register shop: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-thrax-location/).
+Glitch steps and mansion location: Joey Carr at [GameSpot](https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/). Glitch walk-through, guards and patch note: Tom Henderson at [Insider Gaming](https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/). Tag order, code and resale price: Sean Martin at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/). Legit route, time, stats and register shop: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-thrax-location/). 30 Nov update notes (01.003.000): [Rockstar Support](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s).
 
 Related: [How to steal cars in GTA 6](/cars/gta-6-how-to-steal-cars/) · [GTA 6 advanced tracker glitch](/cars/gta-6-advanced-tracker-glitch/) · [How to scan cars in GTA 6](/cars/gta-6-how-to-scan-cars/) · [GTA 6 controls](/beginner-tips/gta-6-controls/)
 
 ## FAQ
 
 ### Can I get the Thrax for free in GTA 6?
-Yes. Andrew Node's Thrax has no tracker, so you can drive it away for free. Registering it as yours costs $70,000 (GameSpot, VICE).
+Yes. This Thrax has no tracker, so you can drive it away for free. Registering it as yours costs $70,000 (GameSpot, VICE).
 
 ### Is the GTA 6 Thrax garage glitch patched?
 Unconfirmed. Insider Gaming said it worked after the first patch. We have not found a test after the 30 Nov update. The legit side-quest route still opens the garage. Checked 2026-12-03.
@@ -160,7 +162,7 @@ No. Both ways work in normal story mode on PS5 or Xbox.
 
 | Date | What changed |
 |---|---|
-| 2026-12-03 | Page created from GameSpot, Insider Gaming, PC Gamer and VICE. Glitch status after the 30 Nov update marked unconfirmed. Not tested by us. |
+| 2026-12-03 | Page created from GameSpot, Insider Gaming, PC Gamer, VICE and the official Rockstar Support 30 Nov notes. Sources disagree on which side of Starfish Island the mansion is on. Glitch status after the 30 Nov update marked unconfirmed. Not tested by us. |
 
 ---
 *Unofficial fan site, not affiliated with Rockstar Games or Take-Two.*

@@ -1,6 +1,6 @@
 {
   "type": "info-cards",
-  "alt": "Our diagram with three cards: Pays up to $205,000, About 5 minutes, Instant 4 stars (PowerPyx, PC Gamer). Not a game screenshot.",
+  "alt": "Our diagram with three cards: Pays up to $205,000 (PowerPyx, Forbes), 8 vault banks (PC Gamer), Instant 4 stars (PC Gamer). Not a game screenshot.",
   "data": {
     "category": "money",
     "title": "One vault job",
@@ -8,11 +8,11 @@
     "cards": [
       {
         "title": "Pays",
-        "body": "Up to $205,000 per vault (PowerPyx)."
+        "body": "Up to $205,000 per vault (PowerPyx, Forbes)."
       },
       {
-        "title": "Time",
-        "body": "About 5 minutes of work (PowerPyx)."
+        "title": "Banks",
+        "body": "8 banks have vaults (PC Gamer)."
       },
       {
         "title": "Risk",

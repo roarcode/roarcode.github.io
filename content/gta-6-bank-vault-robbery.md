@@ -1,5 +1,5 @@
 ---
-title: "GTA 6 Bank Vault Robbery: Up to $205,000 in 5 Minutes"
+title: "GTA 6 Bank Vault Robbery: Up to $205,000"
 title_alts:
   - "GTA 6 Best Money Method: Bank Vaults, $100K+ per Job"
   - "How to Open a Bank Vault in GTA 6 (Step by Step)"
@@ -10,9 +10,9 @@ description: "GTA 6 bank vault robbery: follow the security van, let the guard o
 sources:
   - "PC Gamer, how to open bank vaults | https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/"
   - "PowerPyx, money guide | https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"
+  - "Brian Mazique, Forbes (Yahoo syndicated copy), 3 Dec | https://tech.yahoo.com/gaming/articles/gta-6-bank-vault-pays-120050548.html"
   - "GameSpot, robberies guide | https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/"
-  - "Rockstar Support, 30 Nov update notes (via Taish Gaming copy) | https://www.taishgaming.com/news/gta-6-update-1-003-000-patch-notes-size"
-  - "r/gtaglitches, u/TheGreatWaru, 88k vault | https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/"
+  - "Rockstar Support, Title Update 930.087.001 notes, 30 Nov | https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
   - "r/GTAVI, u/gerix4, trunk tip | https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/"
 updated: 2026-12-03
 published: 2026-12-03
@@ -24,9 +24,9 @@ qa: pending
 tags: [money, banks, vaults, robberies, ps5, xbox]
 ---
 
-# GTA 6 Bank Vault Robbery: Up to $205,000 in 5 Minutes
+# GTA 6 Bank Vault Robbery: Up to $205,000
 
-> - **Quick answer:** follow a **security van** to a big bank, wait until its guard is **deep inside**, then go in, take the open vault and escape. PowerPyx says a vault pays **up to $205,000** for about **5 minutes** of work.
+> - **Quick answer:** follow a **security van** to a big bank, wait until its guard is **deep inside**, then go in, take the open vault and escape. PowerPyx and Forbes say a vault pays **up to $205,000**.
 > - **What you need:** vaults open late in the story (see the closed box). You cannot pick, drill or blow open a vault door. Only the guard can open it (PC Gamer).
 > - **Status: working — checked 2026-12-03.** This is a normal game activity, not a glitch. Expect an **instant 4-star wanted level** if the alarm goes off (PC Gamer, PowerPyx). Not tested by us.
 
@@ -38,25 +38,27 @@ tags: [money, banks, vaults, robberies, ps5, xbox]
 
 | What | Answer | Source |
 |---|---|---|
-| Pays | Up to $205,000 per vault. After the story, about $100,000 to $200,000 every 5 minutes. | PowerPyx |
-| Time | About 5 minutes per vault | PowerPyx |
-| Per minute | About $20,000 to $40,000 (our maths from PowerPyx's numbers) | PowerPyx |
+| Pays | Up to $205,000 per vault | PowerPyx, Forbes |
+| Time | About 5 minutes per vault (PowerPyx only) | PowerPyx |
+| Per minute | About $20,000 to $40,000 (our maths from PowerPyx's 5-minute estimate only) | PowerPyx |
 | Banks with vaults | 8: four in Ocean Beach, two downtown, one in Tequesta, one at the airport | PC Gamer |
 | Where to see them | Map > Robberies > Big Bank Jobs | PC Gamer |
 | Police | Instant 4-star wanted level when the alarm goes off | PC Gamer, PowerPyx |
 | Best with | Both characters. One vault fills about four bags. | PC Gamer |
 
-![Our diagram with three cards: Pays up to $205,000, About 5 minutes, Instant 4 stars (PowerPyx, PC Gamer). Not a game screenshot.](TODO: image:gta-6-bank-vault-robbery-step-1 — diagram, our own art: three cards for the payout, the time and the 4-star risk)
-*Caption: Diagram. What one vault job pays, how long it takes and the risk.*
+![Our diagram with three cards: Pays up to $205,000 (PowerPyx, Forbes), 8 vault banks (PC Gamer), Instant 4 stars (PC Gamer). Not a game screenshot.](TODO: image:gta-6-bank-vault-robbery-step-1 — diagram, our own art: three cards for the payout, how many vaults and the 4-star risk)
+*Caption: Diagram. What one vault job pays, how many vaults there are and the risk.*
 
 ## When vaults unlock
 
 PowerPyx calls vaults the fastest money in the game. You cannot do them early. Until then, PowerPyx points to selling cars and robbing jewelry stores. See [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/).
 
+Forbes (Brian Mazique, 3 Dec) also puts the top payout at **up to $205,000**, at Lombank Downtown and a Lombank in Ocean Beach. PowerPyx's **5 minutes** per vault is his estimate; no major outlet repeats that time. After the story, PowerPyx also says about $100,000 to $200,000 every 5 minutes.
+
 :::spoiler When and how vaults unlock (names a chapter, a mission and a contact)
 PowerPyx says vault robberies open at the **end of Chapter 4**, through the optional mission **That's Where The Money Is… (Wait at the Cafe)**. It works as a tutorial. PowerPyx says this is right before the game's point of no return, so finish what you want to do first.
 
-After that mission you can pay your fence **Yasmani** **$10,000** for a tip about security vans. PowerPyx says you must first do his earlier jobs (robbing **2 Payday Loan** stores). PC Gamer says that if you finish every Yasmani job and keep asking, he offers the $10,000 tip in Chapter 4. You then see **two security vans** in Vice City as **pink icons** on the map.
+After that mission you can pay your fence **Yasmani** **$10,000** for a tip about security vans. PowerPyx says you must first do his earlier jobs (robbing **2 Payday Loan** stores). PowerPyx and PC Gamer disagree on the order: PC Gamer says that if you finish every Yasmani job and keep asking, he offers the $10,000 tip in Chapter 4, and you only get the mission if you have not finished his jobs. You then see **two security vans** in Vice City as **pink icons** on the map.
 :::
 
 ## Before you start
@@ -65,7 +67,7 @@ After that mission you can pay your fence **Yasmani** **$10,000** for a tip abou
 2. **Bring a silenced gun.** Gunshots make people panic, set off the alarm or run out and call the police (PC Gamer).
 3. **Park a fast getaway vehicle** close to the door. PowerPyx says a **fast motorbike** is best for cutting through traffic.
 4. **Bring explosives.** You may need one to open a back door (PC Gamer). A **grenade** or **sticky bomb** also opens all the safe deposit boxes at once (PC Gamer).
-5. **Save first.** If the escape goes wrong, you can lose the bags you carry (GameSpot, see [fences and stash bags](/money/gta-6-fences-stash-bags/)).
+5. **Save first.** If you get caught, the cops take the bags you carry (GameSpot, see [fences and stash bags](/money/gta-6-fences-stash-bags/)).
 
 ## How to rob a bank vault
 
@@ -77,7 +79,7 @@ After that mission you can pay your fence **Yasmani** **$10,000** for a tip abou
 6. The vault is open. **Subdue the guard** inside (PC Gamer).
 7. Take all the cash from the **cart** in the vault (PC Gamer).
 8. Open the **safe deposit boxes**. Use **Focus** to see which ones have loot, then shoot them open. Or throw one grenade or sticky bomb to open them all (PC Gamer).
-9. Empty the **cash drawers** at the front and the **safe** in a back office. Safe codes are on sticky notes, screens and guards (GameSpot).
+9. Empty the **cash drawers** at the front and the **safe** in a back office (PC Gamer). Safe codes are on sticky notes, screens and guards (GameSpot).
 10. Escape. Then sell or drop off the loot (see "Getting away" below).
 
 ![Our step diagram: follow the van, wait for the guard, go in the back, loot the vault and boxes. Not a game screenshot.](TODO: image:gta-6-bank-vault-robbery-step-2 — step card, our own art: the four main steps of a vault job)
@@ -100,7 +102,7 @@ PC Gamer says the security van outside has loot too, but it can **disappear** wh
 
 GameSpot also says to change your clothes as soon as you are out. More on this: [how to lose the cops in GTA 6](/beginner-tips/gta-6-how-to-lose-the-cops/).
 
-> **Rumour / unconfirmed:** a player says that if you know you will not get away, you can put your bags in the **trunk of any car** and run. If you die after that, the bags stay in the car and you can come back for them. Source: u/gerix4 on Reddit ([link](https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/)). GameSpot says a car the police impound loses its bags, so do not count on it.
+> **Rumour / unconfirmed:** a player says that if you know you will not get away, you can put your bags in the **trunk of any car** and run. If you die after that, the bags stay in the car and you can come back for them. Source: u/gerix4 on Reddit ([link](https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/)). GameSpot only says that if you get caught, the cops take the bags you carry. No major outlet has tested the trunk trick.
 
 ![Our diagram with two cards: Get away (fast bike, then switch cars) and Cash out (fence or garage drop). Not a game screenshot.](TODO: image:gta-6-bank-vault-robbery-step-3 — diagram, our own art: two cards for the escape and the cash-out)
 *Caption: Diagram. Escape on a fast bike, switch cars, then cash out.*
@@ -115,7 +117,7 @@ GameSpot also says to change your clothes as soon as you are out. More on this: 
 
 ## Is it patched?
 
-**Status: working — checked 2026-12-03.** Vault jobs are a normal part of the game, not a glitch. The 30 Nov update notes (01.003.000) say nothing about vaults. On 2 Dec a player reported a vault job worth **$88,000** ([u/TheGreatWaru on Reddit](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/)). Not tested by us.
+**Status: working — checked 2026-12-03.** Vault jobs are a normal part of the game, not a glitch. The [30 Nov update notes](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) (01.003.000) say nothing about vaults. They do list fixes for alarm and CCTV destruction, and for NPCs not reacting during robberies. Not tested by us.
 
 ## What players are saying
 
@@ -125,14 +127,14 @@ GameSpot also says to change your clothes as soon as you are out. More on this: 
 
 ## Credits
 
-Vault steps, bank list, van bomb trick and two-player tip: Christopher Livingston at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/). Payouts, time per vault, unlock and escape plan: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/). Marked bills, dye packs, safe codes and clothes change: [GameSpot](https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/). Trunk tip: u/gerix4 on [r/GTAVI](https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/). Payout report: u/TheGreatWaru on [r/gtaglitches](https://www.reddit.com/r/gtaglitches/comments/1yayxje/saw_a_lot_of_people_saying_the_money_dupe_glitch/).
+Vault steps, bank list, van bomb trick and two-player tip: Christopher Livingston at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/). Payouts: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/) and Brian Mazique at [Forbes (Yahoo syndicated copy)](https://tech.yahoo.com/gaming/articles/gta-6-bank-vault-pays-120050548.html). Time per vault, unlock and escape plan: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/). Marked bills, dye packs, safe codes and clothes change: [GameSpot](https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/). 30 Nov update notes: [Rockstar Support](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s). Trunk tip: u/gerix4 on [r/GTAVI](https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/).
 
 Related: [GTA 6 robberies guide](/money/gta-6-robberies-guide/) · [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/) · [GTA 6 fences and stash bags](/money/gta-6-fences-stash-bags/) · [GTA 6 stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/)
 
 ## FAQ
 
 ### How much does a GTA 6 bank vault pay?
-PowerPyx says up to $205,000 per vault, and about $100,000 to $200,000 every 5 minutes after the story. PC Gamer says well over $100,000 if you also open the safe deposit boxes.
+PowerPyx and Forbes say up to $205,000 per vault. PowerPyx also says about $100,000 to $200,000 every 5 minutes after the story. PC Gamer says well over $100,000 if you also open the safe deposit boxes. Forbes says the top banks are Lombank Downtown and a Lombank in Ocean Beach.
 
 ### Can I open a GTA 6 vault myself?
 No. You cannot pick, drill or blow open the vault door. Follow a security van and let its guard open it (PC Gamer).
@@ -150,7 +152,7 @@ No. It is normal story mode on PS5 or Xbox.
 
 | Date | What changed |
 |---|---|
-| 2026-12-03 | Page created from PC Gamer, PowerPyx and GameSpot, plus two player reports from Reddit (unconfirmed). Not tested by us. |
+| 2026-12-03 | Page created from PC Gamer, PowerPyx, GameSpot and Forbes, plus one player report from Reddit (unconfirmed). Not tested by us. |
 
 ---
 *Unofficial fan site, not affiliated with Rockstar Games or Take-Two.*
