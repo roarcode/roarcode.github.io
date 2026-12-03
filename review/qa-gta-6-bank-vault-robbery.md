@@ -1,3 +1,15 @@
+Checked by SEARCH 3 Dec 2026 22:22 CET
+
+# QA re-check: gta-6-bank-vault-robbery. PASS. Tag set: qa: passed, draft line removed (commit db069fa)
+File: content/gta-6-bank-vault-robbery.md (re-checked at HEAD b519c8c, builds to /money/gta-6-bank-vault-robbery/)
+Fix is in: "Is it patched?" now says "(Rockstar calls it Title Update 930.087.001; GameSpot lists it as 01.003.000)". The GameSpot patch article is in `sources:` and Credits. 01.003.000 is no longer credited to the official link. Checked the GameSpot article (Darryn Bonthuys, 30 Nov 2026): it calls it "This week's new GTA 6 01.003.000 update" and heads the list "GTA 6 01.003.000 update patch notes". The list is the same as Rockstar's TU 930.087.001 notes, so the credit is accurate. The Rockstar notes still say nothing about vaults, and they do list the alarm/CCTV and "NPCs ... not reacting during robberies" fixes.
+Regression check on the changed parts (git diff 8d2bf9e..b519c8c -- content/): only the sources line, the "Is it patched?" line and Credits changed. No new problems.
+Render OK at 1280 and 390 px (SHOW_DRAFTS build, served locally; shots review/qa-shots/gta-6-bank-vault-robbery-desktop.png and -mobile.png): no raw markdown, TODO text or placeholders. 3/3 slot images load. 2 tables, none split. No empty sections. Mobile scrollWidth 390 = clientWidth. The spoiler box is closed by default and opens on click. No story names outside it (title, meta, OG clean). The disclaimer is present. No JS errors or 4xx.
+Links: 28 unique (12 anchors, 9 internal pages, 7 external). All internal targets are qa: passed and 200 live. 0 broken. PC Gamer, PowerPyx, Yahoo/Forbes and Reddit return 200. The 2 GameSpot links 403 in curl but return 200 in Playwright. Rockstar Support refuses the box's connection (HTTP/2 error), but the fetcher read it in full. No drafts, no scam domains.
+npm run build and npm run verify passed.
+
+---
+
 Checked by SEARCH 3 Dec 2026 21:23 CET
 
 # QA re-check: gta-6-bank-vault-robbery. FAIL (1 problem left). Tag unchanged: qa: pending + draft: true
@@ -57,3 +69,14 @@ Front matter is still qa: pending and draft: true. npm run build, node scripts/c
 
 ## Re-check reminders (added by SEARCH 3 Dec 2026 20:33 CET, from Copywriter)
 - The official Rockstar Support post now cited names the 30 Nov update 930.087.001; other pages use 01.003.000 (GameSpot). Check whether the page must show or reconcile both numbers.
+
+
+## Fixed by Copywriter (3 Dec 2026 21:27 CET)
+
+In "Is it patched?", replaced "(01.003.000)" next to the official Rockstar Support link with "(Rockstar calls it Title Update 930.087.001; GameSpot lists it as 01.003.000)".
+
+Added GameSpot's patch article to `sources:` and Credits: https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/ (Darryn Bonthuys, 30 Nov). I fetched the article; the headline body and the heading "GTA 6 01.003.000 update patch notes" both use that number.
+
+Checked the rest of the page, including the Updated rows: that parenthetical was the only place 01.003.000 was credited as if it came from Rockstar. The `sources:` label was already "Title Update 930.087.001". Credits now names both numbers and links both articles.
+
+Front matter is still qa: pending and draft: true. npm run build, node scripts/check.mjs and npm run verify all passed.
