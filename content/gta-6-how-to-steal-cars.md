@@ -15,7 +15,7 @@ updated: 2026-11-18
 status: live
 publish: true
 spoilers: minor
-qa: passed
+qa: live-review
 ---
 
 # How to Steal Cars in GTA 6: Slim Jim, Key Cloner, Trackers
@@ -86,6 +86,8 @@ PC Gamer says you can sell stolen cars at a Pay 'n' Spray, up to **three cars a 
 GameSpot's tips page says that to keep a car you take it to a Pay 'n' Spray and pay the registration fee. The worse the car, the cheaper the fee.
 
 For scanning, see [how to scan cars in GTA 6](/cars/gta-6-how-to-scan-cars/).
+
+Want the fastest car for free? See [GTA 6 free Thrax](/cars/gta-6-free-thrax-supercar/).
 
 ## FAQ
 

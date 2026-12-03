@@ -20,7 +20,7 @@ published: 2026-11-27
 status: live
 publish: true
 spoilers: minor
-qa: passed
+qa: live-review
 ---
 
 # GTA 6 Advanced Tracker Glitch: Deliver Supercars, No Cops
@@ -111,7 +111,7 @@ Polygon says the tracker will go off at that moment, but it does not matter if y
 
 Earliest of these four write-ups (23 Nov) and testing: Grant Taylor-Hill at [Insider Gaming](https://insider-gaming.com/easy-method-randy-supercars-advanced-trackers/). Pay 'n' Spray steps and damage tip: [Polygon](https://www.polygon.com/gta-6-advanced-trackers-how-to-disable-deactivate/). Taxi shortcut and Square or X prompt: Tom Bowen at [Game Rant](https://gamerant.com/gta-6-ocelot-jugular-location-randy-grand-theft-auto-6/). Step-by-step and payout: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-advanced-tracker-removal-glitch/). Tracker speed rule and red-tracker name: [GameSpot](https://www.gamespot.com/articles/how-to-steal-cars-and-remove-trackers-in-gta-6/). Players shared the same idea in the [r/GTAVI car selling thread](https://www.reddit.com/r/GTAVI/comments/1y5liiu/selling_cars_is_such_a_good_way_to_make_money/).
 
-Related: [How to steal cars in GTA 6](/cars/gta-6-how-to-steal-cars/) · [How to scan cars in GTA 6](/cars/gta-6-how-to-scan-cars/) · [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/)
+Related: [How to steal cars in GTA 6](/cars/gta-6-how-to-steal-cars/) · [How to scan cars in GTA 6](/cars/gta-6-how-to-scan-cars/) · [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/) · [GTA 6 free Thrax](/cars/gta-6-free-thrax-supercar/)
 
 ## FAQ
 

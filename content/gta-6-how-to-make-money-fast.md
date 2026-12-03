@@ -28,7 +28,7 @@ published: 2026-11-18
 status: live
 publish: true
 spoilers: minor
-qa: passed
+qa: live-review
 ---
 
 # GTA 6 How to Make Money Fast: 4 Best Ways (2026)
@@ -125,7 +125,7 @@ GameSpot says a man called **Kenton** runs a scuba-boat shop in **Key Lento**. Y
 4. Ask for the safe code if there is a safe (GameSpot).
 5. Leave fast. Destructoid says police come the longer you stay.
 
-Banks open later (Destructoid). GameSpot says big **Fleeca** banks become possible about **halfway through the story**, together with a tool that stops dye packs (ink bombs that ruin stolen notes). PowerPyx disagrees: it says the big bank vault robberies only open at the end of Chapter 4.
+Banks open later (Destructoid). GameSpot says big **Fleeca** banks become possible about **halfway through the story**, together with a tool that stops dye packs (ink bombs that ruin stolen notes). PowerPyx disagrees: it says the big bank vault robberies only open at the end of Chapter 4. Step by step: [GTA 6 bank vault robbery](/money/gta-6-bank-vault-robbery/).
 
 ![Menu screen showing cash and BuckMe balance](TODO: image:gta-6-how-to-make-money-fast-step-3 — menu screen, our own illustration of a cash total next to a BuckMe bank balance with a $20,000 cash limit note)
 *Caption: Menu screen. Keep your cash under $20,000 and bank the rest. BuckMe has a limit too.*

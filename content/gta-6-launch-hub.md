@@ -14,7 +14,7 @@ updated: 2026-11-25
 status: live
 spoilers: none
 featured: true
-qa: passed
+qa: live-review
 ---
 
 # GTA 6 Launch Hub: Release Time, Fixes and Guides (Live)
@@ -92,12 +92,14 @@ qa: passed
 - [How to Lose the Cops in GTA 6: 6 Clues to Hide](/beginner-tips/gta-6-how-to-lose-the-cops/)
 - [GTA 6 Six-Star Wanted Level: How to Get It (and Survive)](/beginner-tips/gta-6-six-star-wanted-level/)
 - [GTA 6 Robberies: Safe Codes, Alarms and Clean Getaways](/money/gta-6-robberies-guide/)
+- [GTA 6 bank vault robbery: up to $205,000](/money/gta-6-bank-vault-robbery/)
 - [GTA 6 Fences and Stash Bags: How to Sell Loot Safely](/money/gta-6-fences-stash-bags/)
 - [Can You Play GTA 6 Without Killing Anyone? How It Works](/beginner-tips/gta-6-non-lethal-playthrough/)
 - [GTA 6 Best Things to Spend Money On (and What to Skip)](/money/gta-6-what-to-spend-money-on/)
 - [GTA 6 Enterable Buildings: Dark Blue Means Enter](/beginner-tips/gta-6-enterable-buildings/)
 - [How to Switch Between Jason and Lucia in GTA 6](/beginner-tips/gta-6-how-to-change-characters/)
 - [How to Steal Cars in GTA 6: Slim Jim, Key Cloner, Trackers](/cars/gta-6-how-to-steal-cars/)
+- [GTA 6 free Thrax: fastest car, glitch and legit way](/cars/gta-6-free-thrax-supercar/)
 - [How to Fish in GTA 6: Buttons, Lures and Reeling](/beginner-tips/gta-6-how-to-fish/)
 - [GTA 6 Gone Fishing Walkthrough: First Jason Mission](/missions/gta-6-first-mission/)
 - [GTA 6 Military Base: Where Is Mile Zero Air Station?](/cars/gta-6-military-base-mile-zero/)

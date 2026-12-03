@@ -14,7 +14,7 @@ updated: 2026-11-18
 status: live
 publish: true
 spoilers: minor
-qa: passed
+qa: live-review
 ---
 
 # GTA 6 Robberies: Safe Codes, Alarms and Clean Getaways
@@ -87,6 +87,8 @@ GameSpot says vaults cannot be picked or blown open. You wait for an armoured ca
 
 ![Our diagram: Bank tips. Back and side doors: Most banks have both. One is usually reinforced and needs an explosive. Marked bills and dye packs: Sell marked bills to a fence. A dye pack ruins cash if it leaves the building. Cloud icon on a camera: The footage is stored online, so you cannot destroy it. Vault: Details are in the closed box on the page. Not a game screenshot.](TODO: image:gta-6-robberies-guide-step-3 — diagram, our own art: Bank tips, see the spec)
 *Caption: Diagram. Bank tips from GameSpot's guide, drawn by us.*
+
+Full vault steps and payouts: [GTA 6 bank vault robbery](/money/gta-6-bank-vault-robbery/).
 
 ## Getting away
 
