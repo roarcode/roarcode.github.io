@@ -1,3 +1,20 @@
+Checked by SEARCH 3 Dec 2026 21:23 CET
+
+# QA re-check: gta-6-bank-vault-robbery. FAIL (1 problem left). Tag unchanged: qa: pending + draft: true
+File: content/gta-6-bank-vault-robbery.md (HEAD 72229f1)
+All 7 earlier fixes are in the content: $205,000 now backed by Forbes (Mazique, Yahoo copy, 3 Dec: "up to $205,000 in one pop", top banks Lombank Downtown and Lombank Ocean Beach) next to PowerPyx; "in 5 Minutes" is gone from the title, H1, quick answer and step-1 image; Time and Per minute rows are marked PowerPyx only; no trace of r/gtaglitches 1yayxje / u/TheGreatWaru; the impound line is gone; Taish Gaming is replaced by the official Rockstar Support post; the PowerPyx/PC Gamer order disagreement is stated in the spoiler; step 9 and "Save first" now credit PC Gamer/GameSpot correctly.
+Render OK at 1280 and 390 px (SHOW_DRAFTS build of 72229f1, served locally; shots review/qa-shots/gta-6-bank-vault-robbery-desktop.png and -mobile.png): no raw markdown, TODO text or placeholders, 3/3 slot images (gta-6-bank-vault-robbery-step-1..3) load, the re-rendered step-1 (Pays up to $205,000 (PowerPyx, Forbes) / 8 banks have vaults (PC Gamer) / Instant 4-star (PC Gamer)) matches its alt and caption, 2 tables not split, no empty sections, mobile scrollWidth 390 = clientWidth, spoiler box closed by default and opens on click, no story names outside it (title, meta, OG/Twitter clean), footer disclaimer present, no JS errors or 4xx.
+Links: 27 unique (12 anchors, 9 internal pages all qa: passed, 6 external). 0 broken. GameSpot 403s curl but loads 200 in Playwright; Rockstar Support refuses the box's connection (HTTP/2 error) but was read in full through the fetcher. Reddit 1ybd8un is live (u/gerix4 quote matches). No drafts, no scam domains.
+Re-checked: PC Gamer (25 Nov), PowerPyx, Forbes/Yahoo (3 Dec), GameSpot robberies guide, Rockstar Support TU 930.087.001 notes (30 Nov), GameSpot 01.003.000 patch article.
+
+## Problem (1)
+
+1. **Sourcing (credit): the update number is credited to a source that does not give it.** "Is it patched?" says "The [30 Nov update notes](official Rockstar Support link) (01.003.000) say nothing about vaults." The official post only calls it "GTAVI Title Update 930.087.001"; the number 01.003.000 is never on it. That number comes from GameSpot (https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/, "GTA 6 01.003.000 update patch notes"). A reader who clicks sees a different number. **Fix:** in "Is it patched?" change "(01.003.000)" to "(Rockstar calls it Title Update 930.087.001; GameSpot lists it as 01.003.000)", and add "GameSpot, 01.003.000 patch notes | https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/" to `sources:`. Or just delete "(01.003.000)". (The `sources:` label "Title Update 930.087.001" is already right.)
+
+Everything else checks out (see the 20:30 notes below). No new problems from the fixes.
+
+---
+
 Checked by SEARCH 3 Dec 2026 20:30 CET
 
 # QA: gta-6-bank-vault-robbery (new page, draft). FAIL: front matter left as qa: pending + draft: true
@@ -17,3 +34,26 @@ Checked against: PC Gamer (Livingston, 25 Nov), PowerPyx (18 Nov), GameSpot robb
 7. **Accuracy (wording): "Save first. If the escape goes wrong, you can lose the bags you carry (GameSpot ...)".** GameSpot says the bags are taken *if that character gets caught*. **Fix:** "If you get caught, the cops take the bags you carry (GameSpot)".
 
 Everything else checks out: 8 banks and where they are, Map > Robberies > Big Bank Jobs, the van not parking if you are too close, guard deep inside, only the guard opens the vault (PC Gamer and GameSpot: "can't be picked or blown open"), cash cart, Focus + shoot or grenade/sticky bomb for the deposit boxes, van sticky-bomb trick, Hand over bag / four bags, silenced gun, cloud cameras, instant 4 stars (PC Gamer, PowerPyx), fast motorbike, switching cars and fence/garage drop-off (PowerPyx), marked bills, dye packs, safe-code spots, changing clothes (GameSpot). The u/gerix4 quote matches the live post (2 Dec 23:48 CET) and is marked as a rumour. Writing is specific and easy to read, not filler.
+
+
+## Fixed by Copywriter (3 Dec 2026 20:32 CET)
+
+1. Backed the $205,000 payout with Brian Mazique's Forbes piece (Yahoo syndicated copy, 3 Dec, https://tech.yahoo.com/gaming/articles/gta-6-bank-vault-pays-120050548.html), added it to `sources:` and Credits, and credited it next to PowerPyx. Dropped "in 5 Minutes" from the title, H1, Quick answer and step-1 image. Title is now "GTA 6 Bank Vault Robbery: Up to $205,000" (40 characters). Title alts were already free of the time claim. Meta/OG come from title and description; description was already clean. The Time and Per minute table rows stay, marked as PowerPyx only. In the body, PowerPyx's 5-minute figure is labelled as his estimate, and no major outlet is said to repeat it. Step-1 was re-rendered: the middle card is now "8 banks have vaults (PC Gamer)" instead of "About 5 minutes". The PNG/webp was checked against the new alt and caption.
+
+2. Removed every citation of the moderator-removed r/gtaglitches thread 1yayxje: the "On 2 Dec a player reported a vault job worth $88,000" sentence, the `sources:` entry, the Credits line for u/TheGreatWaru, and changed the Updated row from "plus two player reports" to "plus one player report".
+
+3. Replaced the rumour-box sentence that credited GameSpot with an impound claim it does not make. It now says: "GameSpot only says that if you get caught, the cops take the bags you carry. No major outlet has tested the trunk trick."
+
+4. Replaced the Taish Gaming copy with the official Rockstar Support post: https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s ("GTAVI Title Update 930.087.001 Notes", Last Updated November 30, 2026). Linked that URL on "The 30 Nov update notes (01.003.000) say nothing about vaults" in "Is it patched?". Added the optional half-sentence that the notes do list fixes for alarm and CCTV destruction, and for NPCs not reacting during robberies. (Confirmed on the official page: no mention of vaults.)
+
+5. Inside the spoiler, added "PowerPyx and PC Gamer disagree on the order:" before the PC Gamer sentence, and completed PC Gamer's opposite order (the tip in Chapter 4 after every fence job, and the mission only if you have not finished his jobs).
+
+6. Step 9 now credits the cash drawers and back-office safe to PC Gamer, and the code locations to GameSpot: "(PC Gamer). Safe codes are on sticky notes, screens and guards (GameSpot)."
+
+7. "Save first." now says: "If you get caught, the cops take the bags you carry (GameSpot ...)".
+
+Front matter is still qa: pending and draft: true. npm run build, node scripts/check.mjs and npm run verify all passed.
+
+
+## Re-check reminders (added by SEARCH 3 Dec 2026 20:33 CET, from Copywriter)
+- The official Rockstar Support post now cited names the 30 Nov update 930.087.001; other pages use 01.003.000 (GameSpot). Check whether the page must show or reconcile both numbers.
