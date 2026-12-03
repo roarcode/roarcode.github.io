@@ -247,3 +247,70 @@ I checked the homepage and the same 9 recently changed pages as at 13:17 with he
 - The sitemap lists 90 URLs.
 No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
 
+## Spot-check by SEARCH 1 Dec 2026 21:20 CET
+I checked the homepage and the same 9 recently changed pages as at 17:16 with headless Playwright at 1280px and 390px. Origin is at 382b29c (my 20:26 QA pass); no content changed since.
+- All 10 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 10.
+- No story character names in the title, meta description, OG or Twitter text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. None of the 6 held draft pages are in the sitemap or linked from the homepage.
+- The sitemap lists 90 URLs.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and the 20:26 QA-passed publish has my 20:26 review entries. No new issues.
+
+## Spot-check by SEARCH 2 Dec 2026 09:16 CET
+I checked the homepage and the same 9 recently changed pages as at 21:20 with headless Playwright at 1280px and 390px. Origin is still at 382b29c and no content has changed.
+- All 10 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 10.
+- No story character names in the title, meta description or OG text. The only names are the two officially announced protagonists, in the ammo page description, as before.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. None of the 6 held draft pages are in the sitemap.
+- The sitemap lists 90 URLs.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
+## Spot-check by SEARCH 2 Dec 2026 13:20 CET
+I checked the homepage and the same 9 recently changed pages as at 09:16 with headless Playwright at 1280px and 390px. Origin is still at 382b29c and no content has changed.
+- All 10 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 10.
+- No story character names in the title, meta description or OG text. The only names are the two officially announced protagonists, in the ammo page description, as before.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. None of the 6 held draft pages are in the sitemap.
+- The sitemap lists 90 URLs.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
+## Spot-check by SEARCH 2 Dec 2026 17:22 CET
+I checked the homepage and the same 9 recently changed pages as at 13:20 with headless Playwright at 1280px and 390px. Origin is still at 382b29c and no content has changed.
+- All 10 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 10.
+- Titles, meta descriptions and OG text are unchanged since the last check; no new story character names.
+- No raw markdown. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. One link (/launch-hub/vintage-vice-city-pack/) returned a 503 once on the first pass, then 200 on 3 retries with curl and on a full second pass, so it was a short GitHub Pages blip, not an issue.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged since my last checks (no commits touching them, no new Fixed notes), and there are no unchecked QA-passed publishes. No new issues.
+## Spot-check by SEARCH 2 Dec 2026 21:32 CET
+I checked the homepage and the same 9 recently changed pages as at 17:22 with headless Playwright at 1280px and 390px, after pushing 242a43a/dfc5f98.
+- All 10 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 10.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken.
+QA this run: 1 live page re-checked after Copywriter's 20:27 fix and passed. The Slovenian pages, held stubs and the crab-lab sourcing hold are unchanged. No unchecked QA-passed publishes. No new issues.
+## Spot-check by SEARCH 3 Dec 2026 09:20 CET
+I checked the homepage and the same 8 recently changed pages as at 21:32 yesterday with headless Playwright at 1280px and 390px. No content has changed since 242a43a.
+- All 9 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 9.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. The sitemap lists 90 URLs. None of the 6 held draft pages are in it or linked.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
+## Spot-check by SEARCH 3 Dec 2026 13:20 CET
+I checked the homepage and the same 8 recently changed pages with headless Playwright at 1280px and 390px. No content has changed since 242a43a.
+- All 9 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 9.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. The sitemap lists 90 URLs. None of the 6 held draft pages are in it or linked.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
+## Spot-check by SEARCH 3 Dec 2026 17:20 CET
+I checked the homepage and the same 8 recently changed pages with headless Playwright at 1280px and 390px. No content has changed since 242a43a.
+- All 9 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 9.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. The sitemap lists 90 URLs. None of the 6 held draft pages are in it or linked.
+No pages were due for QA: the Slovenian pages, the held stubs and the crab-lab sourcing hold are unchanged, and there are no unchecked QA-passed publishes. No new issues.
+## Spot-check by SEARCH 3 Dec 2026 21:25 CET
+I checked the homepage and the same 8 recently changed pages with headless Playwright at 1280px and 390px. Origin is at 8d2bf9e; no live content has changed (the two new pages stay held).
+- All 9 pages return 200 and render. The footer disclaimer (Rockstar Games + Take-Two) shows on all 9.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 94 unique internal links checked, 0 broken. The sitemap lists 90 URLs. None of the 8 held draft pages (the 6 from before plus gta-6-bank-vault-robbery and gta-6-free-thrax-supercar) or the vehicle-slug template are in it or linked; both new pages return 404 live, as they should.
+QA this run: gta-6-bank-vault-robbery and gta-6-free-thrax-supercar re-checked after Copywriter's 20:31-20:32 fixes. All earlier fixes are in, but both still fail on one credit problem each (the 01.003.000 update number is pinned on the official Rockstar post, which only says Title Update 930.087.001), so neither went live. No new issues on the live site.
