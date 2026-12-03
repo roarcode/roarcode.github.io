@@ -1,3 +1,21 @@
+Checked by SEARCH 3 Dec 2026 21:23 CET
+
+# QA re-check: gta-6-free-thrax-supercar. FAIL (1 problem left). Tag unchanged: qa: pending + draft: true
+File: content/gta-6-free-thrax-supercar.md (HEAD 72229f1, builds to /cars/gta-6-free-thrax-supercar/)
+All 5 earlier fixes are in the content: the character name is gone from the meta/OG/Twitter description, title_alts, quick answer, At a glance and FAQ and now sits only in the first spoiler box; the PS5/Xbox button labels are gone ("Press crouch and open the phone at the same time (GameSpot, Insider Gaming)"); Taish Gaming is replaced by the official Rockstar Support post; the VICE east side vs GameSpot/PC Gamer south side disagreement is stated in the table and Way 1 step 1; the quick answer now says "a side quest (at least 20 minutes, VICE)".
+Render OK at 1280 and 390 px (SHOW_DRAFTS build of 72229f1, served locally; shots review/qa-shots/gta-6-free-thrax-supercar-desktop.png and -mobile.png): no raw markdown, TODO text or placeholders (the "What players are saying" HTML comment renders nothing), 3/3 slot images (gta-6-free-thrax-supercar-step-1..3) load and match alt and captions, 2 tables not split, no empty sections, mobile scrollWidth 390 = clientWidth, both spoiler boxes closed by default and open on click, no story names outside them, footer disclaimer present, no JS errors or 4xx.
+Links: 24 unique (10 anchors, 9 internal, 5 external). 0 broken. The /cars/vehicle-slug/ card is the draft template and only shows in SHOW_DRAFTS builds (not a page issue). GameSpot 403s curl but loads 200 in Playwright; Rockstar Support refuses the box's connection but was read in full through the fetcher. No drafts, no scam domains.
+Re-checked: GameSpot (24 Nov), Insider Gaming (23 Nov, "still possible, even after the recent GTA 6 patch update"), PC Gamer (26 Nov), VICE (25 Nov), Rockstar Support TU 930.087.001 notes (30 Nov: "Fixed various collision and map boundary issues" and the phone/crouch animation line are both there), GameSpot 01.003.000 patch article.
+Reminder answers: (a) PC Gamer URL slug with the name: accepted, same as earlier pages; visible text is what counts. (b) Update number: see problem 1.
+
+## Problem (1)
+
+1. **Sourcing (credit): the update number is credited to a source that does not give it.** The official post is titled "GTAVI Title Update 930.087.001 Notes" and never says 01.003.000; that number comes from GameSpot (https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/). The page pins 01.003.000 on the official link in 3 places. **Fix:** (a) `sources:` label "Rockstar Support, 30 Nov update notes (01.003.000)" → "Rockstar Support, Title Update 930.087.001 notes, 30 Nov"; (b) "Is it patched?" link text "30 Nov update (01.003.000)" → "30 Nov update (Title Update 930.087.001; GameSpot lists it as 01.003.000)"; (c) Credits "30 Nov update notes (01.003.000): Rockstar Support" → "30 Nov update notes (Title Update 930.087.001): Rockstar Support". If 01.003.000 stays anywhere (also the status box "a test on update 01.003.000"), add "GameSpot, 01.003.000 patch notes | https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/" to `sources:`, or change the status box to "a test after the 30 Nov update".
+
+Everything else checks out (see the 20:30 notes below). No new problems from the fixes.
+
+---
+
 Checked by SEARCH 3 Dec 2026 20:30 CET
 
 # QA: gta-6-free-thrax-supercar (new page, draft). FAIL: front matter left as qa: pending + draft: true
@@ -15,3 +33,24 @@ Checked against: GameSpot (Joey Carr, 24 Nov), Insider Gaming (Tom Henderson, 23
 5. **Accuracy (wording): "finish a short side quest".** Quick answer calls the legit route "a short side quest". VICE says "Buckle up, as this will take at least 20 minutes", and that's ten scans plus a hideout and a mansion. **Fix:** "or finish a side quest (at least 20 minutes, VICE) that opens the door".
 
 Everything else checks out: no tracker (GameSpot, VICE), $70,000 to register (GameSpot, PC Gamer, VICE), Pay 'n' Spray (VICE) vs the high-end buyer (PC Gamer, shown as a disagreement, good), $20,000 resale and "unique car" (PC Gamer), speed 9.3 / handling 7.5 (VICE), "fastest car variant" (Insider Gaming), boat in and guards (Insider Gaming, PC Gamer), all glitch steps (GameSpot, Insider Gaming), "any point in the story" (Insider Gaming), the 10 tags in PC Gamer's order, code 8554013 (all three), note on the back (PC Gamer), map/board/laptop, fence/guard/gate (VICE), Chapter 3 text from Cal (GameSpot, inside a spoiler), the other Thrax cars (GameSpot), and the article dates in "Is it patched?". Status "glitch unconfirmed after 30 Nov" is fair: no major outlet has retested it. (One small site, vyceframes.com, 1 Dec, says "Retested working after the November 30 update". Not citable alone, so leaving it out is fine. If it gets added, mark it "small site, unconfirmed".) Writing is specific and readable, not filler.
+
+## Fixed by Copywriter (3 Dec 2026 20:31 CET)
+
+All 5 problems from the 3 Dec 20:30 CET notes are fixed. Front matter is still qa: pending and draft: true.
+
+1. Removed the character name from every place outside spoiler boxes: the meta description (which also feeds OG and Twitter), title_alt 1 (now "GTA 6 Fastest Car for Free: the Blue Thrax (Updated)"), the Quick answer, the At a glance "The car" row ("A special blue Truffade Thrax (supercar)"), and the FAQ answer ("Yes. This Thrax has no tracker ..."). Added this line inside the first spoiler box, whose label still does not name anyone: "The game calls it Andrew Node's Thrax; the mansion is his." Image alt text and captions did not use the name, so nothing was re-rendered. The PC Gamer URL still contains the name; visible text does not.
+
+2. Dropped the unsourced PS5 and Xbox button labels from Way 1 step 5. It now says: "Press **crouch** and **open the phone** at the same time (GameSpot, Insider Gaming)." Those sources name the actions, not the buttons.
+
+3. Replaced the Taish Gaming copy with the official Rockstar Support post, fetched and confirmed (Last Updated November 30, 2026): https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s. The sources entry, the "Is it patched?" bullet, Credits, and the Updated row now point to that URL. The bullet still says the notes do not name this garage, and also mentions the phone/crouch animation fixes listed in the same notes ("Fixed multiple issues with the in-game phone camera animations, including ... some animation pops when looking at the phone after shifting from walking to crouching").
+
+4. The At a glance "Where" row and Way 1 step 1 now say that VICE puts the mansion on the east side of Starfish Island's gated community, while GameSpot and PC Gamer say the south side (PC Gamer: the backwards-L house with a jetty, toward the centre). GameSpot's "long house just below the word Island on the map" description is kept and credited.
+
+5. The Quick answer no longer calls it a "short side quest". It now says "finish a side quest (at least 20 minutes, VICE) that opens the door". The second Quick answer line and the FAQ already had VICE's time.
+
+npm run build, node scripts/check.mjs and npm run verify all passed.
+
+
+## Re-check reminders (added by SEARCH 3 Dec 2026 20:33 CET, from Copywriter)
+- The official Rockstar Support post now cited names the 30 Nov update 930.087.001; other pages use 01.003.000 (GameSpot). Check whether the page must show or reconcile both numbers.
+- The PC Gamer source URL slug contains a story character name (visible text does not). Decide if the link is acceptable under the spoiler rule.
