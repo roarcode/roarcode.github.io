@@ -1,0 +1,27 @@
+{
+  "type": "step-card",
+  "alt": "Our step diagram: follow the van, wait for the guard, go in the back, loot the vault and boxes. Not a game screenshot.",
+  "data": {
+    "category": "money",
+    "title": "The vault job",
+    "steps": [
+      {
+        "title": "Follow",
+        "body": "Tail the security van at a distance."
+      },
+      {
+        "title": "Wait",
+        "body": "Let the guard get deep inside and open the vault."
+      },
+      {
+        "title": "Go in the back",
+        "body": "Snap gun or explosive on a back door."
+      },
+      {
+        "title": "Loot",
+        "body": "Cash cart, deposit boxes, drawers and safe."
+      }
+    ],
+    "card_height": 280
+  }
+}

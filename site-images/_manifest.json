@@ -2143,5 +2143,53 @@
     "bytes": 57408,
     "alt": "Table of what the GTA 6 stash bag glitch pays: Insider Gaming and Game Rant say each pickup adds the starting value, VICE and PC Gamer say each pickup doubles the contents, Insider Gaming says about 8 to 12 pickups and Game Rant says about 12, GamesRadar+ says if you keep going the value can drop even to zero, VICE got $277,200 in one bag and says a full van is about $2.72 million, one unconfirmed player claim says $700,000 for two jewelry bags. Sources disagree. Not a game screenshot.",
     "type": "compare-table"
+  },
+  "gta-6-bank-vault-robbery-step-1": {
+    "file": "gta-6-bank-vault-robbery-step-1.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 25448,
+    "alt": "Our diagram with three cards: Pays up to $205,000, About 5 minutes, Instant 4 stars (PowerPyx, PC Gamer). Not a game screenshot.",
+    "type": "info-cards"
+  },
+  "gta-6-bank-vault-robbery-step-2": {
+    "file": "gta-6-bank-vault-robbery-step-2.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 27448,
+    "alt": "Our step diagram: follow the van, wait for the guard, go in the back, loot the vault and boxes. Not a game screenshot.",
+    "type": "step-card"
+  },
+  "gta-6-bank-vault-robbery-step-3": {
+    "file": "gta-6-bank-vault-robbery-step-3.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 25500,
+    "alt": "Our diagram with two cards: Get away (fast bike, then switch cars) and Cash out (fence or garage drop). Not a game screenshot.",
+    "type": "info-cards"
+  },
+  "gta-6-free-thrax-supercar-step-1": {
+    "file": "gta-6-free-thrax-supercar-step-1.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 28972,
+    "alt": "Our diagram with three cards: Free to take, No tracker, $70,000 to register (GameSpot, VICE). Not a game screenshot.",
+    "type": "info-cards"
+  },
+  "gta-6-free-thrax-supercar-step-2": {
+    "file": "gta-6-free-thrax-supercar-step-2.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 28706,
+    "alt": "Our step diagram: reverse to the door, leave a gap, stand in it, crouch plus phone until you slip in. Not a game screenshot.",
+    "type": "step-card"
+  },
+  "gta-6-free-thrax-supercar-step-3": {
+    "file": "gta-6-free-thrax-supercar-step-3.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 24308,
+    "alt": "Our diagram with two cards: Keep it ($70,000 to register) and Sell it ($20,000, PC Gamer). Not a game screenshot.",
+    "type": "info-cards"
   }
 }

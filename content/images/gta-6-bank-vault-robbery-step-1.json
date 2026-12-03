@@ -1,0 +1,24 @@
+{
+  "type": "info-cards",
+  "alt": "Our diagram with three cards: Pays up to $205,000, About 5 minutes, Instant 4 stars (PowerPyx, PC Gamer). Not a game screenshot.",
+  "data": {
+    "category": "money",
+    "title": "One vault job",
+    "cols": 3,
+    "cards": [
+      {
+        "title": "Pays",
+        "body": "Up to $205,000 per vault (PowerPyx)."
+      },
+      {
+        "title": "Time",
+        "body": "About 5 minutes of work (PowerPyx)."
+      },
+      {
+        "title": "Risk",
+        "body": "Instant 4-star wanted level when the alarm goes off (PC Gamer)."
+      }
+    ],
+    "note": "Our diagram, not a game screenshot."
+  }
+}

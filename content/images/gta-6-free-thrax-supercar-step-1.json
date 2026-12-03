@@ -1,0 +1,24 @@
+{
+  "type": "info-cards",
+  "alt": "Our diagram with three cards: Free to take, No tracker, $70,000 to register (GameSpot, VICE). Not a game screenshot.",
+  "data": {
+    "category": "vehicles",
+    "title": "The free Thrax",
+    "cols": 3,
+    "cards": [
+      {
+        "title": "Free to take",
+        "body": "Drive it out of the mansion garage (GameSpot, VICE)."
+      },
+      {
+        "title": "No tracker",
+        "body": "No police alert when you take it (GameSpot, VICE)."
+      },
+      {
+        "title": "$70,000",
+        "body": "The fee to register it as yours (GameSpot, PC Gamer, VICE)."
+      }
+    ],
+    "note": "Our diagram, not a game screenshot."
+  }
+}

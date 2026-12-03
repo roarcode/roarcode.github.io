@@ -1,0 +1,27 @@
+{
+  "type": "step-card",
+  "alt": "Our step diagram: reverse to the door, leave a gap, stand in it, crouch plus phone until you slip in. Not a game screenshot.",
+  "data": {
+    "category": "vehicles",
+    "title": "The garage glitch",
+    "steps": [
+      {
+        "title": "Reverse",
+        "body": "Back bumper to the garage door."
+      },
+      {
+        "title": "Leave a gap",
+        "body": "A small space between car and door."
+      },
+      {
+        "title": "Stand in it",
+        "body": "Get out and step into the gap."
+      },
+      {
+        "title": "Crouch + phone",
+        "body": "Press both at once. Move a little. Repeat."
+      }
+    ],
+    "card_height": 280
+  }
+}

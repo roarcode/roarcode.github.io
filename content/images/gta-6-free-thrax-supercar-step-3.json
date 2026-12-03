@@ -1,0 +1,20 @@
+{
+  "type": "info-cards",
+  "alt": "Our diagram with two cards: Keep it ($70,000 to register) and Sell it ($20,000, PC Gamer). Not a game screenshot.",
+  "data": {
+    "category": "vehicles",
+    "title": "Keep it or sell it",
+    "cols": 2,
+    "cards": [
+      {
+        "title": "Keep it",
+        "body": "Pay $70,000 to register it (GameSpot, PC Gamer, VICE)."
+      },
+      {
+        "title": "Sell it",
+        "body": "$20,000 from the high-end car buyer. It is a unique car (PC Gamer)."
+      }
+    ],
+    "note": "Our diagram, not a game screenshot."
+  }
+}

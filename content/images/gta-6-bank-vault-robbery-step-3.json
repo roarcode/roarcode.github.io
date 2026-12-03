@@ -1,0 +1,20 @@
+{
+  "type": "info-cards",
+  "alt": "Our diagram with two cards: Get away (fast bike, then switch cars) and Cash out (fence or garage drop). Not a game screenshot.",
+  "data": {
+    "category": "money",
+    "title": "After the vault",
+    "cols": 2,
+    "cards": [
+      {
+        "title": "Get away",
+        "body": "Fast motorbike through traffic, then switch to another car (PowerPyx)."
+      },
+      {
+        "title": "Cash out",
+        "body": "Drop the cash with your fence or at one of your garages (PowerPyx)."
+      }
+    ],
+    "note": "Our diagram, not a game screenshot."
+  }
+}
