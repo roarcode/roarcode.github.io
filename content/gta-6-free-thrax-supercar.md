@@ -12,7 +12,8 @@ sources:
   - "Insider Gaming, garage glitch | https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/"
   - "PC Gamer, No Flusher route | https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/"
   - "VICE, Thrax location and code | https://www.vice.com/en/article/gta-6-thrax-location/"
-  - "Rockstar Support, 30 Nov update notes (01.003.000) | https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+  - "Rockstar Support, Title Update 930.087.001 notes, 30 Nov | https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+  - "GameSpot, 01.003.000 patch notes | https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/"
 updated: 2026-12-03
 published: 2026-12-03
 status: live
@@ -27,7 +28,7 @@ tags: [cars, supercar, glitch, thrax, ps5, xbox]
 
 > - **Quick answer:** **The blue Truffade Thrax** sits in a mansion garage on **Starfish Island**. Clip into the garage with a **crouch and phone** glitch, or finish a side quest (at least 20 minutes, VICE) that opens the door. It has **no tracker**, so you just drive away (GameSpot, VICE).
 > - **What it costs:** the car is free to take. Registering it as yours costs **$70,000** (GameSpot, PC Gamer, VICE). VICE says the legit route takes **at least 20 minutes**.
-> - **Status: legit route working; garage glitch unconfirmed after the 30 Nov update — checked 2026-12-03.** Insider Gaming said the glitch still worked after the first patch. We have not found a test on update 01.003.000. Not tested by us.
+> - **Status: legit route working; garage glitch unconfirmed after the 30 Nov update — checked 2026-12-03.** Insider Gaming said the glitch still worked after the first patch. We have not found a test after the 30 Nov update. Not tested by us.
 
 **Words used on this page.** A *glitch* is a bug you can use on purpose. *Clipping* means walking through a wall or door the game should block. A *tracker* is a device in a car that tells the police where it is. *Registering* a car makes it your own personal vehicle. *WAiNK* is the phone app that scans things. A *Pay 'n' Spray* is a car shop.
 
@@ -130,14 +131,14 @@ VICE also says the first tag is on a sidewalk corner in South Ocean Beach.
 
 - [Insider Gaming](https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/) (23 Nov) said the glitch still worked after the first patch.
 - [GameSpot](https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/) (24 Nov) also describes it.
-- The [30 Nov update (01.003.000)](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) lists "various collision and map boundary issues" and phone/crouch animation issues as fixed, but does not name this garage. We have not found a test after that update, so the glitch could be gone.
+- The [30 Nov update (Title Update 930.087.001)](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) lists "various collision and map boundary issues" and phone/crouch animation issues as fixed, but does not name this garage. [GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/) lists that update as 01.003.000. We have not found a test after that update, so the glitch could be gone.
 - The legit route is a normal side quest, described by [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/) (26 Nov) and [VICE](https://www.vice.com/en/article/gta-6-thrax-location/) (25 Nov).
 
 <!-- What players are saying: add real embeds from content/inbox/ -->
 
 ## Credits
 
-Glitch steps and mansion location: Joey Carr at [GameSpot](https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/). Glitch walk-through, guards and patch note: Tom Henderson at [Insider Gaming](https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/). Tag order, code and resale price: Sean Martin at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/). Legit route, time, stats and register shop: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-thrax-location/). 30 Nov update notes (01.003.000): [Rockstar Support](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s).
+Glitch steps and mansion location: Joey Carr at [GameSpot](https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/). Glitch walk-through, guards and patch note: Tom Henderson at [Insider Gaming](https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/). Tag order, code and resale price: Sean Martin at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/). Legit route, time, stats and register shop: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-thrax-location/). 30 Nov update notes (Title Update 930.087.001): [Rockstar Support](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s). [GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/) lists that update as 01.003.000.
 
 Related: [How to steal cars in GTA 6](/cars/gta-6-how-to-steal-cars/) · [GTA 6 advanced tracker glitch](/cars/gta-6-advanced-tracker-glitch/) · [How to scan cars in GTA 6](/cars/gta-6-how-to-scan-cars/) · [GTA 6 controls](/beginner-tips/gta-6-controls/)
 

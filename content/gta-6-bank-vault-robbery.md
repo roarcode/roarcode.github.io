@@ -12,6 +12,7 @@ sources:
   - "PowerPyx, money guide | https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"
   - "Brian Mazique, Forbes (Yahoo syndicated copy), 3 Dec | https://tech.yahoo.com/gaming/articles/gta-6-bank-vault-pays-120050548.html"
   - "GameSpot, robberies guide | https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/"
+  - "GameSpot, 01.003.000 patch notes | https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/"
   - "Rockstar Support, Title Update 930.087.001 notes, 30 Nov | https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
   - "r/GTAVI, u/gerix4, trunk tip | https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/"
 updated: 2026-12-03
@@ -117,7 +118,7 @@ GameSpot also says to change your clothes as soon as you are out. More on this: 
 
 ## Is it patched?
 
-**Status: working — checked 2026-12-03.** Vault jobs are a normal part of the game, not a glitch. The [30 Nov update notes](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) (01.003.000) say nothing about vaults. They do list fixes for alarm and CCTV destruction, and for NPCs not reacting during robberies. Not tested by us.
+**Status: working — checked 2026-12-03.** Vault jobs are a normal part of the game, not a glitch. The [30 Nov update notes](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) (Rockstar calls it Title Update 930.087.001; GameSpot lists it as 01.003.000) say nothing about vaults. They do list fixes for alarm and CCTV destruction, and for NPCs not reacting during robberies. Not tested by us.
 
 ## What players are saying
 
@@ -127,7 +128,7 @@ GameSpot also says to change your clothes as soon as you are out. More on this: 
 
 ## Credits
 
-Vault steps, bank list, van bomb trick and two-player tip: Christopher Livingston at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/). Payouts: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/) and Brian Mazique at [Forbes (Yahoo syndicated copy)](https://tech.yahoo.com/gaming/articles/gta-6-bank-vault-pays-120050548.html). Time per vault, unlock and escape plan: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/). Marked bills, dye packs, safe codes and clothes change: [GameSpot](https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/). 30 Nov update notes: [Rockstar Support](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s). Trunk tip: u/gerix4 on [r/GTAVI](https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/).
+Vault steps, bank list, van bomb trick and two-player tip: Christopher Livingston at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/). Payouts: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/) and Brian Mazique at [Forbes (Yahoo syndicated copy)](https://tech.yahoo.com/gaming/articles/gta-6-bank-vault-pays-120050548.html). Time per vault, unlock and escape plan: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/). Marked bills, dye packs, safe codes and clothes change: [GameSpot](https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/). 30 Nov update notes: [Rockstar Support](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) (Title Update 930.087.001); GameSpot lists it as 01.003.000 ([patch article](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/)). Trunk tip: u/gerix4 on [r/GTAVI](https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/).
 
 Related: [GTA 6 robberies guide](/money/gta-6-robberies-guide/) · [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/) · [GTA 6 fences and stash bags](/money/gta-6-fences-stash-bags/) · [GTA 6 stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/)
 
