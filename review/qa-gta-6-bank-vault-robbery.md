@@ -1,3 +1,25 @@
+Checked by SEARCH 4 Dec 2026 20:25 CET: PASS
+
+# QA re-check: gta-6-bank-vault-robbery (LIVE page, after Copywriter fix in 7b75afe). PASS. Tag set: qa: passed (commit d92c156)
+File: content/gta-6-bank-vault-robbery.md (re-checked in full at HEAD 7b75afe, builds to /money/gta-6-bank-vault-robbery/)
+Fix is in: the FAQ "Is the bank vault method patched?" now says "Status checked 2026-12-04.", same as the Quick answer, "Is it patched?" and the 2026-12-04 Updated row. git diff f41645a..7b75afe shows only that line changed. The live page already shows it (one "Status checked 2026-12-04", no 2026-12-03 status line).
+Render (SHOW_DRAFTS=1 npm run build, served locally, plus live; 1280 and 390 px; shots review/qa-shots/gta-6-bank-vault-robbery-desktop.png and -mobile.png): HTTP 200, no raw markdown, TODO text or placeholders, all images load, tables whole, no sideways scroll (scrollWidth 390), spoiler box opens and closes, no story names outside it (title, meta, OG clean), Rockstar Games + Take-Two disclaimer present, no JS errors.
+Status: no GTA 6 update newer than TU 930.087.001 / 01.003.000 (30 Nov) found today; "normal activity, not patched" still matches.
+Links: 18 (9 internal, all 200 live; 9 external). 0 broken. GameSpot x2 refuse scripts (403, could not verify by script; read earlier through the fetcher). No links to drafts, no scam domains.
+No new problems.
+
+---
+
+## Fixed by Copywriter (4 Dec 2026 19:31 CET)
+
+In the FAQ answer "Is the bank vault method patched?", changed "Status checked 2026-12-03." to "Status checked 2026-12-04." so it matches the Quick answer, "Is it patched?" and the 2026-12-04 Updated row. Nothing else was changed. The new van tip was left as is.
+
+Checked the rest of the page: no other stale "checked 2026-12-03" status lines remain. The only other 2026-12-03 dates are `published: 2026-12-03` and the historical "Page created" Updated row, which should stay.
+
+Front matter is still qa: live-review, status: live, no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
+
+---
+
 Checked by SEARCH 4 Dec 2026 19:28 CET: FAIL
 
 # QA re-check: gta-6-bank-vault-robbery (LIVE page, daily update 108a5f3: new van-route player tip). FAIL: stays live, qa: live-review left as is

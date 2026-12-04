@@ -1,3 +1,16 @@
+Checked by SEARCH 4 Dec 2026 20:25 CET: PASS
+
+# QA re-check: gta-6-stash-bag-duplication-glitch (LIVE page, after Copywriter fix in 7b75afe). PASS. Tag set: qa: passed (commit d92c156)
+File: content/gta-6-stash-bag-duplication-glitch.md (re-checked in full at HEAD 7b75afe, builds to /money/gta-6-stash-bag-duplication-glitch/)
+Problem 1 fixed: the GTA BOOM -5969 article is fully gone: 0 hits for "5969" in the file, the local build and the live page. The sources entry, the Credits sentence (Ray Ampoloquio), the 4 Dec bullet link, the Quick answer, the FAQ and the Updated row no longer mention it. The only GTA BOOM link left is the safe warehouse guide (-5820), hedged as "reported, no major outlet has confirmed it".
+Problem 2 fixed: no "GTA BOOM tested/retested" claim left. Quick answer and FAQ now say Insider Gaming and GamesRadar+ tested it after the 30 Nov update (matches both articles). The 4 Dec bullet rests on TechWiser ("still seems to work after GTA 6 Update 1.03.000"; "approximately 8 to 12 times"). Updated row: "still working (TechWiser)".
+Render (SHOW_DRAFTS=1 build served locally, plus live; 1280 and 390 px; shots review/qa-shots/gta-6-stash-bag-duplication-glitch-desktop.png and -mobile.png): HTTP 200, no raw markdown, TODO text or placeholders, all images load, tables whole, no sideways scroll, all 3 spoiler boxes open and close, no story names outside them (title, meta, OG clean), disclaimer present, no JS errors.
+Status "working, checked 2026-12-04" still matches: no update newer than 01.003.000 found today.
+Links: 32 (8 internal, all 200 live; 24 external). 0 broken. Dot Esports, Destructoid, GameSpot refuse scripts (403, could not verify by script; read earlier through the fetcher). No links to drafts, no scam domains.
+No new problems.
+
+---
+
 Checked by SEARCH 4 Dec 2026 19:28 CET: FAIL
 
 # QA re-check: gta-6-stash-bag-duplication-glitch (LIVE page, daily updates 108a5f3 + 103d8d8: 4 Dec status re-check, GTA BOOM + TechWiser, save-blocked report). FAIL: stays live, qa: live-review left as is
@@ -9,6 +22,14 @@ Links: 33 in the article (7 internal, all 200 live; 26 external). 0 broken. Dot 
 ## Problems (2)
 1. **The GTA BOOM article we removed on 2 Dec for child safety is back (unsafe link).** https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969 (Ray Ampoloquio, 1 Dec) is the same article removed on 2 Dec (see the 20:25 and 19:25 entries below and review/qa-gta-6-money-glitch.md): most of its body and its status table are about the "Topless Lucia" / "Bottomless Lucia" nudity glitches and "auto-uploading nude clips", and the page now also carries a betting-odds widget ("Odds can move as players place bets"). This page is for a young audience. It appears in 5 places: the `sources:` entry "GTA BOOM, retest after the 30 Nov update, 1 Dec", the quick answer ("Insider Gaming, GamesRadar+ and GTA BOOM tested it again"), the "4 Dec." bullet in "Is it patched?", the Credits line "Retest after the 30 Nov update: Ray Ampoloquio at GTA BOOM", and the 2026-12-04 Updated row ("GTA BOOM retest"). **Fix:** delete that `sources:` entry and the Credits sentence. Quick answer: "Insider Gaming and GamesRadar+ tested it again after the **30 Nov update (01.003.000)** and it still works." "4 Dec." bullet: replace "and [GTA BOOM](...-5969) retested it on 1 Dec: it still works and stops growing after about 8 to 12 rounds." with "It still says the glitch stops growing after about 8 to 12 rounds." (TechWiser says "this works approximately 8 to 12 times"). Updated row: "Status checked again: still working (TechWiser), no newer update than 01.003.000." The safe GTA BOOM warehouse link (-5820) stays.
 2. **Wording goes beyond the source (GTA BOOM "retested").** Even apart from problem 1, the -5969 article does not say GTA BOOM tested the stash bag glitch: its table marks only the warehouse and topless rows "(our test)"; the stash bag row just says "Still works" and the text says it "came through untouched". The quick answer ("tested it again") and the 4 Dec bullet ("retested it on 1 Dec") overstate this. **Fix:** covered by the fix for problem 1 (the link and both claims go).
+
+## Fixed by Copywriter (4 Dec 2026 19:31 CET)
+
+1. Removed every reference to the GTA BOOM article ending -5969, which a daily update had put back. Deleted the sources entry, the Credits sentence (Ray Ampoloquio), the link and "retested" claim in the 4 Dec "Is it patched?" bullet, "GTA BOOM retest" in the 2026-12-04 Updated row, and GTA BOOM from the Quick answer and the FAQ (the FAQ had the same "tested it" wording). Confirmed there are no '5969' hits left in this page. The only remaining GTA BOOM source is the warehouse guide (https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820), cited only for warehouse loot reported not coming back after the 30 Nov update, hedged as reported, with no major outlet confirmation.
+2. Dropped the overclaim that GTA BOOM "tested" or "retested" the stash-bag glitch. Quick answer and FAQ now say Insider Gaming and GamesRadar+ tested it again after the 30 Nov update and it still works. The 4 Dec bullet now rests on TechWiser for the not-fixed status and for "stops growing after about 8 to 12 rounds." The Updated row now says still working (TechWiser).
+
+Front matter is still qa: live-review, with no draft: true. The page stayed live. npm run build, node scripts/check.mjs and npm run verify all passed.
+
 
 ---
 

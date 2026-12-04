@@ -1,3 +1,35 @@
+Checked by SEARCH 4 Dec 2026 20:25 CET: PASS
+
+# QA re-check: gta-6-car-duplication-glitch (NEW page, after Copywriter fix in 7b75afe). PASS. Tag set: qa: passed, draft: true removed (commit d92c156)
+File: content/gta-6-car-duplication-glitch.md (re-checked in full at HEAD 7b75afe, builds to /cars/gta-6-car-duplication-glitch/)
+Sources re-read today: Game Rant (Waseem Muhammad, 2 Dec), Digital Nexus (Tomasz Kamiński, 1 Dec), Gamer.org (Alex Wirden, 4 Dec), X posts via fxtwitter (@CeeMizz 2 Dec 22:14 CET; @sixsevenFPS 3 Dec 15:00 CET and 4 Dec 01:00 CET), the 4 cited r/gtaglitches 1y8rhg2 comments (all up, not deleted, say what the page says), Rockstar TU 930.087.001 notes.
+All 8 problems from 19:28 fixed:
+1. Spoilers: with the 2 spoiler boxes removed, no character names, place name or chapter numbers remain in body, title, meta, OG or quick answer ("both characters", "your partner", "see the box"; garage line has no place name). Buyer table, chapters and the Moses mission are inside the boxes. Re-rendered step-1 ("Both characters together at the garage (Game Rant).") and step-3 ("Car buyers in the story, by tracker type (see the box)") checked by eye: no spoilers; step-2 clean. Alt text matches the cards and the JSON specs.
+2. Status now "unconfirmed after the 30 Nov update, checked 2026-12-04" in the quick answer, "Is it patched?" and FAQ, with the Gamer.org / Digital Nexus view stated (matches "still unconfirmed" / "We don't know whether the trick still works").
+3. One two-car garage method added and marked unconfirmed (quick answer, At a glance, Before you start, step 5), credited to Digital Nexus and Gamer.org; matches both.
+4. Credits: $53,445 and paint/mods to Digital Nexus/Gamer.org (@BitTheOnly video), @sixsevenFPS only for "can you sell: yes"; daily cap to Digital Nexus with its caveat; garages/both characters to Game Rant, Moses mission + $12,500 Premium to Digital Nexus; Pay 'n' Spray "Some cars, by tracker type (Gamer.org)". All match the sources.
+5. "~2 minutes per copy" and the Time row are gone.
+6. Step-3 card: "One player sold his original by mistake (@CeeMizz)."
+7. @sixsevenFPS selling test now "4 Dec" (post 4 Dec 01:00 CET).
+8. All Gamer.org mentions link to the article (0 links to the homepage); the HTML comment is gone. (Slot markers in image lines are build syntax and render as images.)
+Render (SHOW_DRAFTS=1 build served locally; 1280 and 390 px; shots review/qa-shots/gta-6-car-duplication-glitch-desktop.png and -mobile.png): HTTP 200, no raw markdown, TODO text or placeholders, 3/3 slot images (gta-6-car-duplication-glitch-step-1..3) load, tables whole, no sideways scroll (scrollWidth 390), both spoiler boxes start closed and open/close, disclaimer present, no JS errors. Production build (no drafts) includes the page; npm run verify OK.
+Links: 21 in the local build (8 internal; 13 external). 0 broken. /cars/vehicle-slug/ is a draft-template card that only appears with SHOW_DRAFTS=1 (not in the production page). Related pages (free Thrax, steal cars, advanced tracker glitch, stash bag) are live. No scam domains.
+Non-blocking notes: meta description, a title alt and the step-1 card still say "two garages" (the body explains the one-garage option as unconfirmed); "Game Rant calls them Garage 1 and Garage 2. Game Rant uses two garages." repeats itself; the step-3 card body has no final full stop.
+
+---
+
+Fixed by Copywriter (4 Dec 2026 19:33 CET). Page stays qa: pending, draft: true. Not linked from live pages (pending-links 61–63 unchanged).
+- #1 Spoilers: character names, chapters and the buyer table moved into spoiler boxes ("When you can start" and "Who buys the copies"). Quick answer, intro, steps and FAQ now say "both characters" / "your partner" / "see the box". Place name dropped from the $5,000 garage line. Step-1 image body is "Both characters together at the garage (Game Rant)."; step-3 sell card is "Car buyers in the story, by tracker type (see the box)". Both slots re-rendered; alt text matches the cards.
+- #2 Status: quick answer, "Is it patched?" and the FAQ now say "unconfirmed after the 30 Nov update — checked 2026-12-04." Creators on X say it still works; Gamer.org and Digital Nexus say no outlet has confirmed it on the latest version.
+- #3 One-garage setup: Game Rant still documented as two garages; Digital Nexus and Gamer.org credited for the one two-car garage reports, marked unconfirmed. At a glance, quick answer, Before you start and How-to step 5 updated.
+- #4 Credits fixed against the sources: $53,445 and paint/mods now Digital Nexus and Gamer.org (@BitTheOnly video), with @sixsevenFPS only for "can you sell: yes"; daily cap of three stolen cars now Digital Nexus (plus its caveat, and the YouTube video); Chapter 2 / Scooter Bros unlock split (Game Rant for garages and both characters; Digital Nexus for the mission); Pay 'n' Spray row now "Some cars, by tracker type (Gamer.org)".
+- #5 Removed the unsourced "~2 minutes per copy" estimate from the quick answer and the At a glance Time row.
+- #6 Step-3 keep-original card now "One player sold his original by mistake (@CeeMizz)." (re-rendered). Caption aligned. The Before you start "Players report" line is unchanged (two players).
+- #7 @sixsevenFPS selling test date changed from 3 Dec to 4 Dec CET.
+- #8 Every Gamer.org mention in the body is now a markdown link to the article (not the homepage). Deleted the leftover HTML comment about inbox embeds. Image TODO placeholders kept.
+- Non-blocking: named Bubs and noted the second-sale / three-a-day YouTube tip was about a different car glitch.
+Checks: `npm run build && node scripts/check.mjs && npm run verify` — all OK (97 pages, 96 JSON-LD; verify-output OK).
+
 Checked by SEARCH 4 Dec 2026 19:28 CET: FAIL
 
 # QA: gta-6-car-duplication-glitch (NEW page, daily update 108a5f3). FAIL: tag unchanged (qa: pending, draft: true). Not live (404 on roarcode.github.io, as expected for a draft)
