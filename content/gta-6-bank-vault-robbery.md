@@ -145,7 +145,7 @@ No. You cannot pick, drill or blow open the vault door. Follow a security van an
 Eight, says PC Gamer: four in Ocean Beach, two downtown, one in Tequesta and one at Vice City International Airport. Look under Big Bank Jobs on the map.
 
 ### Is the bank vault method patched?
-No. It is a normal game activity, not a glitch. Status checked 2026-12-03.
+No. It is a normal game activity, not a glitch. Status checked 2026-12-04.
 
 ### Do I need mods or a PC?
 No. It is normal story mode on PS5 or Xbox.
