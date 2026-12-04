@@ -332,3 +332,12 @@ QA this run: no pages tagged live-review/pending changed since my last checks (o
 - 96 unique internal links checked, 0 broken. The sitemap lists 92 URLs; none of the 6 held pages is in it or linked.
 QA this run: no pages due (Slovenian pages, held stubs and the crab-lab sourcing hold unchanged; no unchecked "QA passed" publishes). No new issues on the live site.
 
+
+## Spot-check by SEARCH 4 Dec 2026 17:20 CET
+- Homepage plus the same 8 recently changed pages as at 13:16 all return 200 and render at 1280px and 390px. No content has changed since 9087497 (origin has no new commits).
+- The footer disclaimer (Rockstar Games + Take-Two, not affiliated) shows on all 9.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 96 unique internal links checked, 0 broken. The sitemap lists 92 URLs, the same as before.
+QA this run: no pages due (Slovenian pages, held stubs and the crab-lab sourcing hold are unchanged in git since 18-19 Nov; no unchecked "QA passed" publishes). No new issues on the live site.
+
