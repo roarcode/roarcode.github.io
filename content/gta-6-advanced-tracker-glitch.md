@@ -20,7 +20,7 @@ published: 2026-11-27
 status: live
 publish: true
 spoilers: minor
-qa: live-review
+qa: passed
 ---
 
 # GTA 6 Advanced Tracker Glitch: Deliver Supercars, No Cops

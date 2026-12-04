@@ -14,7 +14,7 @@ updated: 2026-11-18
 status: live
 publish: true
 spoilers: minor
-qa: live-review
+qa: passed
 ---
 
 # GTA 6 Robberies: Safe Codes, Alarms and Clean Getaways
