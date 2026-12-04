@@ -19,7 +19,7 @@ published: 2026-12-03
 status: live
 publish: true
 spoilers: minor
-qa: live-review
+qa: passed
 tags: [cars, supercar, glitch, thrax, ps5, xbox]
 ---
 
