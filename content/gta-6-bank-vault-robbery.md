@@ -21,7 +21,7 @@ published: 2026-12-03
 status: live
 publish: true
 spoilers: minor
-qa: live-review
+qa: passed
 tags: [money, banks, vaults, robberies, ps5, xbox]
 ---
 

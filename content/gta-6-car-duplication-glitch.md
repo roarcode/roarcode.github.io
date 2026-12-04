@@ -21,9 +21,8 @@ updated: 2026-12-04
 published: 2026-12-04
 status: live
 publish: true
-draft: true
 spoilers: minor
-qa: pending
+qa: passed
 tags: [cars, glitch, duplication, scooter-bros, garages, money, ps5, xbox]
 ---
 
