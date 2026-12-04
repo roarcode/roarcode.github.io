@@ -14,7 +14,7 @@ updated: 2026-11-25
 status: live
 spoilers: none
 featured: true
-qa: passed
+qa: live-review
 ---
 
 # GTA 6 Launch Hub: Release Time, Fixes and Guides (Live)
@@ -100,6 +100,7 @@ qa: passed
 - [How to Switch Between Jason and Lucia in GTA 6](/beginner-tips/gta-6-how-to-change-characters/)
 - [How to Steal Cars in GTA 6: Slim Jim, Key Cloner, Trackers](/cars/gta-6-how-to-steal-cars/)
 - [GTA 6 free Thrax: fastest car, glitch and legit way](/cars/gta-6-free-thrax-supercar/)
+- [GTA 6 car duplication glitch: copy any car with Scooter Bros](/cars/gta-6-car-duplication-glitch/)
 - [How to Fish in GTA 6: Buttons, Lures and Reeling](/beginner-tips/gta-6-how-to-fish/)
 - [GTA 6 Gone Fishing Walkthrough: First Jason Mission](/missions/gta-6-first-mission/)
 - [GTA 6 Military Base: Where Is Mile Zero Air Station?](/cars/gta-6-military-base-mile-zero/)

@@ -1,6 +1,6 @@
 {
   "type": "info-cards",
-  "alt": "Our diagram with two cards: Keep the original \u2014 one player sold his original by mistake (@CeeMizz); Sell the copies \u2014 car buyers in the story, by tracker type. Not a game screenshot.",
+  "alt": "Our diagram with two cards: Keep the original \u2014 one player sold his original by mistake (@CeeMizz); Sell the copies \u2014 car buyers in the story, by tracker type (see the box). Not a game screenshot.",
   "data": {
     "category": "vehicles",
     "title": "Keep one, sell the rest",
@@ -12,7 +12,7 @@
       },
       {
         "title": "Sell the copies",
-        "body": "Car buyers in the story, by tracker type (see the box)"
+        "body": "Car buyers in the story, by tracker type (see the box)."
       }
     ],
     "note": "Our diagram, not a game screenshot."

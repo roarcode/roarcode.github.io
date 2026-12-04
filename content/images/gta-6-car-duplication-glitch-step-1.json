@@ -1,14 +1,14 @@
 {
   "type": "info-cards",
-  "alt": "Our diagram with three cards: Two garages, Both characters, Stay in the seat (Game Rant). Not a game screenshot.",
+  "alt": "Our diagram with three cards: One or two garages (Game Rant uses two; one two-car garage unconfirmed), Both characters, Stay in the seat. Not a game screenshot.",
   "data": {
     "category": "vehicles",
     "title": "What the car dupe needs",
     "cols": 3,
     "cards": [
       {
-        "title": "Two garages",
-        "body": "A different car parked in the second one (Game Rant)."
+        "title": "One or two garages",
+        "body": "Game Rant uses two. Some players used one two-car garage (unconfirmed)."
       },
       {
         "title": "Both characters",

@@ -1,12 +1,12 @@
 ---
 title: "GTA 6 Car Duplication Glitch: Copy Any Car With Scooter Bros"
 title_alts:
-  - "How to Duplicate Cars in GTA 6 (Two Garages, Step by Step)"
+  - "How to Duplicate Cars in GTA 6 (Two Garages or One)"
   - "GTA 6 Car Dupe Glitch: Does It Still Work After the Patch?"
   - "GTA 6 Clone Supercars: Scooter Bros Garage Glitch"
 slug: gta-6-car-duplication-glitch
 category: vehicles
-description: "GTA 6 car duplication glitch: copy any car you own with two garages, both characters and Scooter Bros. Steps, where to sell copies, and whether it still works after the 30 Nov update."
+description: "GTA 6 car duplication glitch: copy any car you own with two garages or one two-car garage (unconfirmed), both characters and Scooter Bros. Steps, where to sell copies, and whether it still works after the 30 Nov update."
 sources:
   - "Game Rant, car duplication glitch | https://gamerant.com/gta-6-car-duplication-glitch/"
   - "Digital Nexus, Scooter Bros dupe and patch notes check | https://digitalnexus.pl/en/gta-6/car-duplication-glitch/"
@@ -22,7 +22,7 @@ published: 2026-12-04
 status: live
 publish: true
 spoilers: minor
-qa: passed
+qa: live-review
 tags: [cars, glitch, duplication, scooter-bros, garages, money, ps5, xbox]
 ---
 
@@ -46,13 +46,13 @@ tags: [cars, glitch, duplication, scooter-bros, garages, money, ps5, xbox]
 | Can you sell copies? | Yes, reported by creators. One sold copy of a Thrax paid **$53,445**. | Digital Nexus, [Gamer.org](https://www.gamer.org/gta-6-car-duplication-glitch-how-to-duplicate-cars-2/) (@BitTheOnly video); @sixsevenFPS |
 | Best use | Keeping rare cars, or car sales goals. For fast money the stash bag glitch pays more. | r/gtaglitches commenters |
 
-![Our diagram with three cards: Two garages, Both characters, Stay in the seat (Game Rant). Not a game screenshot.](TODO: image:gta-6-car-duplication-glitch-step-1 — diagram, our own art: three cards for two garages, both characters and stay in the seat)
+![Our diagram with three cards: One or two garages (Game Rant uses two; one two-car garage unconfirmed), Both characters, Stay in the seat. Not a game screenshot.](TODO: image:gta-6-car-duplication-glitch-step-1 — diagram, our own art: three cards for one or two garages, both characters and stay in the seat)
 *Caption: Diagram. The three things the glitch needs.*
 
 ## Before you start
 
 1. **Unlock Scooter Bros and garages.** You need to be a little way into the story (see the box).
-2. **Own two garages.** Game Rant calls them Garage 1 and Garage 2. Game Rant uses two garages. Digital Nexus and [Gamer.org](https://www.gamer.org/gta-6-car-duplication-glitch-how-to-duplicate-cars-2/) say some players used one garage with two spaces instead (unconfirmed). @sixsevenFPS says the cheapest second garage he found costs **$5,000**.
+2. **Own two garages.** Game Rant uses two garages and calls them Garage 1 and Garage 2. Digital Nexus and [Gamer.org](https://www.gamer.org/gta-6-car-duplication-glitch-how-to-duplicate-cars-2/) say some players used one garage with two spaces instead (unconfirmed). @sixsevenFPS says the cheapest second garage he found costs **$5,000**.
 3. **Put a different registered car in the other garage** (or in the second space, if you are using one two-car garage). Scooter Bros only lists cars you own (Digital Nexus).
 4. **Make a manual save in a new slot.** Players report losing an original car by mistake (see Tips).
 
@@ -92,7 +92,7 @@ Who buys a car depends on its tracker and how far you are in the story ([Gamer.o
 - **Cap per day.** Digital Nexus says a Pay 'n' Spray buys no more than **three** stolen cars per in-game day (a YouTube video about a different car glitch also says three a day). Digital Nexus also says nobody has said whether that cap applies to copies of cars you already own. Pick your most expensive car to copy.
 - **Lower price the second time (unconfirmed).** A YouTube creator (Bubs) says a second sale of the same car on the same day pays about half. The price is back to normal the next day. That tip was about a different car glitch, not this one.
 
-![Our diagram with two cards: Keep the original — one player sold his original by mistake (@CeeMizz); Sell the copies — car buyers in the story, by tracker type. Not a game screenshot.](TODO: image:gta-6-car-duplication-glitch-step-3 — diagram, our own art: two cards, keep the original and sell the copies)
+![Our diagram with two cards: Keep the original — one player sold his original by mistake (@CeeMizz); Sell the copies — car buyers in the story, by tracker type (see the box). Not a game screenshot.](TODO: image:gta-6-car-duplication-glitch-step-3 — diagram, our own art: two cards, keep the original and sell the copies)
 *Caption: Diagram. One player sold his original by mistake. Sell only the copies.*
 
 ## Tips and problems

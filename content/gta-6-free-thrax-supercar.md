@@ -19,7 +19,7 @@ published: 2026-12-03
 status: live
 publish: true
 spoilers: minor
-qa: passed
+qa: live-review
 tags: [cars, supercar, glitch, thrax, ps5, xbox]
 ---
 
@@ -139,7 +139,7 @@ VICE also says the first tag is on a sidewalk corner in South Ocean Beach.
 
 Glitch steps and mansion location: Joey Carr at [GameSpot](https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/). Glitch walk-through, guards and patch note: Tom Henderson at [Insider Gaming](https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/). Tag order, code and resale price: Sean Martin at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/). Legit route, time, stats and register shop: Brent Koepp at [VICE](https://www.vice.com/en/article/gta-6-thrax-location/). 30 Nov update notes (Title Update 930.087.001): [Rockstar Support](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s). [GameSpot](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/) lists that update as 01.003.000.
 
-Related: [How to steal cars in GTA 6](/cars/gta-6-how-to-steal-cars/) · [GTA 6 advanced tracker glitch](/cars/gta-6-advanced-tracker-glitch/) · [How to scan cars in GTA 6](/cars/gta-6-how-to-scan-cars/) · [GTA 6 controls](/beginner-tips/gta-6-controls/)
+Related: [How to steal cars in GTA 6](/cars/gta-6-how-to-steal-cars/) · [GTA 6 advanced tracker glitch](/cars/gta-6-advanced-tracker-glitch/) · [How to scan cars in GTA 6](/cars/gta-6-how-to-scan-cars/) · [GTA 6 controls](/beginner-tips/gta-6-controls/) · [GTA 6 car duplication glitch](/cars/gta-6-car-duplication-glitch/)
 
 ## FAQ
 
