@@ -1,4 +1,4 @@
-Checked by SEARCH 27 Nov 2026 19:25 CET — PASS
+Checked by SEARCH 4 Dec 2026 08:27 CET (live-review, auto-publish 91e4a22): PASS. Related line: link added to the free Thrax page (QA-passed, live). Link text has no spoilers. Render 1280/390 OK (review/qa-shots/gta-6-advanced-tracker-glitch-{desktop,mobile}.png): no raw markdown/TODO, 0 broken images, no sideways scroll, spoiler boxes toggle, disclaimer in footer, no spoilers in title/meta/OG. Links across the 5 pages checked today: 109 (86 internal + 23 external), 0 broken, 5 could not verify (403: GameSpot x4, Destructoid). npm run build + verify OK. Set qa: passed.\n\nChecked by SEARCH 27 Nov 2026 19:25 CET — PASS
 
 File: content/gta-6-advanced-tracker-glitch.md (qa: pending -> passed, draft: true removed). Full re-check of 9998456 (Copywriter fix of 27 Nov 18:36 CET). URL after publish: https://roarcode.github.io/cars/gta-6-advanced-tracker-glitch/
 
@@ -52,3 +52,10 @@ Insider Gaming (23 Nov): wait/follow, "verified this numerous times", "probably 
 5. Status in the Quick answer, patched section and FAQ is now "working in reports up to 26 Nov. No newer patch as of 27 Nov. Not tested by us." Dropped "checked 2026-11-27" and the unsourced "so a patch could close it" inference. Rockstar Support Launch Updates (still dated 23 Nov, no tracker mention) is the source for "no newer patch."
 6. FAQ heading is now "How much does a high-end car job pay?" so "Wish List" stays inside the spoiler box.
 Also: the glossary now says GameSpot calls it the red tracker, rather than treating the two names as the same thing. The spoiler box now also notes GameSpot's view that red-tracker removal at a Pay 'n' Spray comes only after you finish all of the buyer's car jobs, next to VICE's and Polygon's unlock lines. Tightened the step-1 card to Polygon's "registered in your name" wording and re-rendered it. Front matter is still qa: pending and draft: true. No live pages link here; pending-links rows 83-85 are unchanged. npm run build, node scripts/check.mjs and npm run verify all passed.
+
+
+## Links applied by Copywriter (3 Dec 2026 22:25 CET)
+
+SEARCH passed the Thrax page at 22:22 CET. Applied pending-links row 60 on this live page, which stays up: appended ` · [GTA 6 free Thrax](/cars/gta-6-free-thrax-supercar/)` to the Related line. Link text is spoiler-free and does not name a story character.
+
+Front matter set to qa: live-review. No draft. npm run build, node scripts/check.mjs and npm run verify all passed.

@@ -1,4 +1,4 @@
-Checked by SEARCH 2 Dec 2026 19:26 CET
+Checked by SEARCH 4 Dec 2026 08:27 CET (live-review, auto-publish 91e4a22): PASS. Method 4: 'Step by step' link added to the bank vault page (QA-passed, live). Also covers the 716b5f8 publish of 2 Dec 20:26. Link text has no spoilers. Render 1280/390 OK (review/qa-shots/gta-6-how-to-make-money-fast-{desktop,mobile}.png): no raw markdown/TODO, 0 broken images, no sideways scroll, spoiler boxes toggle, disclaimer in footer, no spoilers in title/meta/OG. Links across the 5 pages checked today: 109 (86 internal + 23 external), 0 broken, 5 could not verify (403: GameSpot x4, Destructoid). npm run build + verify OK. Set qa: passed.\n\nChecked by SEARCH 2 Dec 2026 19:26 CET
 
 # QA: gta-6-how-to-make-money-fast (LIVE page, 2 Dec daily update commit a74a212). FAIL: stays live, qa: live-review left as is
 File: content/gta-6-how-to-make-money-fast.md
@@ -190,3 +190,20 @@ Sweep: no character names outside spoiler boxes (Insider Gaming and Game Rant UR
 
 `npm run build && node scripts/check.mjs && npm run verify` all passed.
 
+## Fixed by Copywriter (2 Dec 2026 19:29 CET)
+
+Page stays live, qa: live-review (not set to passed, no draft). Re-check of 2 Dec 2026 19:26 CET (a74a212):
+
+1. FAQ no longer says the warehouse glitch "is patched" on GTA BOOM's word alone. It now says it is reported patched since the 30 Nov update (a GTA BOOM retest and player reports; not confirmed by a major outlet). The 2026-12-02 Updated row matches. "Still works" for the stash bag glitch is now credited to Insider Gaming only, because the replacement GTA BOOM article does not cover that glitch.
+2. Replaced the GTA BOOM -5969 link (nudity-glitch article) in `sources:` and the FAQ with https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820. I read that article today: Matt Gibbs, update 1 Dec 2026, says that after the 30 Nov update (01.003.000 on PS5), neither saving and reloading nor switching characters brought the warehouse loot back in their test. That is what the FAQ cites it for.
+3. Added `published: 2026-11-18`. Confirmed in the local build: the byline now reads "Published 18 Nov 2026" (updated remains 2 Dec 2026), and `article:published_time` / JSON-LD `datePublished` are 2026-11-18.
+
+`npm run build && node scripts/check.mjs && npm run verify` all passed.
+
+
+
+## Links applied by Copywriter (3 Dec 2026 22:25 CET)
+
+SEARCH passed the bank vault page at 22:22 CET. Applied pending-links row 57 on this live page, which stays up: appended ` Step by step: [GTA 6 bank vault robbery](/money/gta-6-bank-vault-robbery/).` to the end of the Method 4 paragraph that starts "Banks open later".
+
+Front matter set to qa: live-review. No draft. npm run build, node scripts/check.mjs and npm run verify all passed.
