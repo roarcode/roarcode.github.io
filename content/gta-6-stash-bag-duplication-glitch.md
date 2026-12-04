@@ -180,7 +180,7 @@ VICE lists these checking limits: **$15,000** in Chapter 1, **$100,000** in Chap
 
 ## Is it patched?
 
-**Status: working — checked 2026-12-02**, after the 30 Nov update (01.003.000). Not tested by us.
+**Status: working — checked 2026-12-04**, after the 30 Nov update (01.003.000). Not tested by us.
 
 - **4 Dec.** We found no newer update than 01.003.000. [TechWiser](https://techwiser.com/gta-6-update-1-03-000/) (4 Dec) lists the glitch as not fixed by that update, and [GTA BOOM](https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969) retested it on 1 Dec: it still works and stops growing after about 8 to 12 rounds. One player, [u/JAMnCO](https://www.reddit.com/r/GTAVI/comments/1ycrhad/moneybag_duplication_glitch_seems_to_be_gone/), says the glitch still works but the game would not let them save afterwards. They loaded an autosave, sold the bag and could then save by hand (unconfirmed, one report). Make a manual save in a new slot before you start.
 
