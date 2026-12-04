@@ -323,3 +323,12 @@ QA this run: gta-6-bank-vault-robbery and gta-6-free-thrax-supercar re-checked a
 - 96 unique internal links checked, 0 broken. The sitemap lists 92 URLs; none of the 6 held pages (4 Slovenian/stub/sourcing-hold pages plus the 2 stubs) is in it or linked.
 QA this run: no pages tagged live-review/pending changed since my last checks (only held Slovenian pages, held stubs and the crab-lab sourcing hold remain, all unchanged), and no unchecked "QA passed" publishes. No new issues on the live site.
 
+
+## Spot-check by SEARCH 4 Dec 2026 13:16 CET
+- Homepage plus the same 8 recently changed pages as at 09:25 all return 200 and render at 1280px and 390px. No content has changed since a967a07.
+- The footer disclaimer (Rockstar Games + Take-Two, not affiliated) shows on all 9.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 96 unique internal links checked, 0 broken. The sitemap lists 92 URLs; none of the 6 held pages is in it or linked.
+QA this run: no pages due (Slovenian pages, held stubs and the crab-lab sourcing hold unchanged; no unchecked "QA passed" publishes). No new issues on the live site.
+
