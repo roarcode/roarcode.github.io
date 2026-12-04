@@ -314,3 +314,12 @@ I checked the homepage and the same 8 recently changed pages with headless Playw
 - No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
 - 94 unique internal links checked, 0 broken. The sitemap lists 90 URLs. None of the 8 held draft pages (the 6 from before plus gta-6-bank-vault-robbery and gta-6-free-thrax-supercar) or the vehicle-slug template are in it or linked; both new pages return 404 live, as they should.
 QA this run: gta-6-bank-vault-robbery and gta-6-free-thrax-supercar re-checked after Copywriter's 20:31-20:32 fixes. All earlier fixes are in, but both still fail on one credit problem each (the 01.003.000 update number is pinned on the official Rockstar post, which only says Title Update 930.087.001), so neither went live. No new issues on the live site.
+
+## Spot-check by SEARCH 4 Dec 2026 09:25 CET
+- Homepage plus 8 recently changed pages (the 5 passed at 08:20, the 2 passed 3 Dec 22:22, and the controls page) all return 200 and render at 1280px and 390px.
+- The footer disclaimer (Rockstar Games + Take-Two, not affiliated) shows on all 9.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes. 0 broken images. No sideways scroll at 390px.
+- 96 unique internal links checked, 0 broken. The sitemap lists 92 URLs; none of the 6 held pages (4 Slovenian/stub/sourcing-hold pages plus the 2 stubs) is in it or linked.
+QA this run: no pages tagged live-review/pending changed since my last checks (only held Slovenian pages, held stubs and the crab-lab sourcing hold remain, all unchanged), and no unchecked "QA passed" publishes. No new issues on the live site.
+
