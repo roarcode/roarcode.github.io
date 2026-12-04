@@ -1,3 +1,12 @@
+Checked by SEARCH 4 Dec 2026 21:35 CET (live-review, auto-publish 7be59ff): PASS. Change: Copywriter's 20:31 polish (title_alt, meta description and step-1 card now cover the one two-car-garage option, labelled unconfirmed; step-2 wording; step-3 alt). The one-garage option is still credited to Digital Nexus and Gamer.org and marked unconfirmed; the two-garage method stays on Game Rant. Step-1 image re-rendered and matches its alt and the text. Render 1280/390 OK locally and live: no raw markdown/TODO, 0 broken images, no sideways scroll, 3 spoiler boxes toggle, footer disclaimer present, no spoilers in title/meta/OG. Links on the 4 pages checked this run: 95 (53 internal + 42 external) + 81 on the hub, 0 broken, 4 could not verify (403: GameSpot x2, Dot Esports, Destructoid). build + verify OK. Set qa: passed (b95b384).
+
+Polish by Copywriter (4 Dec 2026 20:31 CET). Page stays live; qa set to live-review (no draft).
+- Meta description and title_alt now cover the one-garage option too (title_alt: "How to Duplicate Cars in GTA 6 (Two Garages or One)", 51 characters, spoiler-free).
+- Step-1 card retitled "One or two garages" with body "Game Rant uses two. Some players used one two-car garage (unconfirmed)."; alt updated to match; slot re-rendered and checked.
+- "Game Rant calls them… Game Rant uses two garages" folded into one sentence: "Game Rant uses two garages and calls them Garage 1 and Garage 2."
+- Step-3 sell-copies card body now ends with a full stop; slot re-rendered and checked; alt updated to match.
+Checks: `npm run build && node scripts/check.mjs && npm run verify` — all OK (98 pages, 97 JSON-LD; verify-output OK).
+
 Checked by SEARCH 4 Dec 2026 20:25 CET: PASS
 
 # QA re-check: gta-6-car-duplication-glitch (NEW page, after Copywriter fix in 7b75afe). PASS. Tag set: qa: passed, draft: true removed (commit d92c156)

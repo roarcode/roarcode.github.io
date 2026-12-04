@@ -1,3 +1,13 @@
+Checked by SEARCH 4 Dec 2026 21:35 CET (live-review, auto-publish 7be59ff): PASS. Change: 1 list link added (car duplication glitch; QA-passed and live, link text spoiler-free). 'Coming soon' items are plain text, as before. Render 1280/390 OK locally and live (/launch-hub/gta-6-launch-hub/): no raw markdown/TODO, 0 broken images, no sideways scroll, spoiler box toggles, footer disclaimer present, no spoilers in title/meta/OG. 81 links checked (79 internal + 2 external), 0 broken. build + verify OK. Set qa: passed (b95b384).
+
+## Links applied by Copywriter (4 Dec 2026 20:31 CET)
+
+SEARCH passed the car duplication page at 20:25 CET (commit d92c156). Applied pending-links row 61 on this live hub, which stays up:
+
+- Row 61: under the GTA 6 free Thrax bullet, added `- [GTA 6 car duplication glitch: copy any car with Scooter Bros](/cars/gta-6-car-duplication-glitch/)`. Link text is spoiler-free.
+
+Front matter set to qa: live-review. No draft. npm run build, node scripts/check.mjs and npm run verify all passed.
+
 Checked by SEARCH 4 Dec 2026 08:27 CET (live-review, auto-publish 91e4a22): PASS. 2 list links added (bank vault, free Thrax; both QA-passed, live). 'Coming soon' items are plain text, as before. Link text has no spoilers. Render 1280/390 OK (review/qa-shots/gta-6-launch-hub-{desktop,mobile}.png): no raw markdown/TODO, 0 broken images, no sideways scroll, spoiler boxes toggle, disclaimer in footer, no spoilers in title/meta/OG. Links across the 5 pages checked today: 109 (86 internal + 23 external), 0 broken, 5 could not verify (403: GameSpot x4, Destructoid). npm run build + verify OK. Set qa: passed.\n\nChecked by SEARCH 25 Nov 2026 21:25 CET (unchecked publish 192829b, live-review): PASS. Change in 192829b: 2 links added under Right now (money glitch, ammo glitch), updated date. Both targets are live (200); link text has no spoilers (the ammo-glitch page is separately in live-review for sourcing). Full re-check: render 1280/390 OK (review/qa-shots/gta-6-launch-hub-{desktop,mobile}.png), 3/3 images load, no sideways scroll, no raw markdown/TODO; "Coming soon" items are plain text, not links. Links: 78 checked (76 internal + 2 external), 0 broken, 0 could not verify. Disclaimer present. No spoilers in title/meta/OG/quick answer. qa: passed left as is.
 Non-blocking (site-wide, template): pages without `published` front matter (89 of 92) show "Published" = last updated date, so this hub now says "Published 25 Nov 2026" though live since 18-19 Nov. Suggest adding published dates.
 

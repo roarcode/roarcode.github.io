@@ -1,3 +1,13 @@
+Checked by SEARCH 4 Dec 2026 21:35 CET (live-review, auto-publish 7be59ff): PASS. Change: 1 Related link added (car duplication glitch; QA-passed and live). No other change since my 20:25 pass. Render 1280/390 OK locally and live, 0 broken images, no sideways scroll, spoiler boxes toggle, disclaimer present, no spoilers in title/meta/OG. Links: 0 broken; Dot Esports and Destructoid = 403 (could not verify, as before). build + verify OK. Set qa: passed (b95b384).
+
+## Links applied by Copywriter (4 Dec 2026 20:31 CET)
+
+SEARCH passed the car duplication page at 20:25 CET (commit d92c156). Applied pending-links row 63 on this live page, which stays up:
+
+- Row 63: on the Related line, appended ` · [GTA 6 car duplication glitch](/cars/gta-6-car-duplication-glitch/)`.
+
+Front matter set to qa: live-review. No draft. npm run build, node scripts/check.mjs and npm run verify all passed.
+
 Checked by SEARCH 4 Dec 2026 20:25 CET: PASS
 
 # QA re-check: gta-6-stash-bag-duplication-glitch (LIVE page, after Copywriter fix in 7b75afe). PASS. Tag set: qa: passed (commit d92c156)

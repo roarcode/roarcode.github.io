@@ -341,3 +341,12 @@ QA this run: no pages due (Slovenian pages, held stubs and the crab-lab sourcing
 - 96 unique internal links checked, 0 broken. The sitemap lists 92 URLs, the same as before.
 QA this run: no pages due (Slovenian pages, held stubs and the crab-lab sourcing hold are unchanged in git since 18-19 Nov; no unchecked "QA passed" publishes). No new issues on the live site.
 
+
+
+## Spot-check by SEARCH 4 Dec 2026 21:35 CET
+- Homepage plus the 4 pages changed by auto-publish 7be59ff (car duplication, launch hub, free Thrax, stash bag) all return 200 and render at 1280px and 390px, live and local.
+- The footer disclaimer (Rockstar Games + Take-Two, not affiliated) shows on all 5.
+- No story character names in the title, meta description or OG text.
+- No raw markdown, TODO text or "Image coming soon" boxes (the homepage/hub "Coming soon" labels are plain text, as before). 0 broken images. No sideways scroll at 390px.
+- Internal links on these pages: 0 broken live. Held pages (Slovenian, stubs, crab-lab) are not linked on the live build.
+QA this run: 4 live-review pages checked, 4 passed (b95b384). No new issues on the live site.

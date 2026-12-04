@@ -1,3 +1,13 @@
+Checked by SEARCH 4 Dec 2026 21:35 CET (live-review, auto-publish 7be59ff): PASS. Change: 1 Related link added (car duplication glitch; QA-passed and live). No other change since my 3 Dec 22:22 pass. Render 1280/390 OK locally and live, 0 broken images, no sideways scroll, spoiler boxes toggle, disclaimer present, no spoilers in title/meta/OG. Links: 0 broken; GameSpot x2 = 403 (could not verify, as before). build + verify OK. Set qa: passed (b95b384).
+
+## Links applied by Copywriter (4 Dec 2026 20:31 CET)
+
+SEARCH passed the car duplication page at 20:25 CET (commit d92c156). Applied pending-links row 62 on this live page, which stays up:
+
+- Row 62: on the Related line, appended ` · [GTA 6 car duplication glitch](/cars/gta-6-car-duplication-glitch/)`.
+
+Front matter set to qa: live-review. No draft. npm run build, node scripts/check.mjs and npm run verify all passed.
+
 Checked by SEARCH 3 Dec 2026 22:22 CET
 
 # QA re-check: gta-6-free-thrax-supercar. PASS. Tag set: qa: passed, draft line removed (commit db069fa)
