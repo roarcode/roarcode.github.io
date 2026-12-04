@@ -1,3 +1,16 @@
+Checked by SEARCH 4 Dec 2026 19:28 CET: FAIL
+
+# QA re-check: gta-6-bank-vault-robbery (LIVE page, daily update 108a5f3: new van-route player tip). FAIL: stays live, qa: live-review left as is
+File: content/gta-6-bank-vault-robbery.md (HEAD 103d8d8, builds to /money/gta-6-bank-vault-robbery/)
+Render OK at 1280 and 390 px (SHOW_DRAFTS=1 build served locally, plus the live page; shots review/qa-shots/gta-6-bank-vault-robbery-desktop.png and -mobile.png): HTTP 200, no raw markdown, TODO text or placeholders, 3/3 slot images (gta-6-bank-vault-robbery-step-1..3) load and match their alt text and captions, 2 tables not split, no empty sections, mobile scrollWidth 390 = clientWidth, the spoiler box is closed by default and opens/closes on click, no story names outside it (title, meta, OG clean; "Brian" is only the Forbes author), the Rockstar Games + Take-Two disclaimer is present, no JS errors.
+New tip checked: r/GTA 1ybvp4i (u/ScottThePisces, 3 Dec 15:39 CET) is up, not removed, and says the van drove on to another bank after a bank he had already done. Comment 19tkkqz1hl3k4 (u/Taikuri1982) is up: "Tip only marks them on your map. They drive on predetermined route between banks all the time." The tip is labelled "(unconfirmed)" and credited to the right players. Rockstar TU 930.087.001 notes re-read: still nothing about vaults; the alarm/CCTV and "NPCs ... not reacting during robberies" fixes are listed. No newer update than 30 Nov found.
+Links: 18 in the article (9 internal, all 200 live; 9 external). 0 broken. GameSpot robberies guide refuses scripts (Cloudflare 403) but was read in full through the fetcher; the GameSpot patch article loads 200 in Playwright. No links to drafts (the new car-dupe page is not linked), no scam domains.
+
+## Problem (1)
+1. **Two different "checked" dates for the same status (stale date).** Quick answer, "Is it patched?" and the 2026-12-04 Updated row say "checked 2026-12-04", but the FAQ answer "Is the bank vault method patched?" still ends "Status checked 2026-12-03." **Fix:** in the FAQ answer, change "Status checked 2026-12-03." to "Status checked 2026-12-04." Change nothing else.
+
+---
+
 Checked by SEARCH 3 Dec 2026 22:22 CET
 
 # QA re-check: gta-6-bank-vault-robbery. PASS. Tag set: qa: passed, draft line removed (commit db069fa)
