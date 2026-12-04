@@ -1,0 +1,27 @@
+{
+  "type": "step-card",
+  "alt": "Our step diagram: drive out, wait for the door, stay in the seat and order the Garage 2 car, then find the copy. Not a game screenshot.",
+  "data": {
+    "category": "vehicles",
+    "title": "The car duplication glitch",
+    "steps": [
+      {
+        "title": "Drive out",
+        "body": "Leave Garage 1 with both characters."
+      },
+      {
+        "title": "Wait",
+        "body": "Let the garage door close fully."
+      },
+      {
+        "title": "Order",
+        "body": "Stay in the seat. Scooter Bros: the Garage 2 car."
+      },
+      {
+        "title": "Find the copy",
+        "body": "You land on the roof. The copy is in Garage 1."
+      }
+    ],
+    "card_height": 280
+  }
+}

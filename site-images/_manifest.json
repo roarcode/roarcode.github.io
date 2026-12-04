@@ -2191,5 +2191,29 @@
     "bytes": 24308,
     "alt": "Our diagram with two cards: Keep it ($70,000 to register) and Sell it ($20,000, PC Gamer). Not a game screenshot.",
     "type": "info-cards"
+  },
+  "gta-6-car-duplication-glitch-step-1": {
+    "file": "gta-6-car-duplication-glitch-step-1.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 32438,
+    "alt": "Our diagram with three cards: Two garages, Both characters, Stay in the seat (Game Rant). Not a game screenshot.",
+    "type": "info-cards"
+  },
+  "gta-6-car-duplication-glitch-step-2": {
+    "file": "gta-6-car-duplication-glitch-step-2.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 30110,
+    "alt": "Our step diagram: drive out, wait for the door, stay in the seat and order the Garage 2 car, then find the copy. Not a game screenshot.",
+    "type": "step-card"
+  },
+  "gta-6-car-duplication-glitch-step-3": {
+    "file": "gta-6-car-duplication-glitch-step-3.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 27788,
+    "alt": "Our diagram with two cards: Keep the original, Sell the copies (@CeeMizz, Gamer.org). Not a game screenshot.",
+    "type": "info-cards"
   }
 }

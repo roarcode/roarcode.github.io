@@ -1,0 +1,20 @@
+{
+  "type": "info-cards",
+  "alt": "Our diagram with two cards: Keep the original, Sell the copies (@CeeMizz, Gamer.org). Not a game screenshot.",
+  "data": {
+    "category": "vehicles",
+    "title": "Keep one, sell the rest",
+    "cols": 2,
+    "cards": [
+      {
+        "title": "Keep the original",
+        "body": "Players report selling their only car by mistake (@CeeMizz)."
+      },
+      {
+        "title": "Sell the copies",
+        "body": "Moses, a Pay 'n' Spray or Randy, by tracker type (Gamer.org)."
+      }
+    ],
+    "note": "Our diagram, not a game screenshot."
+  }
+}

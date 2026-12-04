@@ -14,13 +14,14 @@ sources:
   - "GameSpot, robberies guide | https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/"
   - "GameSpot, 01.003.000 patch notes | https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/"
   - "Rockstar Support, Title Update 930.087.001 notes, 30 Nov | https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+  - "r/GTA, u/ScottThePisces, vans visit several banks | https://www.reddit.com/r/GTA/comments/1ybvp4i/yasmanis_security_van_tip_they_make_multiple/"
   - "r/GTAVI, u/gerix4, trunk tip | https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/"
-updated: 2026-12-03
+updated: 2026-12-04
 published: 2026-12-03
 status: live
 publish: true
 spoilers: minor
-qa: passed
+qa: live-review
 tags: [money, banks, vaults, robberies, ps5, xbox]
 ---
 
@@ -28,7 +29,7 @@ tags: [money, banks, vaults, robberies, ps5, xbox]
 
 > - **Quick answer:** follow a **security van** to a big bank, wait until its guard is **deep inside**, then go in, take the open vault and escape. PowerPyx and Forbes say a vault pays **up to $205,000**.
 > - **What you need:** vaults open late in the story (see the closed box). You cannot pick, drill or blow open a vault door. Only the guard can open it (PC Gamer).
-> - **Status: working — checked 2026-12-03.** This is a normal game activity, not a glitch. Expect an **instant 4-star wanted level** if the alarm goes off (PC Gamer, PowerPyx). Not tested by us.
+> - **Status: working — checked 2026-12-04.** This is a normal game activity, not a glitch. Expect an **instant 4-star wanted level** if the alarm goes off (PC Gamer, PowerPyx). Not tested by us.
 
 **Words used on this page.** A *vault* is the big locked room in the back of a bank. A *security van* is the armoured truck that brings cash to the bank. A *wanted level* is how hard the police hunt you, shown as stars. A *safe deposit box* is a small locked box inside the vault. A *fence* is a person who buys stolen goods. The *snap gun* is a tool that opens locks quietly.
 
@@ -114,10 +115,11 @@ GameSpot also says to change your clothes as soon as you are out. More on this: 
 - **You cannot destroy the camera footage.** Big banks use cloud cameras. Shoot cameras out early with a silenced pistol; Focus helps you spot them (PC Gamer).
 - **The cash is useless.** Bank money comes as marked bills with dye packs. Sell marked bills to a fence. A dye pack ruins cash if it leaves the building, until you have the jammer from the story (GameSpot, see [robberies guide](/money/gta-6-robberies-guide/)).
 - **Not enough bags.** Play as a pair, and hand bags to your partner (PC Gamer).
+- **The van stopped at a bank you already robbed (unconfirmed).** [u/ScottThePisces](https://www.reddit.com/r/GTA/comments/1ybvp4i/yasmanis_security_van_tip_they_make_multiple/) kept following the van after its first stop, and it drove on to another bank. So you can follow one van until it reaches the bank you want. [u/Taikuri1982](https://www.reddit.com/r/GTA/comments/1ybvp4i/comment/19tkkqz1hl3k4/) adds that the vans drive a fixed route between banks all the time, and the paid tip only marks them on your map.
 
 ## Is it patched?
 
-**Status: working — checked 2026-12-03.** Vault jobs are a normal part of the game, not a glitch. The [30 Nov update notes](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) (Rockstar calls it Title Update 930.087.001; GameSpot lists it as 01.003.000) say nothing about vaults. They do list fixes for alarm and CCTV destruction, and for NPCs not reacting during robberies. Not tested by us.
+**Status: working — checked 2026-12-04.** Vault jobs are a normal part of the game, not a glitch. The [30 Nov update notes](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) (Rockstar calls it Title Update 930.087.001; GameSpot lists it as 01.003.000) say nothing about vaults. They do list fixes for alarm and CCTV destruction, and for NPCs not reacting during robberies. Not tested by us.
 
 ## What players are saying
 
@@ -127,7 +129,7 @@ GameSpot also says to change your clothes as soon as you are out. More on this: 
 
 ## Credits
 
-Vault steps, bank list, van bomb trick and two-player tip: Christopher Livingston at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/). Payouts: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/) and Brian Mazique at [Forbes (Yahoo syndicated copy)](https://tech.yahoo.com/gaming/articles/gta-6-bank-vault-pays-120050548.html). Time per vault, unlock and escape plan: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/). Marked bills, dye packs, safe codes and clothes change: [GameSpot](https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/). 30 Nov update notes: [Rockstar Support](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) (Title Update 930.087.001); GameSpot lists it as 01.003.000 ([patch article](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/)). Trunk tip: u/gerix4 on [r/GTAVI](https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/).
+Vault steps, bank list, van bomb trick and two-player tip: Christopher Livingston at [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/). Payouts: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/) and Brian Mazique at [Forbes (Yahoo syndicated copy)](https://tech.yahoo.com/gaming/articles/gta-6-bank-vault-pays-120050548.html). Time per vault, unlock and escape plan: [PowerPyx](https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/). Marked bills, dye packs, safe codes and clothes change: [GameSpot](https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/). 30 Nov update notes: [Rockstar Support](https://support.rockstargames.com/en-US/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) (Title Update 930.087.001); GameSpot lists it as 01.003.000 ([patch article](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/)). Vans visiting several banks: u/ScottThePisces and [u/Taikuri1982](https://www.reddit.com/r/GTA/comments/1ybvp4i/comment/19tkkqz1hl3k4/) on [r/GTA](https://www.reddit.com/r/GTA/comments/1ybvp4i/yasmanis_security_van_tip_they_make_multiple/). Trunk tip: u/gerix4 on [r/GTAVI](https://www.reddit.com/r/GTAVI/comments/1ybd8un/tip_for_a_bank_robbery_gone_wrong/).
 
 Related: [GTA 6 robberies guide](/money/gta-6-robberies-guide/) · [GTA 6 how to make money fast](/money/gta-6-how-to-make-money-fast/) · [GTA 6 fences and stash bags](/money/gta-6-fences-stash-bags/) · [GTA 6 stash bag duplication glitch](/money/gta-6-stash-bag-duplication-glitch/)
 
@@ -152,6 +154,7 @@ No. It is normal story mode on PS5 or Xbox.
 
 | Date | What changed |
 |---|---|
+| 2026-12-04 | Added a player tip: security vans drive on to other banks, so you can follow one to the bank you want (r/GTA, unconfirmed). Status checked again: working, no newer update than 01.003.000. Not tested by us. |
 | 2026-12-03 | Page created from PC Gamer, PowerPyx, GameSpot and Forbes, plus one player report from Reddit (unconfirmed). Not tested by us. |
 
 ---

@@ -1,0 +1,24 @@
+{
+  "type": "info-cards",
+  "alt": "Our diagram with three cards: Two garages, Both characters, Stay in the seat (Game Rant). Not a game screenshot.",
+  "data": {
+    "category": "vehicles",
+    "title": "What the car dupe needs",
+    "cols": 3,
+    "cards": [
+      {
+        "title": "Two garages",
+        "body": "A different car parked in the second one (Game Rant)."
+      },
+      {
+        "title": "Both characters",
+        "body": "Jason and Lucia together at the garage (Game Rant)."
+      },
+      {
+        "title": "Stay in the seat",
+        "body": "Order the other car with Scooter Bros without getting out."
+      }
+    ],
+    "note": "Our diagram, not a game screenshot."
+  }
+}

@@ -1,8 +1,8 @@
 # Slot report
 
-- content slots: 273
-- specs: 273
-- rendered this run: 1
+- content slots: 276
+- specs: 276
+- rendered this run: 3
 - no-spec: 0
 - errors: 0
 - missing: none
